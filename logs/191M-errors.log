@@ -1,0 +1,604 @@
+[boot] MHP2G boot host start
+[boot] using accessible ISO copy: ux0:data/BridgeCheck/p2g/game.iso
+[boot] main.elf loaded; disc=ux0:data/BridgeCheck/p2g/game.iso
+[boot] disc regular=1 openable=1 native=1 error=none
+[boot] ux0 free=7704 MiB max=59015 MiB
+[boot] pspemu save PARAM.SFO readonly fd=-2147418110
+[boot] imports=290 hle=189 logging_stubs=126 functions=53542
+[boot] entry=089094D4 dispatch_limit=2200000
+[game-render] GXM renderer attached (permissive GE mode)
+[guard] observer=1073807681
+[interpreter] no recompiled function at 0x089094D4; interpreting guest code instead
+[boot-stub] SysMemUserForUser::0x342061E5 a0=03070010 a1=08100000 a2=00000000 ra=08909508
+[psv-media] display mode=0 480x272
+[psv-media] ge enqueue id=1 pc=08999E34 stall=00000000 callback=-1
+[psv-media] ge list id=1 start=08999E34 stop=0899A1A8 finished=1
+[psv-media] ge callback id=0 data=09FBFA60 signal=00000000/00000000 finish=08859688/00000000
+[psv-media] ge enqueue id=2 pc=08999E04 stall=00000000 callback=-1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=1/00000007 blend=0/0/0 a=0/0/0/0 mat=00000000 col=00000000 cull=0
+[psv-media] ge list id=2 start=08999E04 stop=08999E34 finished=1
+[module] loaded stock module unknown (HLE)
+[module] sceKernelStartModule
+[psv-media] display frame buffer set #1 =04044000 stride=512 format=1
+[game-render] frame=1 calls=1 triangles=2 good=1 clear=1 content=0 submits=1 reused=0
+[psv-media] ge enqueue id=3 pc=08999DD4 stall=00000000 callback=-1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=1/00000007 blend=0/0/0 a=0/0/0/0 mat=00000000 col=00000000 cull=0
+[psv-media] ge list id=3 start=08999DD4 stop=08999E04 finished=1
+[psv-media] ge enqueue id=4 pc=08A884A8 stall=00000000 callback=0
+[psv-media] ge signal=00010000 finish pc=0899A1AC function=08859688
+[psv-media] ge list id=4 start=08A884A8 stop=0899A1B0 finished=1
+[pad] automatic=0 source=read
+[pad] frame=1 source=read read_rc=1 rc=1 raw=00000000
+[psv-media] ctrl read address=09FBFA70 count=1 buttons=00000000 lx=123 ly=123
+[psv-media] display frame buffer set #2 =04000000 stride=512 format=1
+[game-render] frame=2 calls=1 triangles=2 good=1 clear=1 content=0 submits=1 reused=0
+[psv-media] ge enqueue id=5 pc=08999E04 stall=00000000 callback=-1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=1/5/1 clear=1/00000007 blend=1/2/3 a=1/7/192/255 mat=00000000 col=00000000 cull=0
+[psv-media] ge list id=5 start=08999E04 stop=08999E34 finished=1
+[psv-media] ge signal=00010000 finish pc=0899A1AC function=08859688
+[psv-media] display frame buffer set #3 =04044000 stride=512 format=1
+[game-render] frame=3 calls=1 triangles=2 good=1 clear=1 content=0 submits=1 reused=0
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=1/5/1 clear=1/00000007 blend=1/2/3 a=1/7/128/255 mat=00000000 col=00000000 cull=0
+[psv-media] display frame buffer set #4 =04000000 stride=512 format=1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[overlay] 09A5A580 pc=09A5A66C name=demo_task size=5956 hash=FFB0EFCC95A4A8AB
+[aot] loaded demo_task
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[overlay] 09C14280 pc=09C14370 name=demo_sub size=7320 hash=27E71B031DDAB730
+[aot] loaded demo_sub
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(480.000,272.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(194.000,239.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(218.000,263.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(218.000,240.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(242.000,264.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(242.000,239.000,0.000) uv0=(48.000,272.000) n0=(0.000,0.000,0.000) v1=(266.000,263.000,0.000) uv1=(72.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(290.000,236.000,0.000) uv0=(72.000,272.000) n0=(0.000,0.000,0.000) v1=(314.000,260.000,0.000) uv1=(96.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(314.000,234.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(338.000,258.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(338.000,232.000,0.000) uv0=(96.000,272.000) n0=(0.000,0.000,0.000) v1=(362.000,256.000,0.000) uv1=(120.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(362.000,232.000,0.000) uv0=(120.000,272.000) n0=(0.000,0.000,0.000) v1=(386.000,256.000,0.000) uv1=(144.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(386.000,232.000,0.000) uv0=(144.000,272.000) n0=(0.000,0.000,0.000) v1=(410.000,256.000,0.000) uv1=(168.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(410.000,234.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(434.000,258.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(434.000,236.000,0.000) uv0=(168.000,272.000) n0=(0.000,0.000,0.000) v1=(458.000,260.000,0.000) uv1=(192.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(480.000,272.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(194.000,239.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(218.000,263.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(218.000,240.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(242.000,264.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(242.000,239.000,0.000) uv0=(48.000,272.000) n0=(0.000,0.000,0.000) v1=(266.000,263.000,0.000) uv1=(72.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(290.000,236.000,0.000) uv0=(72.000,272.000) n0=(0.000,0.000,0.000) v1=(314.000,260.000,0.000) uv1=(96.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(314.000,234.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(338.000,258.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(338.000,232.000,0.000) uv0=(96.000,272.000) n0=(0.000,0.000,0.000) v1=(362.000,256.000,0.000) uv1=(120.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(362.000,232.000,0.000) uv0=(120.000,272.000) n0=(0.000,0.000,0.000) v1=(386.000,256.000,0.000) uv1=(144.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(386.000,232.000,0.000) uv0=(144.000,272.000) n0=(0.000,0.000,0.000) v1=(410.000,256.000,0.000) uv1=(168.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(410.000,234.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(434.000,258.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(434.000,236.000,0.000) uv0=(168.000,272.000) n0=(0.000,0.000,0.000) v1=(458.000,260.000,0.000) uv1=(192.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(480.000,272.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[guest] [PSP](SYS)===== Capcom Sound Engine for [PSP] Ver1.8 =====
+[psv-media] audio reserve channel=0 samples=448 format=0
+[psv-media] audio reserve channel=1 samples=256 format=0
+[psv-media] audio reserve channel=2 samples=256 format=0
+[psv-media] audio reserve channel=3 samples=256 format=0
+[out] port=256 frames=256 silent=0
+[pcm-queue] active=1
+[guest] [PSP](SYS)===== Capcom Sound Engine CORE Ver2.0 =====
+[savedata] AUTOLOAD (0) game="ULJM05500" save="<>" file="MHP2NDG.BIN"
+[savedata-perf] decrypt_data=1054.33 ms
+[savedata-perf] load_save=2352.47 ms
+[savedata] loaded 1483008 bytes from ux0:data/BridgeCheck/p2g/ms0/PSP/SAVEDATA/ULJM05500 (decrypted)
+[savedata-perf] run_request=2406.7 ms, outcome=0x00000000
+[game-render] frame=60 calls=27 triangles=764 good=1 clear=1 content=26 submits=27 reused=13
+[pcm] blocks=256 active=190 peak=13714 invalid=0
+[pcm] blocks=512 active=190 peak=13714 invalid=0
+[game-render] frame=120 calls=28 triangles=766 good=1 clear=1 content=27 submits=28 reused=13
+[pcm] blocks=768 active=261 peak=13714 invalid=0
+[game-render] frame=180 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=1024 active=261 peak=13714 invalid=0
+[game-render] frame=240 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=1280 active=261 peak=13714 invalid=0
+[boot-stub] sceMpeg::sceMpegRingbufferQueryMemSize a0=00000640 a1=096B73F0 a2=096B7410 ra=09C15CCC
+[boot-stub] sceMpeg::sceMpegRingbufferConstruct a0=09C16FF8 a1=00000640 a2=0924C0D0 ra=09C15CF4
+[boot-stub] sceMpeg::sceMpegQueryMemSize a0=00000000 a1=00000640 a2=0924C0D0 ra=09C15CFC
+[boot-stub] sceMpeg::sceMpegCreate a0=09C16FF4 a1=09594B00 a2=00000000 ra=09C15D24
+[boot-stub] sceMpeg::sceMpegMallocAvcEsBuf a0=09C16FF4 a1=00000000 a2=00000000 ra=09C15D40
+[boot-stub] sceMpeg::sceMpegQueryAtracEsSize a0=09C16FF4 a1=09C17130 a2=09C17134 ra=09C15D78
+[boot-stub] sceMpeg::sceMpegQueryStreamOffset a0=09C16FF4 a1=09C167C4 a2=09C16FC8 ra=09C15564
+[boot-stub] sceMpeg::sceMpegQueryStreamSize a0=09C167C4 a1=09C16FCC a2=09C16FC8 ra=09C15570
+[mpeg] end of stream (decoder unavailable)
+[boot-stub] sceMpeg::0x740FCCD1 a0=09C16FF4 a1=00000000 a2=09FE94A8 ra=09C15A64
+[pcm] blocks=1536 active=261 peak=13714 invalid=0
+[game-render] frame=300 calls=3 triangles=6 good=1 clear=1 content=2 submits=3 reused=0
+[pcm] blocks=1792 active=261 peak=13714 invalid=0
+[game-render] frame=360 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=2048 active=261 peak=13714 invalid=0
+[game-render] frame=420 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=2304 active=261 peak=13714 invalid=0
+[pcm] blocks=2560 active=261 peak=13714 invalid=0
+[game-render] frame=480 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=2816 active=261 peak=13714 invalid=0
+[game-render] frame=540 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=3072 active=261 peak=13714 invalid=0
+[game-render] frame=600 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=3328 active=261 peak=13714 invalid=0
+[pcm] blocks=3584 active=261 peak=13714 invalid=0
+[game-render] frame=660 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=3840 active=261 peak=13714 invalid=0
+[game-render] frame=720 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=4096 active=261 peak=13714 invalid=0
+[game-render] frame=780 calls=34 triangles=68 good=1 clear=1 content=33 submits=34 reused=27
+[pcm] blocks=4352 active=261 peak=13714 invalid=0
+[pcm] blocks=4608 active=261 peak=13714 invalid=0
+[game-render] frame=840 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=4864 active=261 peak=13714 invalid=0
+[game-render] frame=900 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=5120 active=261 peak=13714 invalid=0
+[game-render] frame=960 calls=3 triangles=6 good=1 clear=1 content=2 submits=3 reused=0
+[pcm] blocks=5376 active=261 peak=13714 invalid=0
+[pcm] blocks=5632 active=261 peak=13714 invalid=0
+[game-render] frame=1020 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=5888 active=261 peak=13714 invalid=0
+[game-render] frame=1080 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=6144 active=261 peak=13714 invalid=0
+[game-render] frame=1140 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=6400 active=261 peak=13714 invalid=0
+[pcm] blocks=6656 active=261 peak=13714 invalid=0
+[game-render] frame=1200 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pad] frame=1219 source=read read_rc=1 rc=1 raw=00000008
+[psv-media] ctrl buttons=00000008 (manual)
+[pcm] blocks=6912 active=339 peak=30792 invalid=0
+[pad] frame=1250 source=read read_rc=1 rc=1 raw=00000000
+[psv-media] ctrl buttons=00000000 (manual)
+[game-render] frame=1260 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[pcm] blocks=7168 active=582 peak=30792 invalid=0
+[game-render] frame=1320 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[pcm] blocks=7424 active=582 peak=30792 invalid=0
+[pcm] blocks=7680 active=582 peak=30792 invalid=0
+[game-render] frame=1380 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[pcm] blocks=7936 active=582 peak=30792 invalid=0
+[pad] frame=1439 source=read read_rc=1 rc=1 raw=00002000
+[psv-media] ctrl buttons=00002000 (manual)
+[game-render] frame=1440 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[pcm] blocks=8192 active=676 peak=30792 invalid=0
+[pad] frame=1487 source=read read_rc=1 rc=1 raw=00000000
+[psv-media] ctrl buttons=00000000 (manual)
+[aot] unload demo_task
+[overlay] 09A5A580 pc=09A5A600 name=cont_task size=2076 hash=01B45607657C4408
+[aot] loaded cont_task
+[game-render] frame=1500 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=8448 active=909 peak=30792 invalid=0
+[savedata] AUTOLOAD (0) game="ULJM05500" save="<>" file="MHP2NDG.BIN"
+[savedata-perf] decrypt_data=1053.3 ms
+[savedata-perf] load_save=2351.02 ms
+[savedata] loaded 1483008 bytes from ux0:data/BridgeCheck/p2g/ms0/PSP/SAVEDATA/ULJM05500 (decrypted)
+[savedata-perf] run_request=2409.67 ms, outcome=0x00000000
+[pcm] blocks=8704 active=1165 peak=30792 invalid=0
+[game-render] frame=1560 calls=1220 triangles=4317 good=1 clear=1 content=1219 submits=128 reused=1159
+[pcm] blocks=8960 active=1421 peak=30792 invalid=0
+[game-render] frame=1620 calls=1220 triangles=4317 good=1 clear=1 content=1219 submits=128 reused=1159
+[pad] frame=1633 source=read read_rc=1 rc=1 raw=00002000
+[psv-media] ctrl buttons=00002000 (manual)
+[pcm] blocks=9216 active=1677 peak=30792 invalid=0
+[pad] frame=1655 source=read read_rc=1 rc=1 raw=00000000
+[psv-media] ctrl buttons=00000000 (manual)
+[pcm] blocks=9472 active=1933 peak=30792 invalid=0
+[game-render] frame=1680 calls=1227 triangles=4331 good=1 clear=1 content=1226 submits=135 reused=1164
+[pcm] blocks=9728 active=2189 peak=30792 invalid=0
+[game-render] frame=1740 calls=1227 triangles=4331 good=1 clear=1 content=1226 submits=135 reused=1164
+[pad] frame=1742 source=read read_rc=1 rc=1 raw=00002000
+[psv-media] ctrl buttons=00002000 (manual)
+[pcm] blocks=9984 active=2445 peak=30792 invalid=0
+[pad] frame=1769 source=read read_rc=1 rc=1 raw=00000000
+[psv-media] ctrl buttons=00000000 (manual)
+[game-render] frame=1800 calls=1163 triangles=4277 good=1 clear=1 content=1162 submits=71 reused=1132
+[pcm] blocks=10240 active=2701 peak=30792 invalid=0
+[pcm] blocks=10496 active=2957 peak=30792 invalid=0
+[game-render] frame=1860 calls=1163 triangles=4277 good=1 clear=1 content=1162 submits=71 reused=1132
+[pad] frame=1873 source=read read_rc=1 rc=1 raw=00002000
+[psv-media] ctrl buttons=00002000 (manual)
+[pcm] blocks=10752 active=3213 peak=32768 invalid=0
+[pad] frame=1911 source=read read_rc=1 rc=1 raw=00000000
+[psv-media] ctrl buttons=00000000 (manual)
+[game-render] frame=1920 calls=1128 triangles=3497 good=1 clear=1 content=1127 submits=36 reused=1116
+[pcm] blocks=11008 active=3469 peak=32768 invalid=0
+[game-render] frame=1980 calls=1128 triangles=3497 good=1 clear=1 content=1127 submits=36 reused=1116
+[pcm] blocks=11264 active=3725 peak=32768 invalid=0
+[aot] unload demo_sub
+[overlay] 09C14280 pc=09C15F38 name=game_sub size=745016 hash=88A1A3CEA30FED73
+[overlay] 09A5A580 pc=09A6726C name=lobby_task size=664344 hash=2451F70A420FD294
+[pcm] blocks=11520 active=3831 peak=32768 invalid=0
+[pad] frame=2039 source=read read_rc=1 rc=1 raw=00002000
+[psv-media] ctrl buttons=00002000 (manual)
+[game-render] frame=2040 calls=12 triangles=24 good=1 clear=1 content=11 submits=12 reused=10
+[pad] frame=2065 source=read read_rc=1 rc=1 raw=00000000
+[psv-media] ctrl buttons=00000000 (manual)
+[pcm] blocks=11776 active=3831 peak=32768 invalid=0
+[overlay] 09D5DF80 pc=09D5E014 name=stage139 size=776 hash=55CB8A353B7519D1
+[aot] loaded stage139
+[game-render] frame=2100 calls=12 triangles=24 good=1 clear=1 content=11 submits=12 reused=10
+[atrac-pcm] ux0:data/BridgeCheck/p2g/62d40c01.pcm ready=1
+[atrac-pcm] frame=1 bytes=4096
+[out] mixed BGM with SAS, silent=0
+[pcm] blocks=12032 active=3853 peak=32768 invalid=0
+[split] 2128 20348 73478 239861 34 17293 1159 87
+[gap] 2128 831 0 0
+[gap-loc] 2128 151 72 1
+[perf] 2121 9338 0 410334 273177 0 0 0 189 55 1005
+[perf] 2122 9338 0 292208 164031 0 0 0 17304 56 868
+[perf] 2123 9338 0 290269 165085 0 0 0 17885 55 732
+[perf] 2124 9338 0 291935 164598 0 0 0 10788 53 581
+[perf] 2125 9338 0 291651 164334 0 0 0 17383 56 863
+[perf] 2126 9338 0 290548 165088 0 0 0 17037 57 662
+[perf] 2127 9338 0 291162 164150 0 0 0 17259 56 859
+[perf] 2128 9338 1 333687 204975 120729 18466 53939 17486 55 581
+[split] 2136 19712 73554 218706 32 15299 1140 99
+[gap] 2136 834 0 0
+[gap-loc] 2136 562 84 1
+[split] 2144 19774 73226 218565 35 15244 1141 88
+[gap] 2144 895 0 0
+[gap-loc] 2144 377 73 1
+[perf] 2129 9338 0 291233 164472 0 0 0 10356 55 862
+[perf] 2130 9338 0 291140 164385 0 0 0 17847 56 659
+[perf] 2131 9338 0 289577 165387 0 0 0 17037 56 665
+[perf] 2132 9338 0 289777 164966 0 0 0 17141 55 869
+[perf] 2133 9338 0 292238 164918 0 0 0 17763 56 589
+[perf] 2134 9338 0 289647 163676 0 0 0 17236 55 899
+[perf] 2135 9337 0 287348 164961 0 0 0 17165 57 660
+[perf] 2136 8519 1 311972 185306 109989 17789 48648 15504 54 798
+[perf] 2137 8519 0 274552 149588 0 0 0 9398 56 654
+[perf] 2138 8519 0 269851 147575 0 0 0 14944 57 870
+[perf] 2139 8519 0 270943 148011 0 0 0 15460 58 643
+[perf] 2140 8519 0 266187 147300 0 0 0 14883 57 583
+[perf] 2141 8519 0 270717 147999 0 0 0 14822 54 874
+[perf] 2142 8519 0 273034 148166 0 0 0 14962 57 650
+[perf] 2143 8519 0 267355 147330 0 0 0 14888 59 870
+[perf] 2144 8519 1 311565 184846 109704 17681 48415 15433 57 581
+[split] 2152 19693 73270 214400 34 14394 1150 105
+[gap] 2152 858 0 0
+[gap-loc] 2152 421 84 1
+[pcm] blocks=12288 active=4109 peak=32768 invalid=0
+[split] 2160 19605 72960 224015 34 11260 1140 86
+[gap] 2160 847 0 0
+[gap-loc] 2160 488 71 1
+[perf] 2145 8519 0 272200 148075 0 0 0 10503 57 867
+[perf] 2146 8519 0 269300 146815 0 0 0 15668 55 656
+[perf] 2147 8519 0 269041 148214 0 0 0 14634 54 654
+[perf] 2148 8519 0 271416 147367 0 0 0 14900 55 792
+[perf] 2149 8519 0 271826 148412 0 0 0 14756 56 659
+[perf] 2150 8519 0 270092 147331 0 0 0 14833 50 874
+[perf] 2151 8519 0 270496 146759 0 0 0 15037 56 673
+[perf] 2152 8519 1 307363 184550 109681 17567 48887 14580 56 875
+[perf] 2153 8519 0 271776 147785 0 0 0 9616 54 594
+[perf] 2154 8519 0 271006 147305 0 0 0 15011 56 869
+[perf] 2155 8519 0 268338 147852 0 0 0 15633 53 653
+[perf] 2156 8519 0 268056 147103 0 0 0 14926 54 587
+[perf] 2157 8519 0 272876 149040 0 0 0 14733 56 874
+[perf] 2158 8519 0 269826 147934 0 0 0 14866 57 660
+[perf] 2159 8519 0 267874 148137 0 0 0 14775 56 875
+[perf] 2160 8519 1 316580 184687 109961 17687 48675 11451 54 588
+[game-render] frame=2160 calls=8519 triangles=19544 good=1 clear=1 content=8518 submits=147 reused=8411
+[split] 2168 19759 73270 214263 33 14489 1147 102
+[gap] 2168 832 0 0
+[gap-loc] 2168 279 87 1
+[split] 2176 19836 74535 217743 34 14945 1167 93
+[gap] 2176 794 0 0
+[gap-loc] 2176 1056 82 1
+[perf] 2161 8519 0 281724 148096 0 0 0 188 55 870
+[perf] 2162 8519 0 269914 147220 0 0 0 15812 57 656
+[perf] 2163 8519 0 271215 147830 0 0 0 14897 56 661
+[perf] 2164 8519 0 267336 147707 0 0 0 8480 55 792
+[perf] 2165 8519 0 270783 147322 0 0 0 15087 53 665
+[perf] 2166 8519 0 271899 147840 0 0 0 14755 55 863
+[perf] 2167 8519 0 267580 146933 0 0 0 14899 57 665
+[perf] 2168 8519 1 307292 184482 109635 17458 48751 14673 54 802
+[perf] 2169 8519 0 272345 148258 0 0 0 9085 56 718
+[perf] 2170 8519 0 269437 147571 0 0 0 14797 54 870
+[perf] 2171 8519 0 271790 148452 0 0 0 15780 53 654
+[perf] 2172 8519 0 274362 148587 0 0 0 14984 56 665
+[perf] 2173 8519 0 271749 147169 0 0 0 15372 55 818
+[perf] 2174 8519 0 272826 147919 0 0 0 15046 54 668
+[perf] 2175 8524 0 276423 151767 0 0 0 7739 54 877
+[perf] 2176 8524 1 312114 185075 109824 17801 48624 15132 56 581
+[split] 2184 19697 73971 218331 34 14595 1151 101
+[gap] 2184 869 0 0
+[gap-loc] 2184 411 86 1
+[split] 2192 19633 73727 218803 33 15225 1155 94
+[gap] 2192 837 0 0
+[gap-loc] 2192 170 75 1
+[perf] 2177 8524 0 272826 148491 0 0 0 7456 57 861
+[perf] 2178 8524 0 275935 149583 0 0 0 15286 54 730
+[perf] 2179 8524 0 273672 152019 0 0 0 14423 49 916
+[perf] 2180 8524 0 273746 148139 0 0 0 15347 56 581
+[perf] 2181 8524 0 277066 150044 0 0 0 14458 57 679
+[perf] 2182 8524 0 277036 152509 0 0 0 14857 56 872
+[perf] 2183 8524 0 272850 147875 0 0 0 15599 55 657
+[perf] 2184 8524 1 311999 185747 110292 17867 49056 14778 56 819
+[perf] 2185 8524 0 273217 148915 0 0 0 11517 54 655
+[perf] 2186 8524 0 271080 147690 0 0 0 8545 55 873
+[perf] 2187 8524 0 272320 148515 0 0 0 15645 54 680
+[perf] 2188 8524 0 267471 147870 0 0 0 14779 54 588
+[perf] 2189 8524 0 272549 148835 0 0 0 14865 54 890
+[perf] 2190 8524 0 273234 148582 0 0 0 14899 53 660
+[perf] 2191 8524 0 268389 147777 0 0 0 15051 56 875
+[perf] 2192 8524 1 312163 185449 110428 17828 49126 15411 56 663
+[pcm] blocks=12544 active=4365 peak=32768 invalid=0
+[split] 2200 19777 74061 218984 33 14795 1152 100
+[gap] 2200 957 0 0
+[gap-loc] 2200 846 89 1
+[split] 2208 19704 73801 219087 33 15523 1150 89
+[gap] 2208 916 0 0
+[gap-loc] 2208 167 74 1
+[perf] 2193 8524 0 273480 148579 0 0 0 8388 56 782
+[perf] 2194 8524 0 270920 148330 0 0 0 15659 53 662
+[perf] 2195 8524 0 268368 147927 0 0 0 8404 55 673
+[perf] 2196 8524 0 273343 148489 0 0 0 15139 55 853
+[perf] 2197 8524 0 272200 148115 0 0 0 9054 56 680
+[perf] 2198 8524 0 270506 148428 0 0 0 14774 55 861
+[perf] 2199 8524 0 274297 148942 0 0 0 15534 54 663
+[perf] 2200 8524 1 312822 185446 110082 17849 48761 14975 53 794
+[perf] 2201 8524 0 271632 147739 0 0 0 8984 56 662
+[perf] 2202 8524 0 274329 148793 0 0 0 14845 57 873
+[perf] 2203 8524 0 269079 148448 0 0 0 15599 54 684
+[perf] 2204 8524 0 272842 147557 0 0 0 15355 53 593
+[perf] 2205 8524 0 273895 148750 0 0 0 15026 56 877
+[perf] 2206 8524 0 270426 148331 0 0 0 14949 54 658
+[perf] 2207 8524 0 269094 147635 0 0 0 15034 54 877
+[perf] 2208 8524 1 312592 185423 109951 17942 48614 15709 55 595
+[split] 2216 19668 74606 219347 58 14889 1153 102
+[gap] 2216 791 0 0
+[gap-loc] 2216 846 91 1
+[capture-us] frame=2218 queue=14667 open=23733 pack=32044 write=320065 close=4908 total=395417
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/frame_now.ppm
+[game-render] frame=2220 calls=8524 triangles=19571 good=1 clear=1 content=8523 submits=148 reused=8415
+[split] 2224 19815 73799 218538 37 15379 1150 89
+[gap] 2224 830 0 0
+[gap-loc] 2224 377 74 1
+[perf] 2209 8524 0 270433 147934 0 0 0 7909 55 860
+[perf] 2210 8524 0 270677 148470 0 0 0 15579 55 657
+[perf] 2211 8524 0 272545 147785 0 0 0 15165 54 655
+[perf] 2212 8524 0 274349 148823 0 0 0 15008 54 907
+[perf] 2213 8524 0 273189 148685 0 0 0 15443 55 585
+[perf] 2214 8524 0 276838 151295 0 0 0 14928 55 866
+[perf] 2215 8524 0 274443 149511 0 0 0 15735 54 701
+[perf] 2216 8524 1 313621 185917 110466 18029 48738 15099 57 886
+[perf] 2217 8524 0 274319 148785 0 0 0 9200 58 676
+[perf] 2218 8524 0 272670 149945 0 0 0 14668 54 879
+[perf] 2219 8524 0 677378 148264 0 0 0 9189 57 662
+[perf] 2220 8524 0 276665 148537 0 0 0 15127 55 600
+[perf] 2221 8524 0 268408 147929 0 0 0 5821 54 920
+[perf] 2222 8524 0 270703 148422 0 0 0 14849 57 736
+[perf] 2223 8524 0 272080 147391 0 0 0 15102 56 888
+[perf] 2224 8524 1 312152 185212 110139 17698 48815 15576 55 591
+[pcm] blocks=12800 active=4621 peak=32768 invalid=0
+[split] 2232 19931 74809 219532 35 14622 1156 105
+[gap] 2232 809 0 0
+[gap-loc] 2232 316 86 1
+[split] 2240 19653 74803 218978 36 15522 1150 89
+[gap] 2240 808 0 0
+[gap-loc] 2240 295 74 1
+[perf] 2225 8524 0 270713 148180 0 0 0 7909 56 880
+[perf] 2226 8524 0 272147 147440 0 0 0 15649 56 660
+[perf] 2227 8524 0 270387 148931 0 0 0 14750 57 663
+[perf] 2228 8524 0 272100 147454 0 0 0 15274 54 802
+[perf] 2229 8524 0 273133 148349 0 0 0 14670 54 655
+[perf] 2230 8524 0 270486 148652 0 0 0 14846 55 859
+[perf] 2231 8524 0 272246 147454 0 0 0 9035 57 653
+[perf] 2232 8524 1 314272 186255 110598 17905 48730 14810 55 879
+[perf] 2233 8524 0 274402 149757 0 0 0 9471 57 587
+[perf] 2234 8524 0 269433 147945 0 0 0 14983 56 941
+[perf] 2235 8524 0 274196 149056 0 0 0 15601 57 715
+[perf] 2236 8524 0 275290 148707 0 0 0 15201 54 595
+[perf] 2237 8524 0 273597 149353 0 0 0 14961 53 872
+[perf] 2238 8524 0 275145 149462 0 0 0 14846 58 665
+[perf] 2239 8524 0 270342 149132 0 0 0 14848 59 876
+[perf] 2240 8524 1 313434 185588 110327 17861 48647 15712 55 594
+[split] 2248 19724 74881 219232 34 14685 1184 101
+[gap] 2248 854 0 0
+[gap-loc] 2248 285 86 1
+[split] 2256 19934 74595 219934 34 15797 1155 89
+[gap] 2256 848 0 0
+[gap-loc] 2256 1136 88 1
+[perf] 2241 8524 0 278862 149229 0 0 0 10294 56 871
+[perf] 2242 8524 0 271113 147973 0 0 0 15742 61 658
+[perf] 2243 8524 0 270725 149350 0 0 0 14890 58 657
+[perf] 2244 8524 0 274445 148164 0 0 0 15221 51 815
+[perf] 2245 8524 0 272868 148612 0 0 0 15015 58 660
+[perf] 2246 8524 0 270989 149005 0 0 0 14736 53 935
+[perf] 2247 8524 0 273432 148390 0 0 0 15666 54 656
+[perf] 2248 8524 1 313837 186040 110528 18009 48888 14873 56 800
+[perf] 2249 8524 0 273678 149755 0 0 0 15398 54 667
+[perf] 2250 8524 0 272819 147956 0 0 0 14896 56 664
+[perf] 2251 8524 0 270775 149690 0 0 0 14931 57 911
+[perf] 2252 8524 0 276472 149259 0 0 0 15246 56 592
+[perf] 2253 8524 0 279622 152366 0 0 0 8891 56 967
+[perf] 2254 8524 0 274282 149636 0 0 0 15021 54 664
+[perf] 2255 8524 0 271935 149542 0 0 0 14949 53 866
+[perf] 2256 8524 1 314463 186325 110556 18195 48576 15977 54 591
+[split] 2264 19796 74428 219304 35 8411 1158 102
+[gap] 2264 1550 1550 1
+[gap-loc] 2264 846 91 1
+[pcm] blocks=13056 active=4877 peak=32768 invalid=0
+[split] 2272 19784 75059 219237 34 15639 1156 91
+[gap] 2272 839 0 0
+[gap-loc] 2272 612 75 1
+[perf] 2257 8524 0 273472 149464 0 0 0 7567 58 855
+[perf] 2258 8524 0 272709 149443 0 0 0 15578 53 726
+[perf] 2259 8524 0 274658 148262 0 0 0 14815 57 686
+[perf] 2260 8524 0 275446 149132 0 0 0 15226 56 809
+[perf] 2261 8524 0 273205 148983 0 0 0 14911 56 661
+[perf] 2262 8524 0 275283 149160 0 0 0 14957 57 873
+[perf] 2263 8524 0 273705 148946 0 0 0 15663 55 683
+[perf] 2264 8524 1 313528 186442 110631 17954 48771 8599 55 806
+[perf] 2265 8524 0 274261 148192 0 0 0 10870 56 674
+[perf] 2266 8524 0 272559 149242 0 0 0 14755 58 667
+[perf] 2267 8524 0 272386 149402 0 0 0 10016 55 868
+[perf] 2268 8524 0 274718 148110 0 0 0 15302 56 606
+[perf] 2269 8524 0 273852 149107 0 0 0 14754 54 881
+[perf] 2270 8524 0 271530 148355 0 0 0 14968 56 656
+[perf] 2271 8524 0 271195 149565 0 0 0 14688 58 883
+[perf] 2272 8524 1 314080 185981 110256 17978 48743 15825 54 591
+[split] 2280 21815 75092 226029 34 14775 1156 100
+[gap] 2280 2688 2688 1
+[gap-loc] 2280 308 85 1
+[game-render] frame=2280 calls=8524 triangles=19554 good=1 clear=1 content=8523 submits=148 reused=8415
+[split] 2288 18816 74046 219074 35 15832 1155 89
+[gap] 2288 755 0 0
+[gap-loc] 2288 843 78 1
+[perf] 2273 8524 0 273376 149367 0 0 0 9902 53 862
+[perf] 2274 8524 0 271671 148376 0 0 0 15779 56 658
+[perf] 2275 8524 0 271075 149491 0 0 0 8829 53 688
+[perf] 2276 8524 0 276107 149307 0 0 0 15035 56 827
+[perf] 2277 8524 0 273208 148859 0 0 0 14898 54 678
+[perf] 2278 8524 0 272905 150243 0 0 0 14873 57 886
+[perf] 2279 8524 0 274780 148395 0 0 0 15628 59 651
+[perf] 2280 8524 1 322936 187912 111344 17953 49253 14963 55 801
+[perf] 2281 8524 0 275693 149116 0 0 0 189 56 659
+[perf] 2282 8524 0 271119 148426 0 0 0 14936 64 676
+[perf] 2283 8524 0 270812 149052 0 0 0 14763 54 882
+[perf] 2284 8524 0 274027 149276 0 0 0 15357 54 604
+[perf] 2285 8524 0 271418 147791 0 0 0 14911 51 864
+[perf] 2286 8524 0 271397 148012 0 0 0 8933 61 659
+[perf] 2287 8524 0 268469 147409 0 0 0 14934 49 871
+[perf] 2288 8524 1 311936 184198 109895 17911 48636 16011 50 613
+[split] 2296 19598 74306 217887 34 14908 1157 102
+[gap] 2296 814 0 0
+[gap-loc] 2296 871 91 1
+[pcm] blocks=13312 active=5133 peak=32768 invalid=0
+[split] 2304 19858 75827 216152 33 13235 1207 114
+[gap] 2304 819 0 0
+[gap-loc] 2304 279 99 1
+[perf] 2289 8524 0 270903 147436 0 0 0 9572 55 866
+[perf] 2290 8524 0 269943 148120 0 0 0 15572 52 664
+[perf] 2291 8524 0 270872 147454 0 0 0 14880 57 657
+[perf] 2292 8524 0 273070 148107 0 0 0 15121 53 806
+[perf] 2293 8524 0 270780 147179 0 0 0 14924 55 664
+[perf] 2294 8524 0 271734 148335 0 0 0 15119 58 867
+[perf] 2295 8524 0 273247 148021 0 0 0 15593 54 658
+[perf] 2296 8524 1 311791 185064 109906 17730 48715 15096 54 864
+[perf] 2297 8524 0 271115 147330 0 0 0 10706 54 662
+[perf] 2298 8524 0 268950 148244 0 0 0 14818 56 657
+[perf] 2299 8524 0 267213 147397 0 0 0 14913 55 865
+[perf] 2300 8524 0 273499 148312 0 0 0 15083 55 590
+[perf] 2301 8524 0 273367 147426 0 0 0 14729 57 893
+[perf] 2302 8524 0 270578 148699 0 0 0 9940 58 657
+[perf] 2303 8524 0 277390 147575 0 0 0 14928 56 795
+[perf] 2304 8524 1 311837 185120 109821 17682 48569 13424 56 653
+[split] 2312 20101 76987 217263 35 13547 1191 113
+[gap] 2312 832 0 0
+[gap-loc] 2312 254 97 1
+[split] 2320 19880 76372 217901 33 14316 1186 101
+[gap] 2320 773 0 0
+[gap-loc] 2320 715 86 1
+[perf] 2305 8524 0 271482 148301 0 0 0 8769 56 860
+[perf] 2306 8524 0 271114 148285 0 0 0 14717 54 659
+[perf] 2307 8524 0 272013 150988 0 0 0 13866 56 652
+[perf] 2308 8524 0 272969 147967 0 0 0 13853 55 877
+[perf] 2309 8524 0 273410 149005 0 0 0 13745 53 667
+[perf] 2310 8524 0 271375 149566 0 0 0 13808 54 870
+[perf] 2311 8524 0 274676 148779 0 0 0 14653 57 593
+[perf] 2312 8524 1 314351 185904 110266 17939 48839 13736 56 868
+[perf] 2313 8524 0 271634 148296 0 0 0 9704 58 667
+[perf] 2314 8524 0 273262 149262 0 0 0 13898 48 669
+[perf] 2315 8524 0 272276 148475 0 0 0 14056 56 855
+[perf] 2316 8524 0 274431 148654 0 0 0 13912 53 661
+[perf] 2317 8524 0 272338 147723 0 0 0 13835 48 897
+[perf] 2318 8524 0 273990 148074 0 0 0 14798 53 668
+[perf] 2319 8524 0 272548 149018 0 0 0 13702 55 816
+[perf] 2320 8524 1 314153 186655 110716 18162 48816 14509 56 659
+[safe-close] frame=2320 stage=2 remove=0
+[psv-media] ge list id=4642 aborted: safe-close at GE draw boundary
+[dispatch-count] executed=2039414 chained=607562 total=2646976 pc=0x0890BC50
+[interpreter] instructions=52475390 entries=890078 unique_addresses=1149
+[interpreter] 0x088A2848 instructions=3689958
+[interpreter] 0x0885FAF4 instructions=2846983
+[interpreter] 0x08894208 instructions=2612988
+[interpreter] 0x088D199C instructions=2375799
+[interpreter] 0x088BB420 instructions=1785077
+[interpreter] 0x08894328 instructions=1634728
+[interpreter] 0x08831968 instructions=1592595
+[interpreter] 0x088177BC instructions=1204971
+[interpreter] 0x088316CC instructions=1190670
+[interpreter] 0x08817220 instructions=1091234
+[interpreter] 0x08813364 instructions=1086722
+[interpreter] 0x08909E18 instructions=1068860
+[interpreter] 0x088A2B34 instructions=846008
+[interpreter] 0x0888FA8C instructions=741081
+[interpreter] 0x08811CC8 instructions=707694
+[interpreter] 0x0880BD5C instructions=685972
+[interpreter] 0x09AB3528 instructions=631702
+[interpreter] 0x0889442C instructions=630264
+[interpreter] 0x09C15140 instructions=531097
+[interpreter] 0x0881048C instructions=479173
+[boot] stopped=1 dispatch_work=2646976 reason=safe-close requested
+threads (virtual time 77409 ms, vblanks 4640):
+  uid=258 user_main prio=0x00000030 running pc=0x0885906C
+  uid=262 priorityChanger prio=0x00000028 waiting wait=sleep object=0 pc=0x088900BC
+  uid=264 CheckExitGame prio=0x0000006F waiting wait=delay object=0 deadline=77410ms pc=0x0888FD60
+  uid=267 fakeRofsLoader prio=0x00000030 waiting wait=sleep object=0 pc=0x0884DDA8
+  uid=270 sha1Thread prio=0x00000031 waiting wait=eventflag object=269 bits=0x00000001 mode=0x00000000 pattern=0x00000010 pc=0x0884E528
+  uid=273 transferThread prio=0x00000013 waiting wait=eventflag object=272 bits=0x00000001 mode=0x00000000 pattern=0x00000000 pc=0x0884E5EC
+  uid=285 CsePspSndDrvThread prio=0x00000012 waiting wait=sema object=282 want=1 count=0 name=CsePspSndDrvBgn pc=0x088A6EAC
+  uid=287 CsePspSasRendThread prio=0x00000011 waiting wait=delay object=0 deadline=77411ms pc=0x08898384
+  uid=292 CsePspAtrac3DecodeThrd prio=0x00000011 waiting wait=delay object=0 deadline=77423ms pc=0x08898384
+  uid=294 CsePspAtrac3DecodeThrd prio=0x00000011 waiting wait=delay object=0 deadline=77426ms pc=0x088A5880
+[hle-histogram] unique=135 calls=174501
+[hle-histogram] ThreadManForUser:0x3F53E640 count=21554 name=sceKernelSignalSema
+[hle-histogram] ThreadManForUser:0x4E3A1105 count=14642 name=sceKernelWaitSema
+[hle-histogram] sceAudio:0x13F592BC count=13449 name=sceAudioOutputPannedBlocking
+[hle-histogram] sceSasCore:0x68A46B95 count=13159 name=__sceSasGetEndFlag
+[hle-histogram] sceSasCore:0xA3589D81 count=13159 name=__sceSasCore
+[hle-histogram] ThreadManForUser:0x68DA9E36 count=12437 name=sceKernelDelayThreadCB
+[hle-histogram] ThreadManForUser:0x71BC9871 count=9281 name=sceKernelChangeThreadPriority
+[hle-histogram] ThreadManForUser:0xCEADEB47 count=9204 name=sceKernelDelayThread
+[hle-histogram] ThreadManForUser:0xD59EAD2F count=7035 name=sceKernelWakeupThread
+[hle-histogram] Kernel_Library:0x092968F4 count=5505 name=sceKernelCpuSuspendIntr
+[hle-histogram] Kernel_Library:0x5F10D406 count=5505 name=sceKernelCpuResumeIntr
+[hle-histogram] ThreadManForUser:0x27E22EC2 count=5436 name=sceKernelResumeDispatchThread
+[hle-histogram] ThreadManForUser:0x3AD58B8C count=5436 name=sceKernelSuspendDispatchThread
+[hle-histogram] ThreadManForUser:0x9ACE131E count=4717 name=sceKernelSleepThread
+[hle-histogram] sceGe_user:0xAB49E76A count=4642 name=sceGeListEnQueue
+[hle-histogram] sceSasCore:0x440CA7D8 count=3261 name=__sceSasSetVolume
+[hle-histogram] sceSasCore:0xAD84D37F count=3261 name=__sceSasSetPitch
+[hle-histogram] UtilsForUser:0x79D1C3FA count=2498 name=sceKernelDcacheWritebackAll
+[hle-histogram] sceGe_user:0x03444EB4 count=2322 name=sceGeListSync
+[hle-histogram] ThreadManForUser:0x53B00E9A count=2321 name=sceKernelSetVTimerHandlerWide
+[hle-histogram] ThreadManForUser:0xC68D9437 count=2321 name=sceKernelStartVTimer
+[hle-histogram] ThreadManForUser:0x82826F70 count=2320 name=sceKernelSleepThreadCB
+[hle-histogram] sceDisplay:0x289D82FE count=2320 name=sceDisplaySetFrameBuf
+[hle-histogram] sceCtrl:0x1F803938 count=2319 name=sceCtrlReadBufferPositive
+[hle-histogram] ThreadManForUser:0x58B1F937 count=2303 name=sceKernelPollSema
+[pcm-queue] posted=13159 done=13159 full=6057 error=0
+[game-render] GXM renderer detached after 2321 frames
