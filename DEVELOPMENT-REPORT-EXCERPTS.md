@@ -1,6 +1,6 @@
 # Development Report Excerpts
 
-Sections §267, §298–§301, §312, §314, §315, §317 from `outputs/开发总报告.md` (2026-12-21).
+Sections §267, §298–§301, §312, §314, §315, §317, §319 and the 23:2x correction from `outputs/开发总报告.md` (2026-12-21).
 
 
 ## 267. 1.93 手动多场景实测，村庄约为角色列表四倍帧时
@@ -81,3 +81,19 @@ stress.py 在独立 PC 回调里将每组输入重复两次，未驱动游戏进
 第三轮结论（图形链/565 子线程）：全 1,989 帧 `sceGeListEnQueue` 仅 3,978 次（约 2 次/帧）；8,519 = 1 clear + 8,518 content 的 GE PRIM→DrawCall。565.2 GXM submits = **499.2 indexed flush + 66.0 legacy submit**；`Issue` 5.587ms 只覆盖 499.2 indexed，66 legacy 未单独计时；565 不是唯一状态数。1.93/1.91M/2.14R 同 8,519 calls/19,544 triangles/147 submits；2.15R 起 565 提交，2.15R detailed draw 380.872ms，2.16R 双 worker 227.101ms（−153.771ms）。147→565 的结构原因是 raw/GPU WVP 把 4×4 transform 放进 IndexBatch Key，世界/视图/投影/视口变化必须拆批；不是 2.16R 双 worker 引入。2.14R/2.15R 报告是 199 帧（含 1800/1801），2.16R 是 197 帧；197 帧 light：2.14R 474.738、2.15R 481.444、2.16R 325.826。现有 PC 诊断（1.83/1.93 帧 1800）8,453 条带、55 非带、11 through；6,346 indexed strip/2,107 非 indexed；2.16R 无 PRIM subtype 计数；纹理 key 重算约 108 次/帧；无 matrix/state opcode 计数。第三子线程仍在补 GE 命令类型/PC 命令流；唯一 Key 精确分布仍未测量。
 
 第四轮结论（GE 类型/PC 子线程）：8,519 是 GE `PRIMITIVE(0x04)` 被接受后的 DrawCall；全运行约 2 个 list/帧；1 clear+8,518 content；1.91M 三角形 19,544、1.93 19,534–19,551、2.16R 19,509–19,530；**19,533 来自 1.73/1.84 旧日志，不是当前 1.91M/1.93 自动窗口**。565.17 = 499.17 indexed + 66.0 fallback；旧 147 批次复算：64 种 state 组合、91 状态段、56 同状态相邻、14 个 768 顶点满批、59 纹理、depth function 7/1 133/14、depth write 119/28、additive 5、颜色 5、纹理尺寸 77/52/9/7/1；旧 State 不含 transform，按最终屏幕顶点跨 transform 合批。新 2.16R：106 页、53 eligible 段、499.3 indexed；页/段边界约 106、纹理 miss ≤108、index 容量 ≤28、vertex 容量 0，**页内额外批次至少约 257 个来自 transform/depth/blend 等 Key**；565 逐 Key 精确分布不可得，需要新增只读计数器或保留 DrawCall 流重放（本轮不改代码，未做）。GXM API：旧 147 次约 2.5046ms；新 indexed 499 次 5.587ms + 66 fallback 估算约 0.7ms，总约 6.3ms；147→565 的 API 差额最多约 3–4ms，不是 227ms。现有日志无 GE opcode 直方图；texture/matrix/state/transfer 精确计数不可得。2.15R 到 2.16R 的 draw 380.872→227.101ms；worker 196.7/143.0、wait 167.5、sync=0；两路只并行 draw sink 后的几何，不并行 GE 解析/状态机；`Key.blend` 存在但 `issue()` 未见显式设置，需核对。未改代码、未部署、未任务测试。
+
+## 319. GE 图形链补充调查（旧 1.93 CPU Projection / 新 2.16R GPU WVP / Worker / GXM）
+
+用户要求基于已完成的 GE 图形链分析做一轮只读、源码级的补充调查；未改代码、未部署、未进行新架构实现、未操作 PSV。补充报告 `outputs/GE图形链分析-补充报告.md` 已写。三条只读子线程与后续 worker/GXM 最终线程均已返回。
+
+**已核对的关键点：**
+- 旧 1.93 基线是 `work/bench193/media188.cpp`（BridgeLab GeState + `pair.hpp`，permissive `draw_full`，未启用 raw；`DrawCall.vertices` 已是解码浮点）；旧 `State` 无 transform，CPU 逐顶点投影，最终屏幕空间 TV 20 B，`pending` 768，147 提交/64 state；CPU Vertex 40 B。`bench200` 是诊断/成对版本。
+- 新 2.16R 是混合路径：`eligible` 仅 TriangleStrip/非 through/带纹理/全屏 scissor；仍保留 legacy `State`/pending 768（66 legacy 提交）；IndexBatch boundary CPU fallback 仍在 499.2 indexed 内。`[perf] proj` 0.422 ms 只覆盖主线程 legacy `draw_full`，不覆盖 worker 的 boundary CPU fallback；2.16R 全部 CPU 投影不是 0.422 ms。
+- GPU WVP 确实省掉旧主路径的 48.5 ms CPU projection，但 2.16R 主要新增 CPU 成本是 Cuga raw 几何/worker 339.407 ms：2.14R（同一 CPU 投影 + Cuga GeState）light GE 408.881，旧 1.93（BridgeLab）140.638，2.16R light GE 260.793 + worker 339.407（旧混合值 432.946；六样本 detail 同帧 owner+worker 约 439.15）；2.15R 已经 565 提交/单 worker/GPU WVP 且 light GE 417.550 反而慢于 2.14R。
+- 旧 CPU projection 也把非 through 路径 color 置默认白；旧 through/legacy State 才保留 color，新 2.16R legacy State 也保留；color 不是主变换路径上明确的新回归。明确状态差异是旧 additive dst=10 与新 eligible dst=3，且新 `issue()` 未显式设置 blend；两条路径都未见显式 cull。`vita2d` shader 只有预编译库/头文件、无源码；每批一个 16-float WVP 已确认。
+- Worker 最终：eligible 8,445 / legacy 74→66；raw 8,508=6,397 normal+2,111 sparse+11 through；1.86 frame 1799 span 387,335（非 through 387,311）/raw 5,588,434 B/weighted 181,056；2,111 sparse span 357,392 vs 13,063 count（92.3% span/32.9% count，约 96% 未引用）；1.79 sub185 gather 43,006/44.886 ms → 2.16R ≈9×；weighted 应用 412,084；中间 Vertex 15.5 MB，owner raw 5.59 MB + bones 3.27 MB + indices 79 KB，输出 807,851 B；67,989→58,299；boundary 1,677/1,416 empty/12,021 cut_refs/2,604 cut_out；106 页、79.7 calls/页；PC 455 vs device 499.2；vertex 容量 flush 0、index ≤7。339.407 无子计时；`work_us` 含抢占；`wait_us` 覆盖所有 consume；`tex`/`proj` 仅 legacy；`Key.blend` 未在 issue 设置。403>339 只是自洽性检查；下一步最低成本实验是 PC `RawStream gather` A/B（未做）。
+- GXM 最终：所有表/索引方案需自定义 shader；当前 `vita2d` program 2 attr/1 stream/1 WVP、无公开 setter、fragment 已链接；无本地 psp2cgc/未链接 SceShaccCg/无 GXP；16/16/16/14，14 是 user UBO 数不是矩阵槽；U8/U16 非归一化、U8N/U16N 归一化、U16 index <64000；default/user UBO 字节上限/动态数组索引/指针生命周期未说明；VTF 无 F32×4（F16×4 4 采样/F32 8/F32F32 16）、支持/性能未验证；`sceGxmDrawInstanced` 无 `instanceCount`、本地无 `indexWrap`/INSTANCE semantics；数据成本 U8 +34.5 KB/U16 +69.1 KB/+2.21 MB per-vertex matrix（0.81→3.0 MB+）；GXM API 最多省约 3–4 ms；表方案不解除 106 页/66 legacy，也不解决 387k span。**不推荐任何方案**。
+- 旧 1.93 以 `bench193/media188`（BridgeLab GeState + pair）为基线；2.14R 是同一 CPU 渲染器 + Cuga GeState；2.15R 已经 565/417.550；2.16R 双 worker/矩阵缓存 light 260.793、六样本 detail 266.997。19,533 来自 1.73/1.84 旧日志，不是当前 1.91M/1.93 自动窗口。
+- 30/60 fps 结论不变；GPU 实际工时未测；`present 15.215` 不是纯 GPU。
+
+**23:2x 口径校正（子线程 23f71a09 逐帧复核）：** 六样本（1728/1760/1792/1824/1856/1888，全为 detail=1）的 `[perf]` 均值是 ge 266.997/draw 227.288/tex 1.781/proj 0.416；260.793/227.101/1.777/0.422 是 light/全窗口值，不是同一帧集。`260.793−167.254−5.587=87.952` 混用了 light GE 与六样本 wait/issue；同帧 `266.997−167.254−5.587=94.156`；六样本主线程有效约 99.74（旧 93.539），owner+worker 约 439.15（旧 432.946）；对旧全帧 271.357 差约 +167.79（旧 +161.589）；wait/issue/worker 归属不变。`565.2` 是全窗口、`499.2` 是六帧 indexed、`66.0` 是全窗口 legacy 偏移；`565.2=499.2+66` 只是量级关系；`807,851 B` 是六帧均值。未改代码、未部署、未操作 PSV；PSV 仍为 1.93；Codex 额度待 2026-12-27 06:03。
