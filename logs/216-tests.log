@@ -1,0 +1,229 @@
+ok   AES-128 encrypts the FIPS-197 vector
+ok   AES-128 decrypts the FIPS-197 vector
+ok   CMAC of the empty message
+ok   CMAC of 16 bytes
+ok   CMAC of 40 bytes
+ok   CMAC of 64 bytes
+ok   PARAM.SFO parses what it serializes
+ok   PARAM.SFO keeps strings
+ok   PARAM.SFO keeps integers
+ok   PARAM.SFO keeps binary values
+ok   PARAM.SFO serializes identically after a round trip
+ok   PARAM.SFO reports data offsets
+ok   mode 1: encryption adds the header and pads to 16
+ok   mode 1: encrypted data differs from the plaintext
+ok   mode 1: decryption restores the plaintext
+ok   mode 3: encryption adds the header and pads to 16
+ok   mode 3: encrypted data differs from the plaintext
+ok   mode 3: decryption restores the plaintext
+ok   mode 3: another game key does not decrypt it
+ok   mode 3: the file hash depends on the game key
+ok   mode 5: encryption adds the header and pads to 16
+ok   mode 5: encrypted data differs from the plaintext
+ok   mode 5: decryption restores the plaintext
+ok   mode 5: another game key does not decrypt it
+ok   mode 5: the file hash depends on the game key
+ok   a save is written
+ok   the save uses the PSP folder layout
+ok   PARAM.SFO carries valid hashes
+ok   the save loads back
+ok   the titles load back
+ok   a modified data file is rejected
+ok   a missing save reports no data
+ok   a save is deleted
+ok   only the confirmed MHP2G save folder is recognized
+ok   a save of this game passes
+ok   the save's name is read
+ok   a save of another game is refused
+ok   a save made with another key is refused
+ok   an encrypted save needs the key
+ok   a folder without PARAM.SFO is refused
+ok   a damaged data file is refused
+ok   the undamaged copy passes
+ok   a damaged PARAM.SFO is refused
+ok   a missing data file is refused
+ok   a save folder is found as itself
+ok   a memory stick's saves are found under PSP/SAVEDATA
+ok   only the confirmed MHP2G save can be imported
+ok   a PSP folder's saves are found under SAVEDATA
+ok   a folder without saves has none
+ok   backup folders are named by date and time, without colons
+ok   backups go to SAVEDATA/IMPORT_BACKUP/<time>
+ok   a second backup in the same second gets its own folder
+ok   a save is imported where none was
+ok   the imported save loads
+ok   a replaced save is moved to the backup folder
+ok   the backup holds the replaced save unchanged
+ok   the new save loads
+ok   no partial copy is left behind
+ok   the save in use cannot be imported over itself
+ok   a refused save is not copied
+ok   the installed saves are exported
+ok   the export is identical to the installed save
+ok   a second export does not replace the first
+ok   there is nothing to export without saves
+ok   the installed saves are backed up
+ok   a timed backup is a folder named by its time
+ok   a timed backup copies the save
+ok   a second timed backup gets its own folder
+ok   an untimed backup uses the folder as it is
+ok   no earlier untimed backup is in the way
+ok   an untimed backup is written
+ok   an earlier untimed backup is found
+ok   another save is imported
+ok   an earlier backup is not replaced without asking
+ok   an earlier backup is replaced when the player agrees
+ok   no partial backup is left behind
+ok   a backup never replaces the save itself
+ok   empty backup SFO aborts replacement and restores the original
+ok   blocked restore reports retained backup path and preserves bytes
+ok   retry after explicit recovery keeps original bytes and loads replacement
+ok   a release build's version is its tag
+ok   commits after a tag belong to the tag's release
+ok   a modified checkout belongs to the tag's release
+ok   a pre-release tag with a dash is kept whole
+ok   a pre-release build's version is its tag
+ok   a checkout without tags keeps its hash
+ok   an unknown version stays unknown
+0 failure(s)
+ok   synthetic image size is read
+ok   nested data file is indexed
+ok   lookup ignores case and separators
+ok   an absent file is not invented
+ok   root listing omits dot entries
+ok   nested directory listing is case insensitive
+ok   version suffix is removed in listings
+ok   file bytes are read at the directory's extent
+ok   an image without a primary volume descriptor is rejected
+PASS: ISO image reading (0 failures)
+ok   blend_affine gives the ends at 0 and 1
+ok   halfway turns half the angle
+ok   halfway moves half the distance
+ok   a blended rotation keeps its scale
+ok   rotation_angle_degrees measures a quarter turn
+ok   orthographic projections are told apart
+ok   the orbit's turn is found
+ok   its centre is the orbited point and the slide runs along the axis
+ok   all the way is the motion itself
+ok   halfway, a point 2600 units from the centre stays 2600 from it
+ok   an affine transform has an inverse
+ok   times its inverse it is the identity
+ok   still scenery moves along the orbit's arc
+ok   the character the camera follows does not move on screen
+ok   a moving character is halfway along its own path, seen from halfway along the orbit
+ok   a flipbook's step to its next cell is held
+ok   and so is its wrap back to the first
+ok   a scrolling texture blends
+ok   so does a fast scroll of 0.056
+ok   with the old limit the flipbook step blended
+ok   swapped instances pair with themselves, by where they are
+ok   the rest of the frame still blends
+ok   paired in drawing order, swapped instances 600 units apart are not blended into each other
+ok   a new instance drawn first does not pull the others towards it
+ok   in drawing order each would be blended 60 units towards another
+ok   past the instance limit drawing order is kept
+ok   a character's own walk during a turn is kept
+ok   and measured apart from the camera's turn
+ok   with the guard off every pair is kept, as before
+ok   a still scene matches every draw and is no cut
+ok   a camera turning 1.5 degrees and moving 8 units blends
+ok   the camera's turn and the eye's own move are measured, in eye space
+ok   a 7 degree orbit at 400 units moves the eye 49 units, however far the scenery swings
+ok   a 40 degree turn is a cut
+ok   a 300 unit jump is a cut
+ok   a frame with most draws new is a cut
+ok   instances pair in order and an extra one stays unmatched
+ok   draws into other framebuffers and 2D draws are never matched
+ok   a frame without 3D draws, like a loading screen, is not blended
+ok   a turn speeding up to 36 degrees a frame keeps blending
+ok   past 30 degrees it counts as continued motion
+ok   a 120 degree jump during a turn is still a cut
+ok   a 40 degree jump from a slow camera is a cut
+ok   an eye orbiting faster and faster keeps blending
+ok   after forget_motion the plain limits apply again
+ok   45, 60, 90 and 120 are 1.5, 2, 3 and 4 presents per game frame
+ok   a display reporting 59.94 or 89.9 Hz counts as 60 or 90
+ok   144 Hz is 4.8 per game frame
+ok   presents that fall on a frame's own moment: every frame, every other one at 45, every fifth at 144
+ok   60: each frame as it is, then halfway to the next
+ok   45: blend factors 1, 2/3, 1/3 over two game frames
+ok   90: thirds
+ok   120: quarters, even when the game's code takes 25 ms of each frame
+ok   60 presents twice per game frame
+ok   a late frame never makes the picture go back
+ok   at 60 the delay is half a frame plus the game's code time and a millisecond
+ok   nothing is due before the delay has passed
+ok   the newest frame's own moment shows it as it is
+ok   presents not made in time are skipped, not queued
+ok   while few frames are known, the longest code time sets the delay
+ok   a flip off the grid moves the grid to it
+ok   one present per frame stops the clock
+ok   a few slow frames among many do not lengthen the delay
+ok   one frame in five that slow does
+ok   30 stays 30 whatever happens
+ok   the governor starts at the rate asked for
+ok   a game at full speed keeps its rate
+ok   one slow second is not enough
+ok   two slow seconds drop straight to the rate that fits (120 to 60)
+ok   a slow second without presents to save is not blamed on them
+ok   with time to spare it tries the next rate up
+ok   120 is not tried again right after it failed
+ok   once its wait is over, 120 is tried again
+ok   a load that slows the game does not drop the rate
+ok   far behind with 8 ms presents: 30
+ok   with room it climbs from 30 straight to 90 while 120 still waits
+ok   and to 120 once its wait is over
+ok   a slow second with the kernel waiting is not blamed on the presents
+ok   presents the display cannot take step down
+ok   with the automatic step-down off the rate never changes
+ok   turned on again, it steps down
+ok   no spare time at full speed steps down too (90 to 60)
+ok   presents that keep coming late step down one rate
+ok   a 144 Hz display is a rate of its own
+ok   far behind, it drops all the way to 30
+ok   45 steps down to 30
+all passed
+PASS: GE contracts (0 failures)
+PASS: texture formats/snapshots/cache (0 failures)
+CPU decode pass=0 RGB=256/256
+GXM format=3 960x544 pitch=960 RGB=16/16
+CPU decode pass=1 RGB=256/256
+GXM format=0 960x544 pitch=960 RGB=16/16
+TRI order=0 draws=5 triangles=10 RGB=288/288
+TRI order=1 draws=5 triangles=10 RGB=288/288
+CAMERA distance=2 draws=4 triangles=4 RGB=266/266
+CAMERA distance=4 draws=4 triangles=4 RGB=266/266
+LEGACY mirror=0 x=401 y=166 edge1440x2=-16 got=394ded expected=1b120c
+SCAN mirror=0 pixels=522240 interior=72720 holes=0 spill=0 edge=10 color=0 legacy=1
+TILT mirror=0 triangles=128 RGB=1049/1049
+LEGACY mirror=1 x=558 y=166 edge1440x2=-16 got=79d229 expected=1b120c
+SCAN mirror=1 pixels=522240 interior=72720 holes=0 spill=0 edge=10 color=0 legacy=1
+TILT mirror=1 triangles=128 RGB=1049/1049
+SURFACE pass=0 loads=4 RGB=522240/522240
+SURFACE pass=1 loads=0 RGB=522240/522240
+SURFACE pass=2 loads=4 RGB=522240/522240
+SURFACE pass=3 loads=0 RGB=522240/522240
+CACHE frame=0 loads=4 hits=12 RGB=64/64
+CACHE frame=1 loads=0 hits=16 RGB=64/64
+CACHE frame=2 loads=1 hits=15 RGB=64/64
+CACHE frame=3 loads=1 hits=15 RGB=64/64
+CACHE frame=4 loads=0 hits=16 RGB=64/64
+CACHE frame=5 loads=0 hits=16 RGB=64/64
+BENCH cubes=1 triangles=12 frames=120 total_us=2001947 p50_us=16689 p95_us=16825 max_us=16923 over25=0 pool_low=12582112
+BENCH cubes=16 triangles=192 frames=120 total_us=2001906 p50_us=16677 p95_us=16872 max_us=17090 over25=0 pool_low=12571072
+BENCH cubes=64 triangles=768 frames=120 total_us=2001711 p50_us=16681 p95_us=16895 max_us=16959 over25=0 pool_low=12535744
+SLOPE planes=1 triangles=128 frames=120 total_us=2001762 p50_us=16681 p95_us=16768 max_us=16870 over25=0 pool_low=12575152
+SLOPE planes=4 triangles=512 frames=120 total_us=2001913 p50_us=16684 p95_us=16763 max_us=16911 over25=0 pool_low=12552064
+SLOPE planes=16 triangles=2048 frames=120 total_us=2001858 p50_us=16685 p95_us=16820 max_us=16986 over25=0 pool_low=12459712
+DISPATCH frames=12 unbound=4 RGB=192/192 guard=1
+ENTRY step=0 pc=0890b9c8 arg=03070010 sp=09feffe0
+ENTRY step=1 pc=0890b9e0 arg=00030306 sp=09feffe0
+ENTRY step=2 pc=0890ba98 arg=089b0524 sp=09feffe0
+THREAD name_ptr=089b0524 entry=089095e8 priority=32 stack=32768
+ENTRY step=3 pc=0890ba38 arg=0000002a sp=09feffe0
+ENTRY step=4 pc=0bad1000 arg=0000002a sp=09ff0000
+BOOT parent_return=1 imports_stubbed=4 child_stop=08804290
+Fonts: game text from SimHei (ux0:data/BridgeCheck/p2g/font.ttf), 19 px em, baseline 17
+[font] no font has U+226a; it is left blank
+[font] no font has U+226b; it is left blank
+[font] no font has U+e67a; it is left blank
