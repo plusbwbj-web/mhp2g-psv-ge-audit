@@ -1,0 +1,1207 @@
+[savedata-perf] decrypt_data=2.942 ms
+[savedata-perf] decrypt_data=1.57 ms
+[savedata-perf] decrypt_data=1.477 ms
+[savedata-perf] decrypt_data=1.438 ms
+[savedata-perf] decrypt_data=1.536 ms
+[boot] MHP2G boot host start
+[boot] using accessible ISO copy: ux0:data/BridgeCheck/p2g/game.iso
+[boot] main.elf loaded; disc=ux0:data/BridgeCheck/p2g/game.iso
+[boot] disc regular=1 openable=1 native=1 error=none
+[boot] ux0 free=7637 MiB max=59015 MiB
+[boot] pspemu save PARAM.SFO readonly fd=-2147418110
+[boot] imports=290 hle=189 logging_stubs=126 functions=294
+[boot] entry=089094D4 dispatch_limit=6000000
+[game-render] GXM renderer attached (permissive GE mode)
+[guard] observer=1073938887
+[boot-stub] SysMemUserForUser::0x342061E5 a0=03070010 a1=08100000 a2=00000000 ra=08909508
+[interpreter] no recompiled function at 0x089B4384; interpreting guest code instead
+[psv-media] display mode=0 480x272
+[psv-media] ge enqueue id=1 pc=08999E34 stall=00000000 callback=-1
+[psv-media] ge list id=1 start=08999E34 stop=0899A1A8 finished=1
+[psv-media] ge callback id=0 data=09FBFA60 signal=00000000/00000000 finish=08859688/00000000
+[psv-media] ge enqueue id=2 pc=08999E04 stall=00000000 callback=-1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=1/00000007 blend=0/0/0 a=0/0/0/0 mat=00000000 col=00000000 cull=0
+[psv-media] ge list id=2 start=08999E04 stop=08999E34 finished=1
+[module] loaded stock module unknown (HLE)
+[module] sceKernelStartModule
+[psv-media] display frame buffer set #1 =04044000 stride=512 format=1
+[lanes] frame=1 calls=1 tris=2 submits=1 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[game-render] frame=1 calls=1 triangles=2 good=1 clear=1 content=0 submits=1 reused=0
+[psv-media] ge enqueue id=3 pc=08999DD4 stall=00000000 callback=-1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=1/00000007 blend=0/0/0 a=0/0/0/0 mat=00000000 col=00000000 cull=0
+[psv-media] ge list id=3 start=08999DD4 stop=08999E04 finished=1
+[psv-media] ge enqueue id=4 pc=08A884A8 stall=00000000 callback=0
+[psv-media] ge signal=00010000 finish pc=0899A1AC function=08859688
+[psv-media] ge list id=4 start=08A884A8 stop=0899A1B0 finished=1
+[pad] automatic=1 source=peek
+[psv-media] ctrl read address=09FBFA70 count=1 buttons=00000000 lx=128 ly=128
+[psv-media] display frame buffer set #2 =04000000 stride=512 format=1
+[game-render] frame=2 calls=1 triangles=2 good=1 clear=1 content=0 submits=1 reused=0
+[psv-media] ge enqueue id=5 pc=08999E04 stall=00000000 callback=-1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=1/5/1 clear=1/00000007 blend=1/2/3 a=1/7/192/255 mat=00000000 col=00000000 cull=0
+[psv-media] ge list id=5 start=08999E04 stop=08999E34 finished=1
+[psv-media] ge signal=00010000 finish pc=0899A1AC function=08859688
+[psv-media] display frame buffer set #3 =04044000 stride=512 format=1
+[scene] frame=3 wall_us=26053 ge_us=8464 present_us=143 audio_us=0 detail=0 calls=1 tris=2 submits=1
+[game-render] frame=3 calls=1 triangles=2 good=1 clear=1 content=0 submits=1 reused=0
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=1/5/1 clear=1/00000007 blend=1/2/3 a=1/7/128/255 mat=00000000 col=00000000 cull=0
+[psv-media] display frame buffer set #4 =04000000 stride=512 format=1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[static-aot] demo_task units=1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[static-aot] demo_sub units=1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(480.000,272.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(194.000,239.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(218.000,263.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(218.000,240.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(242.000,264.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(242.000,239.000,0.000) uv0=(48.000,272.000) n0=(0.000,0.000,0.000) v1=(266.000,263.000,0.000) uv1=(72.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(290.000,236.000,0.000) uv0=(72.000,272.000) n0=(0.000,0.000,0.000) v1=(314.000,260.000,0.000) uv1=(96.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(314.000,234.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(338.000,258.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(338.000,232.000,0.000) uv0=(96.000,272.000) n0=(0.000,0.000,0.000) v1=(362.000,256.000,0.000) uv1=(120.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(362.000,232.000,0.000) uv0=(120.000,272.000) n0=(0.000,0.000,0.000) v1=(386.000,256.000,0.000) uv1=(144.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(386.000,232.000,0.000) uv0=(144.000,272.000) n0=(0.000,0.000,0.000) v1=(410.000,256.000,0.000) uv1=(168.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(410.000,234.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(434.000,258.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(434.000,236.000,0.000) uv0=(168.000,272.000) n0=(0.000,0.000,0.000) v1=(458.000,260.000,0.000) uv1=(192.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[scene] frame=16 wall_us=102774 ge_us=85042 present_us=153 audio_us=0 detail=1 calls=12 tris=24 submits=12
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(480.000,272.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(194.000,239.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(218.000,263.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(218.000,240.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(242.000,264.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(242.000,239.000,0.000) uv0=(48.000,272.000) n0=(0.000,0.000,0.000) v1=(266.000,263.000,0.000) uv1=(72.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(290.000,236.000,0.000) uv0=(72.000,272.000) n0=(0.000,0.000,0.000) v1=(314.000,260.000,0.000) uv1=(96.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(314.000,234.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(338.000,258.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(338.000,232.000,0.000) uv0=(96.000,272.000) n0=(0.000,0.000,0.000) v1=(362.000,256.000,0.000) uv1=(120.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(362.000,232.000,0.000) uv0=(120.000,272.000) n0=(0.000,0.000,0.000) v1=(386.000,256.000,0.000) uv1=(144.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(386.000,232.000,0.000) uv0=(144.000,272.000) n0=(0.000,0.000,0.000) v1=(410.000,256.000,0.000) uv1=(168.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(410.000,234.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(434.000,258.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(434.000,236.000,0.000) uv0=(168.000,272.000) n0=(0.000,0.000,0.000) v1=(458.000,260.000,0.000) uv1=(192.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(480.000,272.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[guest] [PSP](SYS)===== Capcom Sound Engine for [PSP] Ver1.8 =====
+[psv-media] audio reserve channel=0 samples=448 format=0
+[psv-media] audio reserve channel=1 samples=256 format=0
+[psv-media] audio reserve channel=2 samples=256 format=0
+[psv-media] audio reserve channel=3 samples=256 format=0
+[out] port=256 frames=256 silent=1
+[pcm-queue] active=1
+[guest] [PSP](SYS)===== Capcom Sound Engine CORE Ver2.0 =====
+[progress] dispatch=10000 pc=0x08898384
+[scene] frame=19 wall_us=32554 ge_us=490 present_us=5959 audio_us=246 detail=0 calls=12 tris=24 submits=12
+[savedata] AUTOLOAD (0) game="ULJM05500" save="<>" file="MHP2NDG.BIN"
+[savedata-perf] decrypt_data=1060.78 ms
+[savedata-perf] load_save=2363.26 ms
+[savedata] loaded 1483008 bytes from ux0:data/BridgeCheck/p2g/ms0/PSP/SAVEDATA/ULJM05500 (decrypted)
+[savedata-perf] run_request=2420.39 ms, outcome=0x00000000
+[scene] frame=32 wall_us=33437 ge_us=5585 present_us=138 audio_us=5185 detail=1 calls=27 tris=764 submits=27
+[lanes] frame=32 calls=27 tris=764 submits=27 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=35 wall_us=33983 ge_us=5291 present_us=150 audio_us=2990 detail=0 calls=27 tris=764 submits=27
+[scene] frame=48 wall_us=32589 ge_us=4617 present_us=128 audio_us=4305 detail=1 calls=27 tris=764 submits=27
+[scene] frame=51 wall_us=31746 ge_us=4604 present_us=126 audio_us=4748 detail=0 calls=27 tris=764 submits=27
+[memory] f60-d27-ok1 user=195035136 cdram=90177536 phycont=27262976 rc=0
+[game-render] frame=60 calls=27 triangles=764 good=1 clear=1 content=26 submits=27 reused=13
+[progress] dispatch=20000 pc=0x088A6448
+[pcm] blocks=256 active=188 peak=13714 invalid=0
+[scene] frame=64 wall_us=34445 ge_us=4693 present_us=135 audio_us=27113 detail=1 calls=27 tris=764 submits=27
+[lanes] frame=64 calls=27 tris=764 submits=27 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=67 wall_us=34791 ge_us=4731 present_us=127 audio_us=27302 detail=0 calls=27 tris=764 submits=27
+[scene] frame=80 wall_us=34829 ge_us=4634 present_us=148 audio_us=27444 detail=1 calls=27 tris=764 submits=27
+[scene] frame=83 wall_us=35147 ge_us=4748 present_us=161 audio_us=27470 detail=0 calls=27 tris=764 submits=27
+[scene] frame=96 wall_us=34131 ge_us=4735 present_us=135 audio_us=26633 detail=1 calls=27 tris=764 submits=27
+[lanes] frame=96 calls=27 tris=764 submits=27 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=99 wall_us=34796 ge_us=4738 present_us=130 audio_us=27422 detail=0 calls=27 tris=764 submits=27
+[pcm] blocks=512 active=190 peak=13714 invalid=0
+[progress] dispatch=30000 pc=0x088973A0
+[scene] frame=112 wall_us=34616 ge_us=4625 present_us=130 audio_us=27230 detail=1 calls=27 tris=764 submits=27
+[scene] frame=115 wall_us=34767 ge_us=4531 present_us=128 audio_us=27587 detail=0 calls=27 tris=764 submits=27
+[memory] f120-d28-ok1 user=195035136 cdram=90177536 phycont=27262976 rc=0
+[game-render] frame=120 calls=28 triangles=766 good=1 clear=1 content=27 submits=28 reused=13
+[scene] frame=128 wall_us=34379 ge_us=576 present_us=126 audio_us=31515 detail=1 calls=3 tris=6 submits=3
+[lanes] frame=128 calls=3 tris=6 submits=3 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[scene] frame=131 wall_us=34017 ge_us=566 present_us=122 audio_us=31070 detail=0 calls=3 tris=6 submits=3
+[scene] frame=144 wall_us=155225 ge_us=321 present_us=139 audio_us=297 detail=1 calls=3 tris=6 submits=3
+[scene] frame=147 wall_us=78988 ge_us=298 present_us=137 audio_us=10548 detail=0 calls=3 tris=6 submits=3
+[progress] dispatch=40000 pc=0x0890BBB0
+[pcm] blocks=768 active=261 peak=13714 invalid=0
+[scene] frame=160 wall_us=34833 ge_us=255 present_us=146 audio_us=32564 detail=1 calls=2 tris=4 submits=2
+[lanes] frame=160 calls=2 tris=4 submits=2 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=163 wall_us=34880 ge_us=251 present_us=123 audio_us=25732 detail=0 calls=2 tris=4 submits=2
+[scene] frame=176 wall_us=34880 ge_us=247 present_us=125 audio_us=32821 detail=1 calls=2 tris=4 submits=2
+[scene] frame=179 wall_us=34429 ge_us=245 present_us=126 audio_us=32368 detail=0 calls=2 tris=4 submits=2
+[memory] f180-d2-ok1 user=195035136 cdram=88080384 phycont=27262976 rc=0
+[game-render] frame=180 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[scene] frame=192 wall_us=34920 ge_us=840 present_us=125 audio_us=32230 detail=1 calls=3 tris=6 submits=3
+[lanes] frame=192 calls=3 tris=6 submits=3 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[scene] frame=195 wall_us=35557 ge_us=210 present_us=139 audio_us=32833 detail=0 calls=3 tris=6 submits=3
+[pcm] blocks=1024 active=261 peak=13714 invalid=0
+[progress] dispatch=50000 pc=0x088590A8
+[scene] frame=208 wall_us=34645 ge_us=879 present_us=125 audio_us=31828 detail=1 calls=3 tris=6 submits=3
+[scene] frame=211 wall_us=35667 ge_us=216 present_us=120 audio_us=33016 detail=0 calls=3 tris=6 submits=3
+[scene] frame=224 wall_us=34520 ge_us=246 present_us=126 audio_us=31828 detail=1 calls=2 tris=4 submits=2
+[lanes] frame=224 calls=2 tris=4 submits=2 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[scene] frame=227 wall_us=35346 ge_us=243 present_us=140 audio_us=32617 detail=0 calls=2 tris=4 submits=2
+[scene] frame=240 wall_us=34844 ge_us=245 present_us=125 audio_us=32732 detail=1 calls=2 tris=4 submits=2
+[memory] f240-d2-ok1 user=195035136 cdram=85983232 phycont=27262976 rc=0
+[game-render] frame=240 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=1280 active=261 peak=13714 invalid=0
+[scene] frame=243 wall_us=34966 ge_us=244 present_us=121 audio_us=32899 detail=0 calls=2 tris=4 submits=2
+[progress] dispatch=60000 pc=0x0890C078
+[scene] frame=256 wall_us=34593 ge_us=245 present_us=125 audio_us=32527 detail=1 calls=2 tris=4 submits=2
+[lanes] frame=256 calls=2 tris=4 submits=2 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=259 wall_us=34573 ge_us=245 present_us=121 audio_us=32499 detail=0 calls=2 tris=4 submits=2
+[scene] frame=272 wall_us=34235 ge_us=220 present_us=143 audio_us=32175 detail=1 calls=3 tris=6 submits=3
+[scene] frame=275 wall_us=34719 ge_us=812 present_us=122 audio_us=32046 detail=0 calls=3 tris=6 submits=3
+[boot-stub] sceMpeg::sceMpegRingbufferQueryMemSize a0=00000640 a1=096B73F0 a2=096B7410 ra=09C15CCC
+[boot-stub] sceMpeg::sceMpegRingbufferConstruct a0=09C16FF8 a1=00000640 a2=0924C0D0 ra=09C15CF4
+[boot-stub] sceMpeg::sceMpegQueryMemSize a0=00000000 a1=00000640 a2=0924C0D0 ra=09C15CFC
+[boot-stub] sceMpeg::sceMpegCreate a0=09C16FF4 a1=09594B00 a2=00000000 ra=09C15D24
+[boot-stub] sceMpeg::sceMpegMallocAvcEsBuf a0=09C16FF4 a1=00000000 a2=00000000 ra=09C15D40
+[boot-stub] sceMpeg::sceMpegQueryAtracEsSize a0=09C16FF4 a1=09C17130 a2=09C17134 ra=09C15D78
+[boot-stub] sceMpeg::sceMpegQueryStreamOffset a0=09C16FF4 a1=09C167C4 a2=09C16FC8 ra=09C15564
+[boot-stub] sceMpeg::sceMpegQueryStreamSize a0=09C167C4 a1=09C16FCC a2=09C16FC8 ra=09C15570
+[mpeg] end of stream (decoder unavailable)
+[boot-stub] sceMpeg::0x740FCCD1 a0=09C16FF4 a1=00000000 a2=09FE94A8 ra=09C15A64
+[scene] frame=288 wall_us=34841 ge_us=255 present_us=127 audio_us=32676 detail=1 calls=3 tris=6 submits=3
+[lanes] frame=288 calls=3 tris=6 submits=3 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=291 wall_us=34659 ge_us=246 present_us=125 audio_us=32404 detail=0 calls=3 tris=6 submits=3
+[pcm] blocks=1536 active=261 peak=13714 invalid=0
+[progress] dispatch=70000 pc=0x0884F454
+[memory] f300-d3-ok1 user=195035136 cdram=84934656 phycont=27262976 rc=0
+[game-render] frame=300 calls=3 triangles=6 good=1 clear=1 content=2 submits=3 reused=0
+[scene] frame=304 wall_us=35071 ge_us=2200 present_us=134 audio_us=30298 detail=1 calls=34 tris=68 submits=34
+[scene] frame=307 wall_us=34806 ge_us=1963 present_us=125 audio_us=30401 detail=0 calls=34 tris=68 submits=34
+[scene] frame=320 wall_us=34877 ge_us=2041 present_us=131 audio_us=30381 detail=1 calls=34 tris=68 submits=34
+[lanes] frame=320 calls=34 tris=68 submits=34 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[scene] frame=323 wall_us=34774 ge_us=2033 present_us=141 audio_us=30279 detail=0 calls=34 tris=68 submits=34
+[scene] frame=336 wall_us=34745 ge_us=253 present_us=144 audio_us=32672 detail=1 calls=2 tris=4 submits=2
+[pcm] blocks=1792 active=261 peak=13714 invalid=0
+[progress] dispatch=80000 pc=0x088A68BC
+[scene] frame=339 wall_us=22703 ge_us=253 present_us=2179 audio_us=18589 detail=0 calls=2 tris=4 submits=2
+[scene] frame=352 wall_us=34972 ge_us=860 present_us=126 audio_us=32246 detail=1 calls=2 tris=4 submits=2
+[lanes] frame=352 calls=2 tris=4 submits=2 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=355 wall_us=35608 ge_us=240 present_us=140 audio_us=32877 detail=0 calls=2 tris=4 submits=2
+[memory] f360-d2-ok1 user=195035136 cdram=82837504 phycont=27262976 rc=0
+[game-render] frame=360 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[scene] frame=368 wall_us=35520 ge_us=1992 present_us=122 audio_us=30492 detail=1 calls=34 tris=68 submits=34
+[scene] frame=371 wall_us=34949 ge_us=1919 present_us=143 audio_us=30586 detail=0 calls=34 tris=68 submits=34
+[pcm] blocks=2048 active=261 peak=13714 invalid=0
+[scene] frame=384 wall_us=37446 ge_us=2077 present_us=161 audio_us=30274 detail=1 calls=34 tris=68 submits=34
+[lanes] frame=384 calls=34 tris=68 submits=34 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[progress] dispatch=90000 pc=0x088901CC
+[scene] frame=387 wall_us=35039 ge_us=1949 present_us=141 audio_us=30023 detail=0 calls=34 tris=68 submits=34
+[scene] frame=400 wall_us=37532 ge_us=284 present_us=128 audio_us=32813 detail=1 calls=2 tris=4 submits=2
+[scene] frame=403 wall_us=34991 ge_us=249 present_us=122 audio_us=32946 detail=0 calls=2 tris=4 submits=2
+[scene] frame=416 wall_us=34952 ge_us=246 present_us=124 audio_us=32891 detail=1 calls=2 tris=4 submits=2
+[lanes] frame=416 calls=2 tris=4 submits=2 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=419 wall_us=34828 ge_us=246 present_us=121 audio_us=32749 detail=0 calls=2 tris=4 submits=2
+[memory] f420-d2-ok1 user=195035136 cdram=82837504 phycont=27262976 rc=0
+[game-render] frame=420 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=2304 active=261 peak=13714 invalid=0
+[progress] dispatch=100000 pc=0x088A687C
+[scene] frame=432 wall_us=45899 ge_us=2027 present_us=132 audio_us=13257 detail=1 calls=34 tris=68 submits=34
+[scene] frame=435 wall_us=35084 ge_us=1926 present_us=122 audio_us=30773 detail=0 calls=34 tris=68 submits=34
+[scene] frame=448 wall_us=29314 ge_us=2021 present_us=126 audio_us=24992 detail=1 calls=34 tris=68 submits=34
+[lanes] frame=448 calls=34 tris=68 submits=34 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=451 wall_us=34659 ge_us=1914 present_us=121 audio_us=30351 detail=0 calls=34 tris=68 submits=34
+[scene] frame=464 wall_us=29402 ge_us=248 present_us=153 audio_us=27422 detail=1 calls=2 tris=4 submits=2
+[scene] frame=467 wall_us=35043 ge_us=241 present_us=121 audio_us=33000 detail=0 calls=2 tris=4 submits=2
+[pcm] blocks=2560 active=261 peak=13714 invalid=0
+[progress] dispatch=110000 pc=0x088900E8
+[scene] frame=480 wall_us=34427 ge_us=271 present_us=126 audio_us=243 detail=1 calls=2 tris=4 submits=2
+[lanes] frame=480 calls=2 tris=4 submits=2 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[memory] f480-d2-ok1 user=195035136 cdram=82837504 phycont=27262976 rc=0
+[game-render] frame=480 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[scene] frame=483 wall_us=32221 ge_us=241 present_us=122 audio_us=270 detail=0 calls=2 tris=4 submits=2
+[scene] frame=496 wall_us=34145 ge_us=2099 present_us=126 audio_us=224 detail=1 calls=34 tris=68 submits=34
+[scene] frame=499 wall_us=32516 ge_us=1997 present_us=123 audio_us=271 detail=0 calls=34 tris=68 submits=34
+[scene] frame=512 wall_us=34525 ge_us=2064 present_us=124 audio_us=226 detail=1 calls=34 tris=68 submits=34
+[lanes] frame=512 calls=34 tris=68 submits=34 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[pcm] blocks=2816 active=261 peak=13714 invalid=0
+[scene] frame=515 wall_us=32724 ge_us=1885 present_us=127 audio_us=275 detail=0 calls=34 tris=68 submits=34
+[progress] dispatch=120000 pc=0x0890BAC8
+[scene] frame=528 wall_us=29343 ge_us=255 present_us=148 audio_us=27293 detail=1 calls=2 tris=4 submits=2
+[scene] frame=531 wall_us=34804 ge_us=247 present_us=124 audio_us=32699 detail=0 calls=2 tris=4 submits=2
+[memory] f540-d2-ok1 user=195035136 cdram=82837504 phycont=27262976 rc=0
+[game-render] frame=540 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[scene] frame=544 wall_us=29244 ge_us=246 present_us=144 audio_us=27274 detail=1 calls=2 tris=4 submits=2
+[lanes] frame=544 calls=2 tris=4 submits=2 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=547 wall_us=34700 ge_us=244 present_us=121 audio_us=32671 detail=0 calls=2 tris=4 submits=2
+[pcm] blocks=3072 active=261 peak=13714 invalid=0
+[scene] frame=560 wall_us=28764 ge_us=2025 present_us=128 audio_us=18132 detail=1 calls=34 tris=68 submits=34
+[scene] frame=563 wall_us=34640 ge_us=1915 present_us=143 audio_us=30346 detail=0 calls=34 tris=68 submits=34
+[progress] dispatch=130000 pc=0x0890BAC8
+[scene] frame=576 wall_us=29142 ge_us=2010 present_us=175 audio_us=24816 detail=1 calls=34 tris=68 submits=34
+[lanes] frame=576 calls=34 tris=68 submits=34 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=579 wall_us=34857 ge_us=1967 present_us=144 audio_us=30494 detail=0 calls=34 tris=68 submits=34
+[scene] frame=592 wall_us=29180 ge_us=251 present_us=126 audio_us=27137 detail=1 calls=2 tris=4 submits=2
+[scene] frame=595 wall_us=34493 ge_us=241 present_us=140 audio_us=32352 detail=0 calls=2 tris=4 submits=2
+[memory] f600-d2-ok1 user=195035136 cdram=82837504 phycont=27262976 rc=0
+[game-render] frame=600 calls=2 triangles=4 good=1 clear=1 content=1 submits=2 reused=0
+[pcm] blocks=3328 active=261 peak=13714 invalid=0
+[scene] frame=608 wall_us=28986 ge_us=248 present_us=223 audio_us=26911 detail=1 calls=2 tris=4 submits=2
+[lanes] frame=608 calls=2 tris=4 submits=2 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=611 wall_us=33780 ge_us=239 present_us=122 audio_us=31760 detail=0 calls=2 tris=4 submits=2
+[psv-media] ctrl buttons=00000008 (auto)
+[progress] dispatch=140000 pc=0x08800004
+[scene] frame=624 wall_us=28581 ge_us=219 present_us=134 audio_us=25862 detail=1 calls=3 tris=6 submits=3
+[scene] frame=627 wall_us=34687 ge_us=828 present_us=142 audio_us=31103 detail=0 calls=3 tris=6 submits=3
+[scene] frame=640 wall_us=32875 ge_us=2839 present_us=133 audio_us=243 detail=1 calls=62 tris=182 submits=62
+[lanes] frame=640 calls=62 tris=182 submits=62 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[scene] frame=643 wall_us=34413 ge_us=2592 present_us=132 audio_us=245 detail=0 calls=62 tris=182 submits=62
+[psv-media] ctrl buttons=00000000 (auto)
+[pcm] blocks=3584 active=443 peak=30792 invalid=0
+[progress] dispatch=150000 pc=0x088815D4
+[scene] frame=656 wall_us=35356 ge_us=2899 present_us=128 audio_us=27739 detail=1 calls=61 tris=180 submits=61
+[scene] frame=659 wall_us=29404 ge_us=2708 present_us=129 audio_us=22908 detail=0 calls=61 tris=180 submits=61
+[memory] f660-d61-ok1 user=195035136 cdram=81788928 phycont=27262976 rc=0
+[game-render] frame=660 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[scene] frame=672 wall_us=35190 ge_us=2931 present_us=143 audio_us=28236 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=672 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=675 wall_us=29071 ge_us=2704 present_us=130 audio_us=23400 detail=0 calls=61 tris=180 submits=61
+[progress] dispatch=160000 pc=0x088A51D8
+[scene] frame=688 wall_us=34684 ge_us=2857 present_us=147 audio_us=28775 detail=1 calls=61 tris=180 submits=61
+[scene] frame=691 wall_us=29435 ge_us=2713 present_us=144 audio_us=23768 detail=0 calls=61 tris=180 submits=61
+[pcm] blocks=3840 active=582 peak=30792 invalid=0
+[scene] frame=704 wall_us=34606 ge_us=2846 present_us=129 audio_us=28617 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=704 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[scene] frame=707 wall_us=29256 ge_us=2871 present_us=127 audio_us=23219 detail=0 calls=61 tris=180 submits=61
+[progress] dispatch=170000 pc=0x0885973C
+[scene] frame=720 wall_us=34729 ge_us=2917 present_us=126 audio_us=28708 detail=1 calls=61 tris=180 submits=61
+[memory] f720-d61-ok1 user=195035136 cdram=81788928 phycont=27262976 rc=0
+[game-render] frame=720 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[scene] frame=723 wall_us=34584 ge_us=2779 present_us=124 audio_us=28692 detail=0 calls=61 tris=180 submits=61
+[scene] frame=736 wall_us=34722 ge_us=2892 present_us=146 audio_us=28788 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=736 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[pcm] blocks=4096 active=582 peak=30792 invalid=0
+[scene] frame=739 wall_us=33584 ge_us=2653 present_us=122 audio_us=27830 detail=0 calls=61 tris=180 submits=61
+[progress] dispatch=180000 pc=0x08898384
+[scene] frame=752 wall_us=34957 ge_us=2812 present_us=147 audio_us=29147 detail=1 calls=61 tris=180 submits=61
+[scene] frame=755 wall_us=29089 ge_us=2672 present_us=122 audio_us=23529 detail=0 calls=61 tris=180 submits=61
+[scene] frame=768 wall_us=34519 ge_us=2844 present_us=126 audio_us=28686 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=768 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=771 wall_us=28862 ge_us=2697 present_us=124 audio_us=23266 detail=0 calls=61 tris=180 submits=61
+[progress] dispatch=190000 pc=0x088A1EEC
+[memory] f780-d61-ok1 user=195035136 cdram=81788928 phycont=27262976 rc=0
+[game-render] frame=780 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[pcm] blocks=4352 active=582 peak=30792 invalid=0
+[scene] frame=784 wall_us=35393 ge_us=3030 present_us=147 audio_us=29216 detail=1 calls=61 tris=180 submits=61
+[scene] frame=787 wall_us=28950 ge_us=2724 present_us=160 audio_us=23215 detail=0 calls=61 tris=180 submits=61
+[scene] frame=800 wall_us=34807 ge_us=2938 present_us=148 audio_us=28722 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=800 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[scene] frame=803 wall_us=28977 ge_us=2718 present_us=385 audio_us=23091 detail=0 calls=61 tris=180 submits=61
+[progress] dispatch=200000 pc=0x08891194
+[scene] frame=816 wall_us=33470 ge_us=3446 present_us=147 audio_us=297 detail=1 calls=61 tris=180 submits=61
+[scene] frame=819 wall_us=33709 ge_us=3347 present_us=125 audio_us=244 detail=0 calls=61 tris=180 submits=61
+[pcm] blocks=4608 active=582 peak=30792 invalid=0
+[scene] frame=832 wall_us=32938 ge_us=2890 present_us=130 audio_us=324 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=832 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=835 wall_us=32773 ge_us=2669 present_us=125 audio_us=230 detail=0 calls=61 tris=180 submits=61
+[memory] f840-d61-ok1 user=195035136 cdram=81788928 phycont=27262976 rc=0
+[game-render] frame=840 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[progress] dispatch=210000 pc=0x0890BAC8
+[scene] frame=848 wall_us=34951 ge_us=2881 present_us=126 audio_us=29076 detail=1 calls=61 tris=180 submits=61
+[scene] frame=851 wall_us=35151 ge_us=2663 present_us=123 audio_us=29465 detail=0 calls=61 tris=180 submits=61
+[scene] frame=864 wall_us=34954 ge_us=2854 present_us=128 audio_us=29034 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=864 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=867 wall_us=35129 ge_us=2715 present_us=124 audio_us=29372 detail=0 calls=61 tris=180 submits=61
+[pcm] blocks=4864 active=582 peak=30792 invalid=0
+[progress] dispatch=220000 pc=0x088A687C
+[scene] frame=880 wall_us=34889 ge_us=2857 present_us=146 audio_us=28996 detail=1 calls=61 tris=180 submits=61
+[scene] frame=883 wall_us=34771 ge_us=2656 present_us=146 audio_us=29000 detail=0 calls=61 tris=180 submits=61
+[scene] frame=896 wall_us=35121 ge_us=2851 present_us=166 audio_us=29170 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=896 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=899 wall_us=35214 ge_us=2700 present_us=144 audio_us=29421 detail=0 calls=61 tris=180 submits=61
+[memory] f900-d61-ok1 user=195035136 cdram=81788928 phycont=27262976 rc=0
+[game-render] frame=900 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[progress] dispatch=230000 pc=0x0885143C
+[scene] frame=912 wall_us=34891 ge_us=2862 present_us=129 audio_us=28183 detail=1 calls=61 tris=180 submits=61
+[scene] frame=915 wall_us=35444 ge_us=2652 present_us=144 audio_us=29020 detail=0 calls=61 tris=180 submits=61
+[pcm] blocks=5120 active=582 peak=30792 invalid=0
+[scene] frame=928 wall_us=35330 ge_us=2842 present_us=123 audio_us=28833 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=928 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[scene] frame=931 wall_us=34641 ge_us=2665 present_us=127 audio_us=28896 detail=0 calls=61 tris=180 submits=61
+[progress] dispatch=240000 pc=0x09C14AD8
+[scene] frame=944 wall_us=35303 ge_us=2869 present_us=123 audio_us=28711 detail=1 calls=61 tris=180 submits=61
+[scene] frame=947 wall_us=34625 ge_us=2644 present_us=123 audio_us=28836 detail=0 calls=61 tris=180 submits=61
+[pcm] blocks=5376 active=582 peak=30792 invalid=0
+[scene] frame=960 wall_us=34468 ge_us=2810 present_us=126 audio_us=28593 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=960 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[memory] f960-d61-ok1 user=195035136 cdram=81788928 phycont=27262976 rc=0
+[game-render] frame=960 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[scene] frame=963 wall_us=34733 ge_us=2699 present_us=124 audio_us=28954 detail=0 calls=61 tris=180 submits=61
+[progress] dispatch=250000 pc=0x0890BAD0
+[scene] frame=976 wall_us=34923 ge_us=2879 present_us=146 audio_us=29026 detail=1 calls=61 tris=180 submits=61
+[scene] frame=979 wall_us=34636 ge_us=2671 present_us=144 audio_us=28940 detail=0 calls=61 tris=180 submits=61
+[scene] frame=992 wall_us=34718 ge_us=2814 present_us=126 audio_us=28969 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=992 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=995 wall_us=34901 ge_us=2668 present_us=123 audio_us=29218 detail=0 calls=61 tris=180 submits=61
+[progress] dispatch=260000 pc=0x0884D1FC
+[pcm] blocks=5632 active=582 peak=30792 invalid=0
+[scene] frame=1008 wall_us=34924 ge_us=2889 present_us=148 audio_us=28878 detail=1 calls=61 tris=180 submits=61
+[scene] frame=1011 wall_us=34824 ge_us=2726 present_us=148 audio_us=28995 detail=0 calls=61 tris=180 submits=61
+[memory] f1020-d61-ok1 user=195035136 cdram=81788928 phycont=27262976 rc=0
+[game-render] frame=1020 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[scene] frame=1024 wall_us=35068 ge_us=2947 present_us=151 audio_us=29025 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=1024 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=1027 wall_us=35081 ge_us=2881 present_us=149 audio_us=28809 detail=0 calls=61 tris=180 submits=61
+[progress] dispatch=270000 pc=0x09C14C74
+[scene] frame=1040 wall_us=34622 ge_us=2839 present_us=127 audio_us=28703 detail=1 calls=61 tris=180 submits=61
+[scene] frame=1043 wall_us=34735 ge_us=2721 present_us=125 audio_us=28983 detail=0 calls=61 tris=180 submits=61
+[pcm] blocks=5888 active=582 peak=30792 invalid=0
+[scene] frame=1056 wall_us=34895 ge_us=2859 present_us=127 audio_us=29006 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=1056 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=1059 wall_us=34620 ge_us=2650 present_us=143 audio_us=28887 detail=0 calls=61 tris=180 submits=61
+[progress] dispatch=280000 pc=0x08859194
+[scene] frame=1072 wall_us=34781 ge_us=3013 present_us=127 audio_us=28699 detail=1 calls=61 tris=180 submits=61
+[scene] frame=1075 wall_us=34939 ge_us=2719 present_us=144 audio_us=28950 detail=0 calls=61 tris=180 submits=61
+[psv-media] ctrl buttons=00002000 (auto)
+[memory] f1080-d61-ok1 user=195035136 cdram=81788928 phycont=27262976 rc=0
+[game-render] frame=1080 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[scene] frame=1088 wall_us=34645 ge_us=2901 present_us=146 audio_us=27794 detail=1 calls=61 tris=180 submits=61
+[lanes] frame=1088 calls=61 tris=180 submits=61 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=1091 wall_us=34977 ge_us=2704 present_us=146 audio_us=28125 detail=0 calls=61 tris=180 submits=61
+[progress] dispatch=290000 pc=0x0885973C
+[pcm] blocks=6144 active=668 peak=30792 invalid=0
+[psv-media] ctrl buttons=00000000 (auto)
+[scene] frame=1104 wall_us=34236 ge_us=3391 present_us=152 audio_us=271 detail=1 calls=62 tris=182 submits=62
+[scene] frame=1107 wall_us=32451 ge_us=2541 present_us=123 audio_us=272 detail=0 calls=62 tris=182 submits=62
+[scene] frame=1120 wall_us=33269 ge_us=3474 present_us=129 audio_us=272 detail=1 calls=62 tris=182 submits=62
+[lanes] frame=1120 calls=62 tris=182 submits=62 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[progress] dispatch=300000 pc=0x088595E8
+[scene] frame=1123 wall_us=19905 ge_us=2581 present_us=8428 audio_us=5016 detail=0 calls=62 tris=182 submits=62
+[scene] frame=1136 wall_us=33343 ge_us=2744 present_us=134 audio_us=28614 detail=1 calls=62 tris=182 submits=62
+[pcm] blocks=6400 active=903 peak=30792 invalid=0
+[static-aot] cont_task units=1
+[scene] frame=1139 wall_us=33589 ge_us=1108 present_us=153 audio_us=24586 detail=0 calls=19 tris=96 submits=19
+[memory] f1140-d19-ok1 user=195035136 cdram=81788928 phycont=27262976 rc=0
+[game-render] frame=1140 calls=19 triangles=96 good=1 clear=1 content=18 submits=19 reused=14
+[scene] frame=1152 wall_us=34586 ge_us=1676 present_us=128 audio_us=29887 detail=1 calls=19 tris=96 submits=19
+[lanes] frame=1152 calls=19 tris=96 submits=19 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[progress] dispatch=310000 pc=0x08896DD0
+[savedata] AUTOLOAD (0) game="ULJM05500" save="<>" file="MHP2NDG.BIN"
+[savedata-perf] decrypt_data=1058.49 ms
+[savedata-perf] load_save=2357.51 ms
+[savedata] loaded 1483008 bytes from ux0:data/BridgeCheck/p2g/ms0/PSP/SAVEDATA/ULJM05500 (decrypted)
+[savedata-perf] run_request=2403.29 ms, outcome=0x00000000
+[scene] frame=1155 wall_us=2526208 ge_us=10219 present_us=4652 audio_us=3106 detail=0 calls=18 tris=94 submits=18
+[scene] frame=1168 wall_us=34803 ge_us=1391 present_us=132 audio_us=30139 detail=1 calls=28 tris=114 submits=28
+[scene] frame=1171 wall_us=34795 ge_us=1233 present_us=125 audio_us=30422 detail=0 calls=28 tris=114 submits=28
+[pcm] blocks=6656 active=1157 peak=30792 invalid=0
+[progress] dispatch=320000 pc=0x09C15348
+[scene] frame=1184 wall_us=40583 ge_us=1411 present_us=136 audio_us=14443 detail=1 calls=28 tris=114 submits=28
+[lanes] frame=1184 calls=28 tris=114 submits=28 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=1187 wall_us=40293 ge_us=1227 present_us=158 audio_us=25075 detail=0 calls=28 tris=114 submits=28
+[scene] frame=1200 wall_us=62105 ge_us=44345 present_us=193 audio_us=300 detail=1 calls=1220 tris=4317 submits=129
+[memory] f1200-d1220-ok1 user=195035136 cdram=76546048 phycont=27262976 rc=0
+[game-render] frame=1200 calls=1220 triangles=4317 good=1 clear=1 content=1219 submits=129 reused=1159
+[capture-us] frame=1200 queue=13358 open=6827 pack=34470 write=329875 close=11876 total=396406
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/run216_1200.ppm
+[fp215] frame=1200 capture=1 good=1 draws=1220 submits=129
+[scene] frame=1203 wall_us=72700 ge_us=41923 present_us=159 audio_us=9934 detail=0 calls=1220 tris=4317 submits=129
+[progress] dispatch=330000 pc=0x088A1EE4
+[scene] frame=1216 wall_us=79253 ge_us=44946 present_us=179 audio_us=9589 detail=1 calls=1220 tris=4317 submits=129
+[lanes] frame=1216 calls=1220 tris=4317 submits=129 pages=5,5 work_us=15203,23886 wait_us=20299 issue_us=450 indexed=16 bytes=132260 inline=0 clock_us=1
+[scene] frame=1219 wall_us=76029 ge_us=42717 present_us=176 audio_us=9982 detail=0 calls=1220 tris=4317 submits=129
+[pcm] blocks=6912 active=1413 peak=30792 invalid=0
+[scene] frame=1232 wall_us=62635 ge_us=43122 present_us=179 audio_us=10126 detail=1 calls=1220 tris=4317 submits=129
+[scene] frame=1235 wall_us=61593 ge_us=42971 present_us=154 audio_us=10245 detail=0 calls=1220 tris=4317 submits=129
+[progress] dispatch=340000 pc=0x0890C0B0
+[scene] frame=1248 wall_us=72491 ge_us=43544 present_us=187 audio_us=9262 detail=1 calls=1220 tris=4317 submits=129
+[lanes] frame=1248 calls=1220 tris=4317 submits=129 pages=5,5 work_us=15199,22969 wait_us=19444 issue_us=429 indexed=16 bytes=132260 inline=0 clock_us=1
+[scene] frame=1251 wall_us=71741 ge_us=42220 present_us=186 audio_us=9302 detail=0 calls=1220 tris=4317 submits=129
+[psv-media] ctrl buttons=00002000 (auto)
+[memory] f1260-d1227-ok1 user=195035136 cdram=76546048 phycont=27262976 rc=0
+[game-render] frame=1260 calls=1227 triangles=4331 good=1 clear=1 content=1226 submits=136 reused=1164
+[psv-media] ctrl buttons=00000000 (auto)
+[progress] dispatch=350000 pc=0x0890BAA0
+[scene] frame=1264 wall_us=76926 ge_us=44354 present_us=8746 audio_us=252 detail=1 calls=1227 tris=4331 submits=136
+[scene] frame=1267 wall_us=73789 ge_us=42416 present_us=162 audio_us=9969 detail=0 calls=1227 tris=4331 submits=136
+[pcm] blocks=7168 active=1669 peak=30792 invalid=0
+[scene] frame=1280 wall_us=62140 ge_us=43790 present_us=166 audio_us=10024 detail=1 calls=1227 tris=4331 submits=136
+[lanes] frame=1280 calls=1227 tris=4331 submits=136 pages=5,5 work_us=15444,23487 wait_us=19950 issue_us=445 indexed=16 bytes=132260 inline=0 clock_us=1
+[scene] frame=1283 wall_us=61800 ge_us=42340 present_us=191 audio_us=9981 detail=0 calls=1227 tris=4331 submits=136
+[progress] dispatch=360000 pc=0x088A20F0
+[scene] frame=1296 wall_us=62521 ge_us=43404 present_us=163 audio_us=258 detail=1 calls=1227 tris=4331 submits=136
+[scene] frame=1299 wall_us=60635 ge_us=42004 present_us=184 audio_us=301 detail=0 calls=1227 tris=4331 submits=136
+[scene] frame=1312 wall_us=77464 ge_us=43555 present_us=712 audio_us=9665 detail=1 calls=1227 tris=4331 submits=136
+[lanes] frame=1312 calls=1227 tris=4331 submits=136 pages=5,5 work_us=15170,22930 wait_us=19483 issue_us=411 indexed=16 bytes=132260 inline=0 clock_us=0
+[scene] frame=1315 wall_us=74798 ge_us=42232 present_us=176 audio_us=10172 detail=0 calls=1227 tris=4331 submits=136
+[progress] dispatch=370000 pc=0x08859768
+[pcm] blocks=7424 active=1925 peak=30792 invalid=0
+[memory] f1320-d1227-ok1 user=195035136 cdram=76546048 phycont=27262976 rc=0
+[game-render] frame=1320 calls=1227 triangles=4331 good=1 clear=1 content=1226 submits=136 reused=1164
+[psv-media] ctrl buttons=00002000 (auto)
+[scene] frame=1328 wall_us=67914 ge_us=39623 present_us=169 audio_us=10312 detail=1 calls=1163 tris=4277 submits=72
+[psv-media] ctrl buttons=00000000 (auto)
+[scene] frame=1331 wall_us=61579 ge_us=37508 present_us=166 audio_us=10155 detail=0 calls=1163 tris=4277 submits=72
+[progress] dispatch=380000 pc=0x0890C0B8
+[scene] frame=1344 wall_us=56771 ge_us=38570 present_us=167 audio_us=258 detail=1 calls=1163 tris=4277 submits=72
+[lanes] frame=1344 calls=1163 tris=4277 submits=72 pages=5,5 work_us=15391,23232 wait_us=19725 issue_us=401 indexed=16 bytes=132260 inline=0 clock_us=1
+[scene] frame=1347 wall_us=68572 ge_us=38727 present_us=162 audio_us=10435 detail=0 calls=1163 tris=4277 submits=72
+[scene] frame=1360 wall_us=56137 ge_us=38408 present_us=173 audio_us=285 detail=1 calls=1163 tris=4277 submits=72
+[pcm] blocks=7680 active=2181 peak=30792 invalid=0
+[scene] frame=1363 wall_us=71287 ge_us=38397 present_us=172 audio_us=10487 detail=0 calls=1163 tris=4277 submits=72
+[progress] dispatch=390000 pc=0x088901B0
+[scene] frame=1376 wall_us=58797 ge_us=38506 present_us=2764 audio_us=9531 detail=1 calls=1163 tris=4277 submits=72
+[lanes] frame=1376 calls=1163 tris=4277 submits=72 pages=5,5 work_us=15086,23233 wait_us=19618 issue_us=449 indexed=16 bytes=132260 inline=0 clock_us=1
+[scene] frame=1379 wall_us=55465 ge_us=37645 present_us=158 audio_us=302 detail=0 calls=1163 tris=4277 submits=72
+[memory] f1380-d1163-ok1 user=195035136 cdram=76546048 phycont=27262976 rc=0
+[game-render] frame=1380 calls=1163 triangles=4277 good=1 clear=1 content=1162 submits=72 reused=1132
+[capture-us] frame=1380 queue=15796 open=6530 pack=35283 write=328213 close=15173 total=400995
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/run216_1380.ppm
+[fp215] frame=1380 capture=1 good=1 draws=1163 submits=72
+[scene] frame=1392 wall_us=73016 ge_us=38842 present_us=5576 audio_us=5010 detail=1 calls=1163 tris=4277 submits=72
+[scene] frame=1395 wall_us=56005 ge_us=37369 present_us=209 audio_us=10664 detail=0 calls=1163 tris=4277 submits=72
+[progress] dispatch=400000 pc=0x0885906C
+[pcm] blocks=7936 active=2437 peak=30792 invalid=0
+[scene] frame=1408 wall_us=57807 ge_us=39471 present_us=184 audio_us=253 detail=1 calls=1163 tris=4277 submits=72
+[lanes] frame=1408 calls=1163 tris=4277 submits=72 pages=5,5 work_us=15155,22870 wait_us=19385 issue_us=415 indexed=16 bytes=132260 inline=0 clock_us=1
+[scene] frame=1411 wall_us=70346 ge_us=38754 present_us=174 audio_us=10998 detail=0 calls=1163 tris=4277 submits=72
+[psv-media] ctrl buttons=00002000 (auto)
+[progress] dispatch=410000 pc=0x08898384
+[scene] frame=1424 wall_us=46107 ge_us=19843 present_us=18820 audio_us=251 detail=1 calls=1128 tris=3497 submits=37
+[psv-media] ctrl buttons=00000000 (auto)
+[scene] frame=1427 wall_us=46742 ge_us=19140 present_us=19947 audio_us=297 detail=0 calls=1128 tris=3497 submits=37
+[scene] frame=1440 wall_us=61904 ge_us=20107 present_us=20361 audio_us=259 detail=1 calls=1128 tris=3500 submits=43
+[lanes] frame=1440 calls=1128 tris=3500 submits=43 pages=5,5 work_us=15328,24015 wait_us=20710 issue_us=487 indexed=22 bytes=132698 inline=0 clock_us=0
+[memory] f1440-d1128-ok1 user=195035136 cdram=75497472 phycont=27262976 rc=0
+[game-render] frame=1440 calls=1128 triangles=3500 good=1 clear=1 content=1127 submits=43 reused=1116
+[scene] frame=1443 wall_us=50066 ge_us=20019 present_us=23046 audio_us=296 detail=0 calls=1128 tris=3500 submits=45
+[pcm] blocks=8192 active=2693 peak=32768 invalid=0
+[progress] dispatch=420000 pc=0x0890BAA0
+[scene] frame=1456 wall_us=49860 ge_us=20128 present_us=22080 audio_us=259 detail=1 calls=1128 tris=3462 submits=43
+[scene] frame=1459 wall_us=45787 ge_us=19034 present_us=19709 audio_us=298 detail=0 calls=1128 tris=3465 submits=41
+[scene] frame=1472 wall_us=56511 ge_us=20969 present_us=12601 audio_us=302 detail=1 calls=1128 tris=3488 submits=45
+[lanes] frame=1472 calls=1128 tris=3488 submits=45 pages=5,5 work_us=15745,23898 wait_us=20361 issue_us=465 indexed=24 bytes=133586 inline=0 clock_us=1
+[scene] frame=1475 wall_us=44758 ge_us=19111 present_us=18874 audio_us=252 detail=0 calls=1128 tris=3488 submits=45
+[progress] dispatch=430000 pc=0x08898384
+[scene] frame=1488 wall_us=47146 ge_us=20259 present_us=18826 audio_us=297 detail=1 calls=1128 tris=3490 submits=45
+[scene] frame=1491 wall_us=49594 ge_us=19209 present_us=23399 audio_us=267 detail=0 calls=1128 tris=3490 submits=45
+[pcm] blocks=8448 active=2949 peak=32768 invalid=0
+[memory] f1500-d1128-ok1 user=195035136 cdram=75497472 phycont=27262976 rc=0
+[game-render] frame=1500 calls=1128 triangles=3494 good=1 clear=1 content=1127 submits=47 reused=1116
+[scene] frame=1504 wall_us=47071 ge_us=19863 present_us=19662 audio_us=293 detail=1 calls=1128 tris=3494 submits=47
+[lanes] frame=1504 calls=1128 tris=3494 submits=47 pages=5,5 work_us=15603,23859 wait_us=20226 issue_us=501 indexed=26 bytes=133582 inline=0 clock_us=0
+[progress] dispatch=440000 pc=0x09C14C74
+[scene] frame=1507 wall_us=45783 ge_us=19206 present_us=19636 audio_us=251 detail=0 calls=1128 tris=3494 submits=47
+[scene] frame=1520 wall_us=46219 ge_us=20010 present_us=18951 audio_us=293 detail=1 calls=1128 tris=3494 submits=47
+[scene] frame=1523 wall_us=49522 ge_us=19126 present_us=23517 audio_us=287 detail=0 calls=1128 tris=3494 submits=47
+[progress] dispatch=450000 pc=0x0890C0B0
+[scene] frame=1536 wall_us=46174 ge_us=20045 present_us=18899 audio_us=296 detail=1 calls=1128 tris=3494 submits=47
+[lanes] frame=1536 calls=1128 tris=3494 submits=47 pages=5,5 work_us=15549,23781 wait_us=20247 issue_us=470 indexed=26 bytes=133582 inline=0 clock_us=1
+[pcm] blocks=8704 active=3205 peak=32768 invalid=0
+[scene] frame=1539 wall_us=46602 ge_us=20108 present_us=19648 audio_us=252 detail=0 calls=1128 tris=3494 submits=47
+[scene] frame=1552 wall_us=49644 ge_us=31911 present_us=11286 audio_us=292 detail=1 calls=1129 tris=3496 submits=48
+[scene] frame=1555 wall_us=48380 ge_us=30846 present_us=175 audio_us=11696 detail=0 calls=1129 tris=3496 submits=48
+[memory] f1560-d1129-ok1 user=195035136 cdram=75497472 phycont=27262976 rc=0
+[game-render] frame=1560 calls=1129 triangles=3496 good=1 clear=1 content=1128 submits=48 reused=1116
+[progress] dispatch=460000 pc=0x0890BA88
+[scene] frame=1568 wall_us=29189 ge_us=1462 present_us=419 audio_us=24485 detail=1 calls=19 tris=96 submits=19
+[lanes] frame=1568 calls=19 tris=96 submits=19 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=0
+[static-aot] game_sub units=46
+[scene] frame=1571 wall_us=438707 ge_us=199 present_us=162 audio_us=249 detail=0 calls=2 tris=4 submits=2
+[static-aot] lobby_task units=41
+[pcm] blocks=8960 active=3271 peak=32768 invalid=0
+[scene] frame=1584 wall_us=32860 ge_us=1082 present_us=127 audio_us=15773 detail=1 calls=12 tris=24 submits=12
+[scene] frame=1587 wall_us=31756 ge_us=405 present_us=127 audio_us=14986 detail=0 calls=12 tris=24 submits=12
+[progress] dispatch=470000 pc=0x0890BB00
+[scene] frame=1600 wall_us=34973 ge_us=440 present_us=126 audio_us=31932 detail=1 calls=12 tris=24 submits=12
+[lanes] frame=1600 calls=12 tris=24 submits=12 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=1603 wall_us=29897 ge_us=399 present_us=143 audio_us=27030 detail=0 calls=12 tris=24 submits=12
+[scene] frame=1616 wall_us=286409 ge_us=617 present_us=170 audio_us=304 detail=1 calls=12 tris=24 submits=12
+[scene] frame=1619 wall_us=33374 ge_us=1233 present_us=126 audio_us=245 detail=0 calls=12 tris=24 submits=12
+[memory] f1620-d12-ok1 user=195035136 cdram=75497472 phycont=27262976 rc=0
+[game-render] frame=1620 calls=12 triangles=24 good=1 clear=1 content=11 submits=12 reused=10
+[static-aot] stage139 units=1
+[pcm] blocks=9216 active=3271 peak=32768 invalid=0
+[progress] dispatch=480000 pc=0x0890C0B0
+[scene] frame=1632 wall_us=35605 ge_us=445 present_us=147 audio_us=32471 detail=1 calls=12 tris=24 submits=12
+[lanes] frame=1632 calls=12 tris=24 submits=12 pages=0,0 work_us=0,0 wait_us=0 issue_us=0 indexed=0 bytes=0 inline=0 clock_us=1
+[scene] frame=1635 wall_us=28830 ge_us=402 present_us=153 audio_us=26479 detail=0 calls=12 tris=24 submits=12
+[scene] frame=1648 wall_us=34224 ge_us=1190 present_us=131 audio_us=294 detail=1 calls=12 tris=24 submits=12
+[scene] frame=1651 wall_us=34936 ge_us=417 present_us=159 audio_us=245 detail=0 calls=12 tris=24 submits=12
+[progress] dispatch=490000 pc=0x09C52BD8
+[atrac-pcm] ux0:data/BridgeCheck/p2g/62d40c01.pcm ready=1
+[atrac-pcm] frame=1 bytes=4096
+[out] mixed BGM with SAS, silent=1
+[progress] dispatch=500000 pc=0x09C52E64
+[capture-us] frame=1662 queue=31025 open=8070 pack=34281 write=267808 close=4953 total=346137
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/run216_1662.ppm
+[fp215] frame=1662 capture=1 good=1 draws=9338 submits=600
+[lanes] frame=1664 calls=9338 tris=22274 submits=600 pages=61,61 work_us=206025,147930 wait_us=181489 issue_us=6049 indexed=520 bytes=910606 inline=0 clock_us=1
+[split] 1664 350390 0 0 35 17497 0 0
+[gap] 1664 350390 350390 1
+[gap-loc] 1664 0 0 0
+[perf] 1662 9338 0 456810 380228 0 0 0 934 46 769
+[perf] 1663 9338 0 697835 284524 0 0 0 23721 47 488
+[perf] 1664 9338 1 350390 290345 245815 1418 499 17672 46 757
+[progress] dispatch=510000 pc=0x0884FA7C
+[progress] dispatch=520000 pc=0x09CB5B80
+[pcm] blocks=9472 active=3333 peak=32768 invalid=0
+[split] 1672 351507 0 0 56 18268 0 0
+[gap] 1672 351507 351507 1
+[gap-loc] 1672 0 0 0
+[progress] dispatch=530000 pc=0x09C33C44
+[progress] dispatch=540000 pc=0x0884FDC4
+[progress] dispatch=550000 pc=0x09CC2904
+[memory] f1680-d8519-ok1 user=195035136 cdram=71303168 phycont=27262976 rc=0
+[split] 1680 323021 0 0 34 16091 0 0
+[gap] 1680 323021 323021 1
+[gap-loc] 1680 0 0 0
+[perf] 1665 9338 0 340773 281910 0 0 0 10490 48 539
+[perf] 1666 9338 0 374173 282864 0 0 0 19529 47 755
+[perf] 1667 9338 0 344779 282421 0 0 0 19103 50 495
+[perf] 1668 9338 0 351642 291121 0 0 0 19276 51 743
+[perf] 1669 9338 0 372044 282147 0 0 0 18776 49 541
+[perf] 1670 9338 0 338930 281649 0 0 0 18424 47 536
+[perf] 1671 9338 0 343712 282394 0 0 0 6066 50 725
+[perf] 1672 9338 1 351507 290640 246451 1420 490 18465 47 566
+[perf] 1673 9338 0 369250 282434 0 0 0 11570 48 774
+[perf] 1674 9338 0 343048 281484 0 0 0 18612 48 542
+[perf] 1675 9338 0 343775 282205 0 0 0 18286 50 696
+[perf] 1676 9337 0 372081 283211 0 0 0 18624 48 543
+[perf] 1677 8519 0 317118 259296 0 0 0 17302 48 766
+[perf] 1678 8519 0 320186 260685 0 0 0 17786 49 484
+[perf] 1679 8519 0 347357 259284 0 0 0 16229 47 542
+[perf] 1680 8519 1 323021 265606 226932 1754 483 16262 47 783
+[game-render] frame=1680 calls=8519 triangles=19522 good=1 clear=1 content=8518 submits=564 reused=8411
+[progress] dispatch=560000 pc=0x09C14300
+[progress] dispatch=570000 pc=0x09AF2F28
+[split] 1688 322588 0 0 33 16086 0 0
+[gap] 1688 322588 322588 1
+[gap-loc] 1688 0 0 0
+[progress] dispatch=580000 pc=0x09C14300
+[progress] dispatch=590000 pc=0x09C53548
+[lanes] frame=1696 calls=8519 tris=19524 submits=564 pages=53,53 work_us=196223,142532 wait_us=167367 issue_us=5584 indexed=498 bytes=807682 inline=0 clock_us=0
+[split] 1696 325808 0 0 58 16514 0 0
+[gap] 1696 325808 325808 1
+[gap-loc] 1696 0 0 0
+[perf] 1681 8519 0 317018 259261 0 0 0 4124 48 557
+[perf] 1682 8519 0 315044 260244 0 0 0 9726 47 760
+[perf] 1683 8519 0 358652 258714 0 0 0 17205 47 552
+[perf] 1684 8519 0 320203 258825 0 0 0 19509 53 752
+[perf] 1685 8519 0 315785 259693 0 0 0 17769 53 565
+[perf] 1686 8519 0 345762 260143 0 0 0 17932 51 485
+[perf] 1687 8519 0 318725 260160 0 0 0 15984 49 752
+[perf] 1688 8519 1 322588 265056 225364 1871 414 16249 50 577
+[perf] 1689 8519 0 316318 260234 0 0 0 9968 47 755
+[perf] 1690 8519 0 349839 260207 0 0 0 17425 50 487
+[perf] 1691 8519 0 317754 258283 0 0 0 17112 48 768
+[perf] 1692 8519 0 318699 260339 0 0 0 17557 52 535
+[perf] 1693 8519 0 346418 259908 0 0 0 9699 46 588
+[perf] 1694 8519 0 315232 259369 0 0 0 16660 46 725
+[perf] 1695 8519 0 321403 260139 0 0 0 18777 57 533
+[perf] 1696 8519 1 325808 266369 226936 1778 416 16718 45 754
+[progress] dispatch=600000 pc=0x09C33CB0
+[progress] dispatch=610000 pc=0x0884FDC4
+[progress] dispatch=620000 pc=0x0890B9F8
+[split] 1704 341561 0 0 34 7 0 0
+[gap] 1704 341561 341561 1
+[gap-loc] 1704 0 0 0
+[pcm] blocks=9728 active=3589 peak=32768 invalid=0
+[progress] dispatch=630000 pc=0x08860320
+[progress] dispatch=640000 pc=0x08862BB0
+[split] 1712 323613 0 0 34 16623 0 0
+[gap] 1712 323613 323613 1
+[gap-loc] 1712 0 0 0
+[perf] 1697 8519 0 344360 260785 0 0 0 9364 49 557
+[perf] 1698 8519 0 316228 260027 0 0 0 16359 47 753
+[perf] 1699 8519 0 324221 264783 0 0 0 17142 48 517
+[perf] 1700 8519 0 349629 263774 0 0 0 16032 48 750
+[perf] 1701 8519 0 314959 260409 0 0 0 16522 49 543
+[perf] 1702 8519 0 318611 259435 0 0 0 16404 48 513
+[perf] 1703 8519 0 319369 260588 0 0 0 15995 50 805
+[perf] 1704 8519 1 341561 265828 226356 1839 423 170 47 537
+[perf] 1705 8519 0 317017 259624 0 0 0 9538 48 751
+[perf] 1706 8519 0 318832 259682 0 0 0 10114 45 486
+[perf] 1707 8519 0 348158 259160 0 0 0 16425 48 791
+[perf] 1708 8519 0 317902 259048 0 0 0 16769 75 540
+[perf] 1709 8519 0 314541 259551 0 0 0 16229 49 542
+[perf] 1710 8519 0 344420 259813 0 0 0 16439 53 715
+[perf] 1711 8519 0 322388 259936 0 0 0 19716 51 560
+[perf] 1712 8519 1 323613 266316 226709 1759 416 16797 45 760
+[progress] dispatch=650000 pc=0x09AB6628
+[progress] dispatch=660000 pc=0x09D5E1F8
+[split] 1720 324933 0 0 57 16382 0 0
+[gap] 1720 324933 324933 1
+[gap-loc] 1720 0 0 0
+[progress] dispatch=670000 pc=0x09A937B8
+[progress] dispatch=680000 pc=0x08865BA4
+[progress] dispatch=690000 pc=0x09C370F0
+[lanes] frame=1728 calls=8519 tris=19512 submits=566 pages=53,53 work_us=196637,142909 wait_us=167019 issue_us=5630 indexed=500 bytes=807356 inline=0 clock_us=1
+[split] 1728 354562 0 0 36 16087 0 0
+[gap] 1728 354562 354562 1
+[gap-loc] 1728 0 0 0
+[perf] 1713 8519 0 315156 260591 0 0 0 9207 47 560
+[perf] 1714 8519 0 348068 258630 0 0 0 16560 44 698
+[perf] 1715 8519 0 317514 259048 0 0 0 16741 49 546
+[perf] 1716 8519 0 316302 259576 0 0 0 15986 49 749
+[perf] 1717 8519 0 348734 260693 0 0 0 16502 47 544
+[perf] 1718 8519 0 314243 259674 0 0 0 16296 49 550
+[perf] 1719 8519 0 319975 260079 0 0 0 17984 50 723
+[perf] 1720 8519 1 324933 266243 226882 1741 420 16582 46 551
+[perf] 1721 8519 0 345058 260745 0 0 0 9323 48 756
+[perf] 1722 8519 0 319287 260360 0 0 0 16797 48 487
+[perf] 1723 8519 0 319697 260816 0 0 0 16534 46 779
+[perf] 1724 8519 0 347444 261231 0 0 0 16379 47 547
+[perf] 1725 8519 0 313896 259444 0 0 0 14981 49 542
+[perf] 1726 8519 0 318668 260046 0 0 0 16237 49 703
+[perf] 1727 8519 0 319522 260647 0 0 0 16582 47 562
+[perf] 1728 8519 1 354562 267207 227386 1815 406 16262 53 755
+[progress] dispatch=700000 pc=0x09AB8FD4
+[progress] dispatch=710000 pc=0x088CDDBC
+[split] 1736 323728 0 0 86 16275 0 0
+[gap] 1736 323728 323728 1
+[gap-loc] 1736 0 0 0
+[progress] dispatch=720000 pc=0x08860320
+[memory] f1740-d8519-ok1 user=195035136 cdram=71303168 phycont=27262976 rc=0
+[game-render] frame=1740 calls=8519 triangles=19518 good=1 clear=1 content=8518 submits=566 reused=8411
+[pcm] blocks=9984 active=3845 peak=32768 invalid=0
+[progress] dispatch=730000 pc=0x0886117C
+[split] 1744 325785 0 0 38 16676 0 0
+[gap] 1744 325785 325785 1
+[gap-loc] 1744 0 0 0
+[perf] 1729 8519 0 317670 259338 0 0 0 9780 50 540
+[perf] 1730 8519 0 318685 260943 0 0 0 19769 51 737
+[perf] 1731 8519 0 355164 261230 0 0 0 19347 49 579
+[perf] 1732 8519 0 323881 265990 0 0 0 16214 48 751
+[perf] 1733 8519 0 316563 261862 0 0 0 16574 49 546
+[perf] 1734 8519 0 344338 259563 0 0 0 16155 48 554
+[perf] 1735 8519 0 319824 261319 0 0 0 16427 51 726
+[perf] 1736 8519 1 323728 266397 226717 1747 422 16566 49 548
+[perf] 1737 8519 0 316923 260151 0 0 0 9266 47 753
+[perf] 1738 8519 0 350007 261089 0 0 0 16236 46 492
+[perf] 1739 8519 0 318067 259993 0 0 0 15788 49 781
+[perf] 1740 8519 0 321335 260655 0 0 0 20198 54 538
+[perf] 1741 8519 0 349184 260309 0 0 0 9817 48 585
+[perf] 1742 8519 0 315277 260251 0 0 0 17270 49 734
+[perf] 1743 8519 0 321541 261168 0 0 0 18210 50 539
+[perf] 1744 8519 1 325785 266915 227406 1743 418 16858 48 753
+[progress] dispatch=740000 pc=0x0884FA7C
+[progress] dispatch=750000 pc=0x09CB5B94
+[progress] dispatch=760000 pc=0x09C34A10
+[split] 1752 353551 0 0 56 16008 0 0
+[gap] 1752 353551 353551 1
+[gap-loc] 1752 0 0 0
+[progress] dispatch=770000 pc=0x09ACFF78
+[progress] dispatch=780000 pc=0x0888FD60
+[lanes] frame=1760 calls=8519 tris=19525 submits=564 pages=53,53 work_us=196111,142972 wait_us=166807 issue_us=5698 indexed=498 bytes=807814 inline=0 clock_us=1
+[split] 1760 324671 0 0 35 11160 0 0
+[gap] 1760 324671 324671 1
+[gap-loc] 1760 0 0 0
+[perf] 1745 8519 0 350374 261115 0 0 0 9535 49 537
+[perf] 1746 8519 0 314606 259836 0 0 0 15955 47 698
+[perf] 1747 8519 0 317729 259411 0 0 0 16506 48 547
+[perf] 1748 8519 0 354914 261161 0 0 0 16307 48 762
+[perf] 1749 8519 0 317083 260684 0 0 0 18545 47 541
+[perf] 1750 8519 0 321921 261257 0 0 0 18171 51 482
+[perf] 1751 8519 0 318764 260733 0 0 0 16023 46 769
+[perf] 1752 8519 1 353551 266192 226520 1778 430 16198 49 568
+[perf] 1753 8519 0 317362 259407 0 0 0 9509 46 793
+[perf] 1754 8519 0 318996 260155 0 0 0 16621 47 546
+[perf] 1755 8519 0 349066 260387 0 0 0 16200 47 701
+[perf] 1756 8519 0 318047 259741 0 0 0 16447 49 544
+[perf] 1757 8519 0 315291 260700 0 0 0 16288 49 550
+[perf] 1758 8519 0 314668 259563 0 0 0 15892 47 788
+[perf] 1759 8519 0 343173 260013 0 0 0 16396 48 541
+[perf] 1760 8519 1 324671 266517 227127 1759 413 11330 52 805
+[progress] dispatch=790000 pc=0x08865BC8
+[progress] dispatch=800000 pc=0x09C51DB0
+[split] 1768 326364 0 0 35 15921 0 0
+[gap] 1768 326364 326364 1
+[gap-loc] 1768 0 0 0
+[progress] dispatch=810000 pc=0x09AB84C0
+[progress] dispatch=820000 pc=0x09AB3374
+[progress] dispatch=830000 pc=0x09C15E90
+[split] 1776 324535 0 0 33 16180 0 0
+[gap] 1776 324535 324535 1
+[gap-loc] 1776 0 0 0
+[perf] 1761 8519 0 319208 260614 0 0 0 10125 47 536
+[perf] 1762 8519 0 350194 260264 0 0 0 16214 48 698
+[perf] 1763 8519 0 318176 260002 0 0 0 16789 51 548
+[perf] 1764 8519 0 324419 268472 0 0 0 15958 49 810
+[perf] 1765 8519 0 352345 261808 0 0 0 17970 49 539
+[perf] 1766 8519 0 314582 260770 0 0 0 15992 50 488
+[perf] 1767 8519 0 319419 259996 0 0 0 17082 51 753
+[perf] 1768 8519 1 326364 267306 227597 1753 431 16104 50 566
+[perf] 1769 8519 0 317433 262042 0 0 0 9068 45 753
+[perf] 1770 8519 0 320760 260779 0 0 0 16656 51 580
+[perf] 1771 8519 0 320863 261417 0 0 0 11731 51 706
+[perf] 1772 8519 0 318951 261164 0 0 0 16700 53 633
+[perf] 1773 8519 0 315611 260218 0 0 0 16373 48 543
+[perf] 1774 8519 0 319367 260062 0 0 0 16841 49 723
+[perf] 1775 8519 0 318039 260054 0 0 0 16291 47 546
+[perf] 1776 8519 1 324535 266330 226387 1770 419 16338 47 748
+[pcm] blocks=10240 active=4101 peak=32768 invalid=0
+[progress] dispatch=840000 pc=0x08909E80
+[progress] dispatch=850000 pc=0x088A687C
+[split] 1784 323343 0 0 55 15321 0 0
+[gap] 1784 323343 323343 1
+[gap-loc] 1784 0 0 0
+[progress] dispatch=860000 pc=0x09A90F0C
+[progress] dispatch=870000 pc=0x09AB3650
+[lanes] frame=1792 calls=8519 tris=19529 submits=564 pages=53,53 work_us=195925,142772 wait_us=166888 issue_us=5422 indexed=498 bytes=808172 inline=0 clock_us=1
+[split] 1792 324887 0 0 57 15677 0 0
+[gap] 1792 324887 324887 1
+[gap-loc] 1792 0 0 0
+[perf] 1777 8519 0 326885 260505 0 0 0 175 50 541
+[perf] 1778 8519 0 314363 260309 0 0 0 11552 47 695
+[perf] 1779 8519 0 338826 259134 0 0 0 16926 46 559
+[perf] 1780 8519 0 320560 260509 0 0 0 15982 49 782
+[perf] 1781 8519 0 317162 260430 0 0 0 18844 48 568
+[perf] 1782 8519 0 323550 260637 0 0 0 12458 49 505
+[perf] 1783 8519 0 337987 260202 0 0 0 16014 48 779
+[perf] 1784 8519 1 323343 266485 226834 1754 419 15503 51 548
+[perf] 1785 8519 0 318195 260125 0 0 0 13289 50 758
+[perf] 1786 8519 0 342795 260479 0 0 0 18055 50 511
+[perf] 1787 8519 0 317342 260167 0 0 0 15425 46 757
+[perf] 1788 8519 0 317339 261183 0 0 0 16046 50 556
+[perf] 1789 8519 0 340661 260138 0 0 0 16016 48 588
+[perf] 1790 8519 0 321194 260262 0 0 0 17062 51 785
+[perf] 1791 8519 0 317524 259698 0 0 0 16244 45 498
+[perf] 1792 8519 1 324887 266092 226186 1744 419 15875 48 749
+[progress] dispatch=880000 pc=0x0884FDC4
+[progress] dispatch=890000 pc=0x0884FDC4
+[progress] dispatch=900000 pc=0x0884BF58
+[memory] f1800-d8519-ok1 user=195035136 cdram=71303168 phycont=27262976 rc=0
+[split] 1800 327128 0 0 33 16164 0 0
+[gap] 1800 327128 327128 1
+[gap-loc] 1800 0 0 0
+[game-render] frame=1800 calls=8519 triangles=19522 good=1 clear=1 content=8518 submits=565 reused=8411
+[capture-us] frame=1800 queue=23384 open=7105 pack=34339 write=331819 close=4899 total=401546
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/run216_1800.ppm
+[fp215] frame=1800 capture=1 good=1 draws=8519 submits=565
+[progress] dispatch=910000 pc=0x0884FDC4
+[progress] dispatch=920000 pc=0x09C28464
+[split] 1808 325373 0 0 55 18140 0 0
+[gap] 1808 325373 325373 1
+[gap-loc] 1808 0 0 0
+[perf] 1793 8519 0 341776 261440 0 0 0 11155 48 540
+[perf] 1794 8519 0 320113 260411 0 0 0 16259 45 701
+[perf] 1795 8519 0 318521 259698 0 0 0 16376 50 544
+[perf] 1796 8519 0 339235 261054 0 0 0 15674 47 622
+[perf] 1797 8519 0 317734 259793 0 0 0 18503 44 769
+[perf] 1798 8519 0 322694 260903 0 0 0 18106 47 487
+[perf] 1799 8519 0 351041 270432 0 0 0 16232 54 830
+[perf] 1800 8519 1 327128 269806 228404 1764 422 16321 50 543
+[perf] 1801 8519 0 730219 259845 0 0 0 15499 49 753
+[perf] 1802 8519 0 320470 260997 0 0 0 16637 47 503
+[perf] 1803 8519 0 341091 260299 0 0 0 18107 47 796
+[perf] 1804 8519 0 319461 260697 0 0 0 16686 48 547
+[perf] 1805 8519 0 315837 260818 0 0 0 16416 47 574
+[perf] 1806 8519 0 339786 258960 0 0 0 16466 50 703
+[perf] 1807 8519 0 318817 260332 0 0 0 15883 48 569
+[perf] 1808 8519 1 325373 266843 227311 1755 420 18332 50 750
+[progress] dispatch=930000 pc=0x09C36750
+[pcm] blocks=10496 active=4357 peak=32768 invalid=0
+[progress] dispatch=940000 pc=0x09A90F0C
+[progress] dispatch=950000 pc=0x09C52EB0
+[split] 1816 347156 0 0 53 15619 0 0
+[gap] 1816 347156 347156 1
+[gap-loc] 1816 0 0 0
+[progress] dispatch=960000 pc=0x09A939E4
+[progress] dispatch=970000 pc=0x09A74E60
+[lanes] frame=1824 calls=8519 tris=19514 submits=567 pages=53,53 work_us=196005,142281 wait_us=167640 issue_us=5476 indexed=501 bytes=807568 inline=0 clock_us=0
+[split] 1824 324019 0 0 57 17046 0 0
+[gap] 1824 324019 324019 1
+[gap-loc] 1824 0 0 0
+[perf] 1809 8519 0 319092 260355 0 0 0 11829 49 546
+[perf] 1810 8519 0 353406 260154 0 0 0 16464 48 786
+[perf] 1811 8519 0 317028 259144 0 0 0 16992 49 494
+[perf] 1812 8519 0 316609 260836 0 0 0 16168 50 544
+[perf] 1813 8519 0 340603 259640 0 0 0 11813 47 788
+[perf] 1814 8519 0 320497 260871 0 0 0 16555 45 500
+[perf] 1815 8519 0 318186 260266 0 0 0 15933 48 753
+[perf] 1816 8519 1 347156 266717 227134 1750 418 15796 48 543
+[perf] 1817 8519 0 316589 261409 0 0 0 11066 47 754
+[perf] 1818 8519 0 319855 260541 0 0 0 16819 48 495
+[perf] 1819 8519 0 318258 259824 0 0 0 15920 68 751
+[perf] 1820 8519 0 337473 259827 0 0 0 16446 48 541
+[perf] 1821 8519 0 314637 259697 0 0 0 15829 49 580
+[perf] 1822 8519 0 319625 259953 0 0 0 16722 46 723
+[perf] 1823 8519 0 339661 260072 0 0 0 16005 50 548
+[perf] 1824 8519 1 324019 266532 226991 1758 414 17241 46 752
+[progress] dispatch=980000 pc=0x0890C0B0
+[progress] dispatch=990000 pc=0x09AB6628
+[split] 1832 324014 0 0 33 15248 0 0
+[gap] 1832 324014 324014 1
+[gap-loc] 1832 0 0 0
+[progress] dispatch=1000000 pc=0x09CB5B94
+[progress] dispatch=1010000 pc=0x09C33C44
+[progress] dispatch=1020000 pc=0x09AB7960
+[split] 1840 347620 0 0 33 16265 0 0
+[gap] 1840 347620 347620 1
+[gap-loc] 1840 0 0 0
+[perf] 1825 8519 0 318356 259271 0 0 0 11203 49 544
+[perf] 1826 8519 0 324501 260752 0 0 0 16480 47 709
+[perf] 1827 8519 0 324434 260515 0 0 0 172 49 564
+[perf] 1828 8519 0 319484 260667 0 0 0 15871 50 542
+[perf] 1829 8519 0 315736 260832 0 0 0 15861 47 761
+[perf] 1830 8519 0 343965 261982 0 0 0 16526 47 500
+[perf] 1831 8519 0 326326 267093 0 0 0 15515 46 783
+[perf] 1832 8519 1 324014 267611 227661 1800 424 15407 49 566
+[perf] 1833 8519 0 338985 260875 0 0 0 11666 45 769
+[perf] 1834 8519 0 319692 260397 0 0 0 16907 70 498
+[perf] 1835 8519 0 319581 262297 0 0 0 15586 47 755
+[perf] 1836 8519 0 317246 260896 0 0 0 16196 49 562
+[perf] 1837 8519 0 341184 260844 0 0 0 15713 48 545
+[perf] 1838 8519 0 319930 260928 0 0 0 9444 47 782
+[perf] 1839 8519 0 317631 259758 0 0 0 16172 45 543
+[perf] 1840 8519 1 347620 266432 226656 1751 416 16428 49 755
+[progress] dispatch=1030000 pc=0x0886117C
+[progress] dispatch=1040000 pc=0x09A93808
+[pcm] blocks=10752 active=4613 peak=32768 invalid=0
+[split] 1848 323965 0 0 56 15834 0 0
+[gap] 1848 323965 323965 1
+[gap-loc] 1848 0 0 0
+[progress] dispatch=1050000 pc=0x0886467C
+[progress] dispatch=1060000 pc=0x088A59C4
+[lanes] frame=1856 calls=8519 tris=19526 submits=565 pages=53,53 work_us=196732,144009 wait_us=167482 issue_us=5613 indexed=499 bytes=807960 inline=0 clock_us=1
+[split] 1856 324308 0 0 54 15699 0 0
+[gap] 1856 324308 324308 1
+[gap-loc] 1856 0 0 0
+[perf] 1841 8519 0 320024 260818 0 0 0 11245 48 540
+[perf] 1842 8519 0 318790 260211 0 0 0 16031 48 706
+[perf] 1843 8519 0 341071 260854 0 0 0 16231 51 543
+[perf] 1844 8519 0 318933 260780 0 0 0 17550 53 546
+[perf] 1845 8519 0 316679 260625 0 0 0 16384 45 749
+[perf] 1846 8519 0 320604 260696 0 0 0 17048 48 511
+[perf] 1847 8519 0 339889 260421 0 0 0 16187 47 753
+[perf] 1848 8519 1 323965 267260 227612 1849 420 16018 48 637
+[perf] 1849 8519 0 320793 260999 0 0 0 5977 46 777
+[perf] 1850 8519 0 341207 260447 0 0 0 16759 49 495
+[perf] 1851 8519 0 316648 260312 0 0 0 15857 49 754
+[perf] 1852 8519 0 319312 260052 0 0 0 16869 50 544
+[perf] 1853 8519 0 318719 260841 0 0 0 18205 48 541
+[perf] 1854 8519 0 324946 260375 0 0 0 174 48 703
+[perf] 1855 8519 0 320162 261216 0 0 0 16203 48 548
+[perf] 1856 8519 1 324308 267979 228216 1797 420 15886 50 761
+[progress] dispatch=1070000 pc=0x08860320
+[progress] dispatch=1080000 pc=0x09A674DC
+[memory] f1860-d8519-ok1 user=195035136 cdram=71303168 phycont=27262976 rc=0
+[game-render] frame=1860 calls=8519 triangles=19526 good=1 clear=1 content=8518 submits=565 reused=8411
+[progress] dispatch=1090000 pc=0x09C397E0
+[split] 1864 351312 0 0 54 18953 0 0
+[gap] 1864 351312 351312 1
+[gap-loc] 1864 0 0 0
+[progress] dispatch=1100000 pc=0x09AB6598
+[progress] dispatch=1110000 pc=0x09C52CF8
+[split] 1872 321904 0 0 35 15953 0 0
+[gap] 1872 321904 321904 1
+[gap-loc] 1872 0 0 0
+[perf] 1857 8519 0 342022 260675 0 0 0 11584 52 602
+[perf] 1858 8519 0 320132 260621 0 0 0 16530 50 786
+[perf] 1859 8519 0 318550 261180 0 0 0 16564 49 545
+[perf] 1860 8519 0 342329 261514 0 0 0 12005 48 568
+[perf] 1861 8519 0 319360 260942 0 0 0 10778 49 752
+[perf] 1862 8519 0 320584 261262 0 0 0 16431 48 512
+[perf] 1863 8519 0 319040 261268 0 0 0 16124 50 758
+[perf] 1864 8519 1 351312 267583 227938 1793 417 19133 46 542
+[perf] 1865 8519 0 320033 262323 0 0 0 12693 47 808
+[perf] 1866 8519 0 324782 265337 0 0 0 17487 46 498
+[perf] 1867 8519 0 347470 267606 0 0 0 16092 48 830
+[perf] 1868 8519 0 316624 260746 0 0 0 16689 45 568
+[perf] 1869 8519 0 316403 260496 0 0 0 15999 47 578
+[perf] 1870 8519 0 342367 260875 0 0 0 16652 49 701
+[perf] 1871 8519 0 321397 261594 0 0 0 12605 49 542
+[perf] 1872 8519 1 321904 265997 226657 1768 411 16125 47 749
+[progress] dispatch=1120000 pc=0x09A79848
+[progress] dispatch=1130000 pc=0x09AF30C8
+[split] 1880 325953 0 0 36 16473 0 0
+[gap] 1880 325953 325953 1
+[gap-loc] 1880 0 0 0
+[progress] dispatch=1140000 pc=0x09C36750
+[pcm] blocks=11008 active=4869 peak=32768 invalid=0
+[progress] dispatch=1150000 pc=0x08865BA4
+[progress] dispatch=1160000 pc=0x09C52D90
+[lanes] frame=1888 calls=8519 tris=19530 submits=565 pages=53,53 work_us=196595,143497 wait_us=167685 issue_us=5684 indexed=499 bytes=808238 inline=0 clock_us=1
+[split] 1888 325245 0 0 57 15878 0 0
+[gap] 1888 325245 325245 1
+[gap-loc] 1888 0 0 0
+[perf] 1873 8519 0 319781 260636 0 0 0 11375 47 536
+[perf] 1874 8519 0 341946 260790 0 0 0 16401 49 703
+[perf] 1875 8519 0 318838 261144 0 0 0 16666 54 546
+[perf] 1876 8519 0 319603 261788 0 0 0 16357 49 545
+[perf] 1877 8519 0 339016 260473 0 0 0 16257 49 752
+[perf] 1878 8519 0 320564 261304 0 0 0 16803 46 519
+[perf] 1879 8519 0 321652 261235 0 0 0 18038 51 749
+[perf] 1880 8519 1 325953 266856 227160 1731 434 16653 48 565
+[perf] 1881 8519 0 340099 261401 0 0 0 10735 49 768
+[perf] 1882 8519 0 320261 261194 0 0 0 17178 48 513
+[perf] 1883 8519 0 317892 260763 0 0 0 16577 51 752
+[perf] 1884 8519 0 339416 260399 0 0 0 11703 48 547
+[perf] 1885 8519 0 320511 261287 0 0 0 16038 51 494
+[perf] 1886 8519 0 321778 260284 0 0 0 18583 48 751
+[perf] 1887 8519 0 340670 261047 0 0 0 15864 47 542
+[perf] 1888 8519 1 325245 267656 227821 1811 423 16072 49 757
+[progress] dispatch=1170000 pc=0x09A943E4
+[progress] dispatch=1180000 pc=0x08865BA4
+[split] 1896 327029 0 0 35 16541 0 0
+[gap] 1896 327029 327029 1
+[gap-loc] 1896 0 0 0
+[progress] dispatch=1190000 pc=0x09AA4778
+[progress] dispatch=1200000 pc=0x088640F0
+[progress] dispatch=1210000 pc=0x09AB33AC
+[split] 1904 350038 0 0 32 18883 0 0
+[gap] 1904 350038 350038 1
+[gap-loc] 1904 0 0 0
+[perf] 1889 8519 0 319714 260673 0 0 0 11494 50 483
+[perf] 1890 8519 0 319420 260522 0 0 0 16234 47 755
+[perf] 1891 8519 0 341491 260161 0 0 0 16839 49 548
+[perf] 1892 8519 0 321733 261580 0 0 0 18796 49 537
+[perf] 1893 8519 0 316731 260165 0 0 0 16163 45 721
+[perf] 1894 8519 0 341991 260926 0 0 0 16038 48 540
+[perf] 1895 8519 0 318547 261398 0 0 0 15813 48 787
+[perf] 1896 8519 1 327029 267315 227165 1884 488 16713 47 543
+[perf] 1897 8519 0 320033 260490 0 0 0 11144 49 748
+[perf] 1898 8519 0 342581 260948 0 0 0 16951 47 501
+[perf] 1899 8519 0 325653 267634 0 0 0 17170 47 755
+[perf] 1900 8519 0 321480 263276 0 0 0 16918 49 628
+[perf] 1901 8519 0 343831 261345 0 0 0 19008 53 478
+[perf] 1902 8519 0 319796 260934 0 0 0 16274 47 758
+[perf] 1903 8519 0 320560 261073 0 0 0 15951 47 545
+[perf] 1904 8519 1 350038 266095 226246 1742 515 19035 47 770
+[progress] dispatch=1220000 pc=0x08866084
+[progress] dispatch=1230000 pc=0x0884FDC4
+[split] 1912 324008 0 0 55 15776 0 0
+[gap] 1912 324008 324008 1
+[gap-loc] 1912 0 0 0
+[progress] dispatch=1240000 pc=0x09AB3650
+[progress] dispatch=1250000 pc=0x09C366B0
+[pcm] blocks=11264 active=5125 peak=32768 invalid=0
+[lanes] frame=1920 calls=8519 tris=19509 submits=567 pages=53,53 work_us=195768,142830 wait_us=165861 issue_us=5774 indexed=501 bytes=807238 inline=0 clock_us=1
+[memory] f1920-d8519-ok1 user=195035136 cdram=71303168 phycont=27262976 rc=0
+[split] 1920 323430 0 0 55 10280 0 0
+[gap] 1920 323430 323430 1
+[gap-loc] 1920 0 0 0
+[perf] 1905 8519 0 321105 258518 0 0 0 13346 50 492
+[perf] 1906 8519 0 320563 261126 0 0 0 16688 46 745
+[perf] 1907 8519 0 317116 259690 0 0 0 16856 50 545
+[perf] 1908 8519 0 340556 260249 0 0 0 16401 49 539
+[perf] 1909 8519 0 319862 260801 0 0 0 15893 49 700
+[perf] 1910 8519 0 320305 259453 0 0 0 17928 46 559
+[perf] 1911 8519 0 340325 260042 0 0 0 15907 47 760
+[perf] 1912 8519 1 324008 266421 226826 1784 413 15952 49 546
+[perf] 1913 8519 0 320682 260115 0 0 0 12983 47 692
+[perf] 1914 8519 0 343628 261855 0 0 0 16226 46 544
+[perf] 1915 8519 0 318342 260477 0 0 0 15539 49 546
+[perf] 1916 8519 0 320494 260365 0 0 0 13002 49 781
+[perf] 1917 8519 0 320575 261488 0 0 0 17138 45 543
+[perf] 1918 8519 0 341957 260078 0 0 0 16257 49 699
+[perf] 1919 8519 0 317754 260268 0 0 0 15688 47 551
+[perf] 1920 8519 1 323430 266550 226645 1818 408 10462 51 756
+[game-render] frame=1920 calls=8519 triangles=19509 good=1 clear=1 content=8518 submits=567 reused=8411
+[progress] dispatch=1260000 pc=0x08814E84
+[progress] dispatch=1270000 pc=0x09AB33AC
+[progress] dispatch=1280000 pc=0x09C33C90
+[split] 1928 347497 0 0 34 16116 0 0
+[gap] 1928 347497 347497 1
+[gap-loc] 1928 0 0 0
+[progress] dispatch=1290000 pc=0x09A90F0C
+[progress] dispatch=1300000 pc=0x08862740
+[split] 1936 324254 0 0 61 16061 0 0
+[gap] 1936 324254 324254 1
+[gap-loc] 1936 0 0 0
+[perf] 1921 8519 0 343863 260240 0 0 0 6427 47 482
+[perf] 1922 8519 0 323749 260913 0 0 0 19708 78 753
+[perf] 1923 8519 0 318287 260363 0 0 0 16322 46 541
+[perf] 1924 8519 0 341743 260349 0 0 0 15731 49 537
+[perf] 1925 8519 0 317535 259860 0 0 0 15551 48 700
+[perf] 1926 8519 0 319956 260995 0 0 0 15959 48 548
+[perf] 1927 8519 0 320812 260049 0 0 0 11220 50 756
+[perf] 1928 8519 1 347497 266284 226550 1775 411 16278 46 569
+[perf] 1929 8519 0 318554 259532 0 0 0 11530 49 689
+[perf] 1930 8519 0 319429 260334 0 0 0 16798 47 544
+[perf] 1931 8519 0 347416 264639 0 0 0 16316 49 545
+[perf] 1932 8519 0 323120 264998 0 0 0 16935 47 845
+[perf] 1933 8519 0 319126 259831 0 0 0 15906 49 489
+[perf] 1934 8519 0 343247 260731 0 0 0 15989 49 835
+[perf] 1935 8519 0 318847 260838 0 0 0 15962 46 544
+[perf] 1936 8519 1 324254 266140 226577 1758 417 16264 48 757
+[progress] dispatch=1310000 pc=0x09C36660
+[progress] dispatch=1320000 pc=0x09C14300
+[progress] dispatch=1330000 pc=0x08862BB0
+[split] 1944 351102 0 0 34 18686 0 0
+[gap] 1944 351102 351102 1
+[gap-loc] 1944 0 0 0
+[progress] dispatch=1340000 pc=0x0884FA7C
+[progress] dispatch=1350000 pc=0x09C14300
+[lanes] frame=1952 calls=8519 tris=19526 submits=567 pages=53,53 work_us=197054,143451 wait_us=168021 issue_us=5590 indexed=501 bytes=808360 inline=0 clock_us=1
+[split] 1952 327048 0 0 35 17317 0 0
+[gap] 1952 327048 327048 1
+[gap-loc] 1952 0 0 0
+[perf] 1937 8519 0 319817 259957 0 0 0 11253 49 544
+[perf] 1938 8519 0 346528 261308 0 0 0 13075 52 706
+[perf] 1939 8519 0 319480 260799 0 0 0 16491 49 552
+[perf] 1940 8519 0 318069 260466 0 0 0 15990 51 558
+[perf] 1941 8519 0 345239 260708 0 0 0 18738 47 695
+[perf] 1942 8519 0 320800 261665 0 0 0 16141 48 544
+[perf] 1943 8519 0 319316 260988 0 0 0 15920 50 753
+[perf] 1944 8519 1 351102 266463 226759 1753 416 18845 49 540
+[perf] 1945 8519 0 319875 259940 0 0 0 11569 47 693
+[perf] 1946 8519 0 319308 260710 0 0 0 16541 45 540
+[perf] 1947 8519 0 318650 259974 0 0 0 16427 48 755
+[perf] 1948 8519 0 343408 260154 0 0 0 17226 52 545
+[perf] 1949 8519 0 321197 260950 0 0 0 11150 49 492
+[perf] 1950 8519 0 320150 261682 0 0 0 15669 47 763
+[perf] 1951 8519 0 344371 261124 0 0 0 16107 46 534
+[perf] 1952 8519 1 327048 267204 227502 1740 417 17496 48 747
+[progress] dispatch=1360000 pc=0x0884BF58
+[pcm] blocks=11520 active=5381 peak=32768 invalid=0
+[progress] dispatch=1370000 pc=0x09C14F54
+[split] 1960 325463 0 0 61 16786 0 0
+[gap] 1960 325463 325463 1
+[gap-loc] 1960 0 0 0
+[progress] dispatch=1380000 pc=0x09C14800
+[progress] dispatch=1390000 pc=0x09C52EB0
+[progress] dispatch=1400000 pc=0x09A93918
+[split] 1968 350116 0 0 35 15896 0 0
+[gap] 1968 350116 350116 1
+[gap-loc] 1968 0 0 0
+[perf] 1953 8519 0 319656 260789 0 0 0 10920 50 477
+[perf] 1954 8519 0 347128 260714 0 0 0 19559 47 763
+[perf] 1955 8519 0 320406 261598 0 0 0 16418 49 550
+[perf] 1956 8519 0 323287 261516 0 0 0 13765 48 535
+[perf] 1957 8519 0 320581 261269 0 0 0 16200 48 749
+[perf] 1958 8519 0 343465 260720 0 0 0 16525 50 493
+[perf] 1959 8519 0 320906 260927 0 0 0 17373 50 772
+[perf] 1960 8519 1 325463 266352 226646 1766 417 16990 48 543
+[perf] 1961 8519 0 344680 261187 0 0 0 10674 49 691
+[perf] 1962 8519 0 320074 260962 0 0 0 16423 47 568
+[perf] 1963 8519 0 322875 263936 0 0 0 15922 49 550
+[perf] 1964 8519 0 346576 262127 0 0 0 18129 47 758
+[perf] 1965 8519 0 326317 266958 0 0 0 16225 54 488
+[perf] 1966 8519 0 320382 261030 0 0 0 16033 47 774
+[perf] 1967 8519 0 319475 260015 0 0 0 15578 49 566
+[perf] 1968 8519 1 350116 267626 227826 1847 510 16173 51 780
+[progress] dispatch=1410000 pc=0x09C14300
+[progress] dispatch=1420000 pc=0x0886234C
+[split] 1976 325596 0 0 35 16083 0 0
+[gap] 1976 325596 325596 1
+[gap-loc] 1976 0 0 0
+[progress] dispatch=1430000 pc=0x0884FDC4
+[memory] f1980-d8519-ok1 user=195035136 cdram=71303168 phycont=27262976 rc=0
+[game-render] frame=1980 calls=8519 triangles=19524 good=1 clear=1 content=8518 submits=565 reused=8411
+[progress] dispatch=1440000 pc=0x09A90A2C
+[progress] dispatch=1450000 pc=0x09C52E64
+[lanes] frame=1984 calls=8519 tris=19526 submits=567 pages=53,53 work_us=196643,142643 wait_us=167068 issue_us=5552 indexed=501 bytes=808014 inline=0 clock_us=1
+[split] 1984 352101 0 0 34 15715 0 0
+[gap] 1984 352101 352101 1
+[gap-loc] 1984 0 0 0
+[perf] 1969 8519 0 319100 259503 0 0 0 9472 47 487
+[perf] 1970 8519 0 320270 261050 0 0 0 15447 53 775
+[perf] 1971 8519 0 348976 261172 0 0 0 18173 56 541
+[perf] 1972 8519 0 322582 260944 0 0 0 18254 48 538
+[perf] 1973 8519 0 320514 260551 0 0 0 16748 51 695
+[perf] 1974 8519 0 359677 259459 0 0 0 15807 49 545
+[perf] 1975 8519 0 320484 259675 0 0 0 17313 48 746
+[perf] 1976 8519 1 325596 266805 227102 1741 426 16264 46 541
+[perf] 1977 8519 0 320867 260537 0 0 0 9726 48 756
+[perf] 1978 8519 0 350495 261314 0 0 0 19527 47 527
+[perf] 1979 8519 0 321527 260073 0 0 0 17146 50 542
+[perf] 1980 8519 0 316992 261118 0 0 0 16168 48 751
+[perf] 1981 8519 0 346641 260230 0 0 0 9585 46 488
+[perf] 1982 8519 0 320379 260688 0 0 0 16579 49 757
+[perf] 1983 8519 0 320328 260728 0 0 0 16447 49 562
+[perf] 1984 8519 1 352101 266671 226750 1734 413 15871 50 766
+[progress] dispatch=1460000 pc=0x09C14F00
+[capture-us] frame=1989 queue=31271 open=7095 pack=34474 write=333256 close=13712 total=419808
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/run216_1989.ppm
+[fp215] frame=1989 capture=1 good=1 draws=8519 submits=565
+[dispatch-count] executed=1465221 chained=1385326 total=2850547 pc=0x088591F8
+[interpreter] instructions=1933 entries=68 unique_addresses=68
+[interpreter] 0x089B4660 instructions=1024
+[interpreter] 0x089B5660 instructions=273
+[interpreter] 0x09B0A980 instructions=130
+[interpreter] 0x09B0AAD4 instructions=57
+[interpreter] 0x09B0AA98 instructions=35
+[interpreter] 0x089B45A4 instructions=28
+[interpreter] 0x09CF65E4 instructions=21
+[interpreter] 0x089B4384 instructions=20
+[interpreter] 0x09C16700 instructions=19
+[interpreter] 0x09CF6584 instructions=17
+[interpreter] 0x09CF6524 instructions=16
+[interpreter] 0x09B0AB4C instructions=15
+[interpreter] 0x09D5E780 instructions=10
+[interpreter] 0x09B0AB98 instructions=9
+[interpreter] 0x09C1673C instructions=9
+[interpreter] 0x09CF6500 instructions=9
+[interpreter] 0x09CF6560 instructions=9
+[interpreter] 0x09CF65C0 instructions=9
+[interpreter] 0x09CF6620 instructions=9
+[interpreter] 0x09CF6644 instructions=9
+[boot] stopped=1 dispatch_work=2850547 reason=ARM replay frame limit
+threads (virtual time 66348 ms, vblanks 3977):
+  uid=258 user_main prio=0x00000030 running pc=0x08868F64
+  uid=262 priorityChanger prio=0x00000028 waiting wait=sleep object=0 pc=0x088900BC
+  uid=264 CheckExitGame prio=0x0000006F waiting wait=delay object=0 deadline=66355ms pc=0x0888FD60
+  uid=267 fakeRofsLoader prio=0x00000030 waiting wait=sleep object=0 pc=0x0884DDA8
+  uid=270 sha1Thread prio=0x00000031 waiting wait=eventflag object=269 bits=0x00000001 mode=0x00000000 pattern=0x00000010 pc=0x0884E528
+  uid=273 transferThread prio=0x00000013 waiting wait=eventflag object=272 bits=0x00000001 mode=0x00000000 pattern=0x00000000 pc=0x0884E5EC
+  uid=285 CsePspSndDrvThread prio=0x00000012 waiting wait=sema object=282 want=1 count=0 name=CsePspSndDrvBgn pc=0x088A6EAC
+  uid=287 CsePspSasRendThread prio=0x00000011 waiting wait=delay object=0 deadline=66349ms pc=0x08898384
+  uid=292 CsePspAtrac3DecodeThrd prio=0x00000011 waiting wait=delay object=0 deadline=66361ms pc=0x08898384
+  uid=294 CsePspAtrac3DecodeThrd prio=0x00000011 waiting wait=delay object=0 deadline=66350ms pc=0x088A5880
+[hle-histogram] unique=135 calls=155154
+[hle-histogram] ThreadManForUser:0x3F53E640 count=18947 name=sceKernelSignalSema
+[hle-histogram] ThreadManForUser:0x4E3A1105 count=13029 name=sceKernelWaitSema
+[hle-histogram] sceAudio:0x13F592BC count=11766 name=sceAudioOutputPannedBlocking
+[hle-histogram] sceSasCore:0x68A46B95 count=11292 name=__sceSasGetEndFlag
+[hle-histogram] sceSasCore:0xA3589D81 count=11292 name=__sceSasCore
+[hle-histogram] ThreadManForUser:0x68DA9E36 count=10723 name=sceKernelDelayThreadCB
+[hle-histogram] ThreadManForUser:0x71BC9871 count=7953 name=sceKernelChangeThreadPriority
+[hle-histogram] ThreadManForUser:0xCEADEB47 count=7755 name=sceKernelDelayThread
+[hle-histogram] ThreadManForUser:0xD59EAD2F count=6039 name=sceKernelWakeupThread
+[hle-histogram] Kernel_Library:0x092968F4 count=5249 name=sceKernelCpuSuspendIntr
+[hle-histogram] Kernel_Library:0x5F10D406 count=5249 name=sceKernelCpuResumeIntr
+[hle-histogram] ThreadManForUser:0x27E22EC2 count=5061 name=sceKernelResumeDispatchThread
+[hle-histogram] ThreadManForUser:0x3AD58B8C count=5061 name=sceKernelSuspendDispatchThread
+[hle-histogram] ThreadManForUser:0x9ACE131E count=4053 name=sceKernelSleepThread
+[hle-histogram] sceGe_user:0xAB49E76A count=3978 name=sceGeListEnQueue
+[hle-histogram] sceSasCore:0x440CA7D8 count=3331 name=__sceSasSetVolume
+[hle-histogram] sceSasCore:0xAD84D37F count=3331 name=__sceSasSetPitch
+[hle-histogram] UtilsForUser:0x79D1C3FA count=2166 name=sceKernelDcacheWritebackAll
+[hle-histogram] sceGe_user:0x03444EB4 count=1990 name=sceGeListSync
+[hle-histogram] ThreadManForUser:0x53B00E9A count=1989 name=sceKernelSetVTimerHandlerWide
+[hle-histogram] ThreadManForUser:0xC68D9437 count=1989 name=sceKernelStartVTimer
+[hle-histogram] sceDisplay:0x289D82FE count=1989 name=sceDisplaySetFrameBuf
+[hle-histogram] ThreadManForUser:0x82826F70 count=1988 name=sceKernelSleepThreadCB
+[hle-histogram] sceCtrl:0x1F803938 count=1988 name=sceCtrlReadBufferPositive
+[hle-histogram] ThreadManForUser:0x58B1F937 count=1972 name=sceKernelPollSema
+[pcm-queue] posted=11292 done=11292 full=6104 error=0
+[game-render] GXM renderer detached after 1989 frames
