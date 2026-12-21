@@ -1,0 +1,1782 @@
+[savedata-perf] decrypt_data=2.898 ms
+[savedata-perf] decrypt_data=1.426 ms
+[savedata-perf] decrypt_data=1.445 ms
+[savedata-perf] decrypt_data=1.462 ms
+[savedata-perf] decrypt_data=1.416 ms
+[boot] MHP2G boot host start
+[boot] using accessible ISO copy: ux0:data/BridgeCheck/p2g/game.iso
+[boot] main.elf loaded; disc=ux0:data/BridgeCheck/p2g/game.iso
+[boot] disc regular=1 openable=1 native=1 error=none
+[boot] ux0 free=7710 MiB max=59015 MiB
+[boot] pspemu save PARAM.SFO readonly fd=-2147418110
+[boot] imports=290 hle=189 logging_stubs=126 functions=53542
+[boot] entry=089094D4 dispatch_limit=2200000
+[game-render] GXM renderer attached (permissive GE mode)
+[interpreter] no recompiled function at 0x089094D4; interpreting guest code instead
+[boot-stub] SysMemUserForUser::0x342061E5 a0=03070010 a1=08100000 a2=00000000 ra=08909508
+[psv-media] display mode=0 480x272
+[psv-media] ge enqueue id=1 pc=08999E34 stall=00000000 callback=-1
+[psv-media] ge list id=1 start=08999E34 stop=0899A1A8 finished=1
+[psv-media] ge callback id=0 data=09FBFA60 signal=00000000/00000000 finish=08859688/00000000
+[psv-media] ge enqueue id=2 pc=08999E04 stall=00000000 callback=-1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=1/00000007 blend=0/0/0 a=0/0/0/0 mat=00000000 col=00000000 cull=0
+[psv-media] ge list id=2 start=08999E04 stop=08999E34 finished=1
+[module] loaded stock module unknown (HLE)
+[module] sceKernelStartModule
+[psv-media] display frame buffer set #1 =04044000 stride=512 format=1
+[game-render] frame=1 calls=1 triangles=2 good=1 clear=1 content=0 submits=1 reused=0
+[psv-media] ge enqueue id=3 pc=08999DD4 stall=00000000 callback=-1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=1/00000007 blend=0/0/0 a=0/0/0/0 mat=00000000 col=00000000 cull=0
+[psv-media] ge list id=3 start=08999DD4 stop=08999E04 finished=1
+[psv-media] ge enqueue id=4 pc=08A884A8 stall=00000000 callback=0
+[psv-media] ge signal=00010000 finish pc=0899A1AC function=08859688
+[psv-media] ge list id=4 start=08A884A8 stop=0899A1B0 finished=1
+[pad] automatic=1 source=peek
+[psv-media] ctrl read address=09FBFA70 count=1 buttons=00000000 lx=123 ly=122
+[psv-media] display frame buffer set #2 =04000000 stride=512 format=1
+[game-render] frame=2 calls=1 triangles=2 good=1 clear=1 content=0 submits=1 reused=0
+[psv-media] ge enqueue id=5 pc=08999E04 stall=00000000 callback=-1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=1/5/1 clear=1/00000007 blend=1/2/3 a=1/7/192/255 mat=00000000 col=00000000 cull=0
+[psv-media] ge list id=5 start=08999E04 stop=08999E34 finished=1
+[psv-media] ge signal=00010000 finish pc=0899A1AC function=08859688
+[psv-media] display frame buffer set #3 =04044000 stride=512 format=1
+[game-render] frame=3 calls=1 triangles=2 good=1 clear=1 content=0 submits=1 reused=0
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=1/5/1 clear=1/00000007 blend=1/2/3 a=1/7/128/255 mat=00000000 col=00000000 cull=0
+[psv-media] display frame buffer set #4 =04000000 stride=512 format=1
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[overlay] 09A5A580 pc=09A5A66C name=demo_task size=5956 hash=FFB0EFCC95A4A8AB
+[aot] loaded demo_task
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[game-render] draw prim=6 through=1 v=2 i=0 tex=0 1x1 bw=0 fmt=0 swz=0 addr=04000000 clut=04000000 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=0/3/0/255 mat=00000000 col=FF000000 cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(0.000,0.000) n1=(0.000,0.000,0.000) c0=FF000000 c1=FF000000
+[overlay] 09C14280 pc=09C14370 name=demo_sub size=7320 hash=27E71B031DDAB730
+[aot] loaded demo_sub
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(480.000,272.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(194.000,239.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(218.000,263.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(218.000,240.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(242.000,264.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(242.000,239.000,0.000) uv0=(48.000,272.000) n0=(0.000,0.000,0.000) v1=(266.000,263.000,0.000) uv1=(72.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(290.000,236.000,0.000) uv0=(72.000,272.000) n0=(0.000,0.000,0.000) v1=(314.000,260.000,0.000) uv1=(96.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(314.000,234.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(338.000,258.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(338.000,232.000,0.000) uv0=(96.000,272.000) n0=(0.000,0.000,0.000) v1=(362.000,256.000,0.000) uv1=(120.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(362.000,232.000,0.000) uv0=(120.000,272.000) n0=(0.000,0.000,0.000) v1=(386.000,256.000,0.000) uv1=(144.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(386.000,232.000,0.000) uv0=(144.000,272.000) n0=(0.000,0.000,0.000) v1=(410.000,256.000,0.000) uv1=(168.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(410.000,234.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(434.000,258.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(434.000,236.000,0.000) uv0=(168.000,272.000) n0=(0.000,0.000,0.000) v1=(458.000,260.000,0.000) uv1=(192.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(480.000,272.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(194.000,239.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(218.000,263.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(218.000,240.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(242.000,264.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(242.000,239.000,0.000) uv0=(48.000,272.000) n0=(0.000,0.000,0.000) v1=(266.000,263.000,0.000) uv1=(72.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(290.000,236.000,0.000) uv0=(72.000,272.000) n0=(0.000,0.000,0.000) v1=(314.000,260.000,0.000) uv1=(96.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(314.000,234.000,0.000) uv0=(24.000,272.000) n0=(0.000,0.000,0.000) v1=(338.000,258.000,0.000) uv1=(48.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(338.000,232.000,0.000) uv0=(96.000,272.000) n0=(0.000,0.000,0.000) v1=(362.000,256.000,0.000) uv1=(120.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(362.000,232.000,0.000) uv0=(120.000,272.000) n0=(0.000,0.000,0.000) v1=(386.000,256.000,0.000) uv1=(144.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(386.000,232.000,0.000) uv0=(144.000,272.000) n0=(0.000,0.000,0.000) v1=(410.000,256.000,0.000) uv1=(168.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(410.000,234.000,0.000) uv0=(0.000,272.000) n0=(0.000,0.000,0.000) v1=(434.000,258.000,0.000) uv1=(24.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(434.000,236.000,0.000) uv0=(168.000,272.000) n0=(0.000,0.000,0.000) v1=(458.000,260.000,0.000) uv1=(192.000,296.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[game-render] draw prim=6 through=1 v=2 i=0 tex=1 512x512 bw=480 fmt=5 swz=1 addr=0912F870 clut=09152380 depth=0/0/1 clear=0/00000000 blend=1/2/3 a=1/7/128/255 mat=00000000 col=FFFFFFFF cull=0
+[game-render] draw-uv v0=(0.000,0.000,0.000) uv0=(0.000,0.000) n0=(0.000,0.000,0.000) v1=(480.000,272.000,0.000) uv1=(480.000,272.000) n1=(0.000,0.000,0.000) c0=FFFFFFFF c1=FFFFFFFF
+[guest] [PSP](SYS)===== Capcom Sound Engine for [PSP] Ver1.8 =====
+[psv-media] audio reserve channel=0 samples=448 format=0
+[psv-media] audio reserve channel=1 samples=256 format=0
+[psv-media] audio reserve channel=2 samples=256 format=0
+[psv-media] audio reserve channel=3 samples=256 format=0
+[out] port=256 frames=256 silent=1
+[pcm-queue] active=1
+[guest] [PSP](SYS)===== Capcom Sound Engine CORE Ver2.0 =====
+[savedata] AUTOLOAD (0) game="ULJM05500" save="<>" file="MHP2NDG.BIN"
+[savedata-perf] decrypt_data=1058.72 ms
+[savedata-perf] load_save=2351.46 ms
+[savedata] loaded 1483008 bytes from ux0:data/BridgeCheck/p2g/ms0/PSP/SAVEDATA/ULJM05500 (decrypted)
+[savedata-perf] run_request=2398.97 ms, outcome=0x00000000
+[progress] dispatch=10000 pc=0x0889406C
+[progress] dispatch=20000 pc=0x088A1EEC
+[progress] dispatch=30000 pc=0x088176F0
+[progress] dispatch=40000 pc=0x08800004
+[game-render] frame=60 calls=27 triangles=764 good=1 clear=1 content=26 submits=27 reused=13
+[capture-us] frame=60 queue=3622 open=10867 pack=32108 write=374491 close=14230 total=435318
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/probe144_60.ppm
+[pcm] blocks=256 active=190 peak=13714 invalid=0
+[progress] dispatch=50000 pc=0x08894328
+[progress] dispatch=60000 pc=0x088319B4
+[progress] dispatch=70000 pc=0x08826620
+[psv-media] ctrl buttons=00002000 (auto)
+[progress] dispatch=80000 pc=0x0888FD60
+[psv-media] ctrl buttons=00000000 (auto)
+[pcm] blocks=512 active=250 peak=13714 invalid=0
+[game-render] frame=120 calls=3 triangles=6 good=1 clear=1 content=2 submits=3 reused=0
+[progress] dispatch=90000 pc=0x088A6EC8
+[pcm] blocks=768 active=261 peak=13714 invalid=0
+[progress] dispatch=100000 pc=0x088A5354
+[game-render] frame=180 calls=3 triangles=6 good=1 clear=1 content=2 submits=3 reused=0
+[pcm] blocks=1024 active=261 peak=13714 invalid=0
+[capture-us] frame=200 queue=12631 open=20015 pack=32028 write=248157 close=5006 total=317837
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/probe144_200.ppm
+[progress] dispatch=110000 pc=0x08800004
+[game-render] frame=240 calls=3 triangles=6 good=1 clear=1 content=2 submits=3 reused=0
+[pcm] blocks=1280 active=261 peak=13714 invalid=0
+[boot-stub] sceMpeg::sceMpegRingbufferQueryMemSize a0=00000640 a1=096B73F0 a2=096B7410 ra=09C15CCC
+[boot-stub] sceMpeg::sceMpegRingbufferConstruct a0=09C16FF8 a1=00000640 a2=0924C0D0 ra=09C15CF4
+[boot-stub] sceMpeg::sceMpegQueryMemSize a0=00000000 a1=00000640 a2=0924C0D0 ra=09C15CFC
+[boot-stub] sceMpeg::sceMpegCreate a0=09C16FF4 a1=09594B00 a2=00000000 ra=09C15D24
+[boot-stub] sceMpeg::sceMpegMallocAvcEsBuf a0=09C16FF4 a1=00000000 a2=00000000 ra=09C15D40
+[boot-stub] sceMpeg::sceMpegQueryAtracEsSize a0=09C16FF4 a1=09C17130 a2=09C17134 ra=09C15D78
+[boot-stub] sceMpeg::sceMpegQueryStreamOffset a0=09C16FF4 a1=09C167C4 a2=09C16FC8 ra=09C15564
+[boot-stub] sceMpeg::sceMpegQueryStreamSize a0=09C167C4 a1=09C16FCC a2=09C16FC8 ra=09C15570
+[mpeg] end of stream (decoder unavailable)
+[boot-stub] sceMpeg::0x740FCCD1 a0=09C16FF4 a1=00000000 a2=09FE94A8 ra=09C15A64
+[progress] dispatch=120000 pc=0x088A687C
+[progress] dispatch=130000 pc=0x08800004
+[pcm] blocks=1536 active=261 peak=13714 invalid=0
+[game-render] frame=300 calls=34 triangles=68 good=1 clear=1 content=33 submits=34 reused=27
+[progress] dispatch=140000 pc=0x088932AC
+[capture-us] frame=320 queue=9403 open=7385 pack=32171 write=242568 close=4927 total=296454
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/probe144_320.ppm
+[pcm] blocks=1792 active=261 peak=13714 invalid=0
+[progress] dispatch=150000 pc=0x08886208
+[progress] dispatch=160000 pc=0x09C146A0
+[game-render] frame=360 calls=34 triangles=68 good=1 clear=1 content=33 submits=34 reused=27
+[progress] dispatch=170000 pc=0x08893488
+[pcm] blocks=2048 active=261 peak=13714 invalid=0
+[progress] dispatch=180000 pc=0x08898384
+[game-render] frame=420 calls=34 triangles=68 good=1 clear=1 content=33 submits=34 reused=27
+[progress] dispatch=190000 pc=0x08894DC8
+[pcm] blocks=2304 active=261 peak=13714 invalid=0
+[progress] dispatch=200000 pc=0x088A6EAC
+[pcm] blocks=2560 active=261 peak=13714 invalid=0
+[progress] dispatch=210000 pc=0x0888FD60
+[game-render] frame=480 calls=34 triangles=68 good=1 clear=1 content=33 submits=34 reused=27
+[capture-us] frame=480 queue=5359 open=28593 pack=32089 write=358532 close=4924 total=429497
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/probe144_480.ppm
+[progress] dispatch=220000 pc=0x0889442C
+[psv-media] ctrl buttons=00000008 (auto)
+[psv-media] ctrl buttons=00000000 (auto)
+[pcm] blocks=2816 active=395 peak=30792 invalid=0
+[progress] dispatch=230000 pc=0x08868F64
+[progress] dispatch=240000 pc=0x0880C13C
+[progress] dispatch=250000 pc=0x0889442C
+[game-render] frame=540 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[progress] dispatch=260000 pc=0x088A687C
+[progress] dispatch=270000 pc=0x0880CE80
+[pcm] blocks=3072 active=582 peak=30792 invalid=0
+[progress] dispatch=280000 pc=0x08896DD0
+[progress] dispatch=290000 pc=0x08893478
+[progress] dispatch=300000 pc=0x08817220
+[progress] dispatch=310000 pc=0x088A5354
+[progress] dispatch=320000 pc=0x08894328
+[game-render] frame=600 calls=61 triangles=180 good=1 clear=1 content=60 submits=61 reused=51
+[capture-us] frame=600 queue=10172 open=20932 pack=32067 write=241350 close=4942 total=309463
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/probe144_600.ppm
+[pcm] blocks=3328 active=582 peak=30792 invalid=0
+[progress] dispatch=330000 pc=0x08893C10
+[progress] dispatch=340000 pc=0x08859084
+[psv-media] ctrl buttons=00002000 (auto)
+[psv-media] ctrl buttons=00000000 (auto)
+[progress] dispatch=350000 pc=0x08832034
+[progress] dispatch=360000 pc=0x08894328
+[progress] dispatch=370000 pc=0x08813364
+[pcm] blocks=3584 active=735 peak=30792 invalid=0
+[progress] dispatch=380000 pc=0x0890BAA0
+[game-render] frame=660 calls=62 triangles=182 good=1 clear=1 content=61 submits=62 reused=51
+[progress] dispatch=390000 pc=0x09A5BA7C
+[progress] dispatch=400000 pc=0x0881048C
+[aot] unload demo_task
+[overlay] 09A5A580 pc=09A5A600 name=cont_task size=2076 hash=01B45607657C4408
+[aot] loaded cont_task
+[pcm] blocks=3840 active=967 peak=30792 invalid=0
+[savedata] AUTOLOAD (0) game="ULJM05500" save="<>" file="MHP2NDG.BIN"
+[savedata-perf] decrypt_data=1052.69 ms
+[savedata-perf] load_save=2349.11 ms
+[savedata] loaded 1483008 bytes from ux0:data/BridgeCheck/p2g/ms0/PSP/SAVEDATA/ULJM05500 (decrypted)
+[savedata-perf] run_request=2403.56 ms, outcome=0x00000000
+[progress] dispatch=410000 pc=0x088595E8
+[progress] dispatch=420000 pc=0x088970FC
+[game-render] frame=720 calls=28 triangles=114 good=1 clear=1 content=27 submits=28 reused=23
+[progress] dispatch=430000 pc=0x088A687C
+[char-decode] 736 1 1220 7503 878
+[split] 736 5695 20255 60028 29 6365 988 79
+[gap] 736 922 0 0
+[gap-loc] 736 672 72 1
+[perf] 734 1220 0 122528 46758 0 0 0 167 43 304
+[perf] 735 1220 0 64716 30949 0 0 0 6566 40 299
+[perf] 736 1220 1 85978 38233 24784 9769 6692 6510 39 252
+[pcm] blocks=4096 active=1223 peak=30792 invalid=0
+[progress] dispatch=440000 pc=0x08893448
+[progress] dispatch=450000 pc=0x088595E8
+[char-decode] 744 1 1220 7527 828
+[split] 744 5675 20231 59967 30 6007 991 81
+[gap] 744 918 0 0
+[gap-loc] 744 675 74 1
+[progress] dispatch=460000 pc=0x088316B0
+[split] 752 5696 20108 44135 30 6025 991 81
+[gap] 752 992 0 0
+[gap-loc] 752 675 74 1
+[perf] 737 1220 0 64005 30755 0 0 0 143 39 292
+[perf] 738 1220 0 91121 30243 0 0 0 143 38 311
+[perf] 739 1220 0 68387 30086 0 0 0 146 40 252
+[perf] 740 1220 0 63268 30107 0 0 0 6248 40 294
+[perf] 741 1220 0 62987 30115 0 0 0 6229 38 296
+[perf] 742 1220 0 73196 30052 0 0 0 6117 38 318
+[perf] 743 1220 0 90767 30088 0 0 0 6313 40 246
+[perf] 744 1220 1 85873 38111 24636 9748 6611 6150 40 300
+[perf] 745 1220 0 63627 30194 0 0 0 143 39 294
+[perf] 746 1220 0 63165 30076 0 0 0 6289 38 293
+[perf] 747 1220 0 78415 30174 0 0 0 6711 39 254
+[perf] 748 1220 0 90782 29969 0 0 0 6195 39 292
+[perf] 749 1220 0 63343 30147 0 0 0 6286 39 295
+[perf] 750 1220 0 66923 29956 0 0 0 141 39 297
+[perf] 751 1220 0 63286 30061 0 0 0 6699 38 248
+[perf] 752 1220 1 69939 35365 24510 9481 6642 6165 38 291
+[progress] dispatch=470000 pc=0x0885972C
+[progress] dispatch=480000 pc=0x08893448
+[split] 760 5889 20360 44005 30 5908 992 82
+[gap] 760 917 0 0
+[gap-loc] 760 676 75 1
+[progress] dispatch=490000 pc=0x088932AC
+[progress] dispatch=500000 pc=0x0889B71C
+[char-decode] 768 1 1220 7438 827
+[split] 768 5669 19952 60222 30 6382 981 77
+[gap] 768 941 0 0
+[gap-loc] 768 665 70 1
+[perf] 753 1220 0 102714 30112 0 0 0 144 40 298
+[perf] 754 1220 0 63193 30052 0 0 0 6227 39 294
+[perf] 755 1220 0 77758 29971 0 0 0 6686 39 253
+[perf] 756 1220 0 62834 29964 0 0 0 6091 39 291
+[perf] 757 1220 0 91023 29985 0 0 0 6274 38 293
+[perf] 758 1220 0 66967 30183 0 0 0 140 38 298
+[perf] 759 1220 0 63141 30110 0 0 0 6631 39 246
+[perf] 760 1220 1 70254 35333 24488 9469 6670 6048 40 294
+[perf] 761 1220 0 75397 30160 0 0 0 143 40 298
+[perf] 762 1220 0 92501 30083 0 0 0 6190 39 294
+[perf] 763 1220 0 69206 29976 0 0 0 140 40 250
+[perf] 764 1220 0 63003 30040 0 0 0 6253 39 292
+[perf] 765 1220 0 62649 29922 0 0 0 6184 38 294
+[perf] 766 1220 0 72322 30016 0 0 0 6167 38 300
+[perf] 767 1220 0 91198 29972 0 0 0 7027 39 245
+[perf] 768 1220 1 85843 38168 24769 9692 6611 6521 39 297
+[progress] dispatch=510000 pc=0x088176F0
+[char-decode] 776 1 1220 7405 858
+[split] 776 5589 19759 60006 31 6409 981 77
+[gap] 776 914 0 0
+[gap-loc] 776 665 70 1
+[progress] dispatch=520000 pc=0x088595E8
+[game-render] frame=780 calls=1220 triangles=4317 good=1 clear=1 content=1219 submits=128 reused=1159
+[pcm] blocks=4352 active=1479 peak=30792 invalid=0
+[progress] dispatch=530000 pc=0x08859084
+[split] 784 5593 19863 43985 30 6315 982 78
+[gap] 784 916 0 0
+[gap-loc] 784 666 71 1
+[perf] 769 1220 0 62948 30280 0 0 0 160 38 292
+[perf] 770 1220 0 62715 30062 0 0 0 6562 38 297
+[perf] 771 1220 0 77867 30140 0 0 0 6954 38 254
+[perf] 772 1220 0 91479 30189 0 0 0 6608 39 295
+[perf] 773 1220 0 75967 29995 0 0 0 6639 40 299
+[perf] 774 1220 0 62834 30078 0 0 0 6607 38 294
+[perf] 775 1220 0 62848 30127 0 0 0 6902 39 247
+[perf] 776 1220 1 85354 37828 24480 9603 6587 6552 38 294
+[perf] 777 1220 0 91259 30066 0 0 0 296 40 293
+[perf] 778 1220 0 62716 29946 0 0 0 6558 40 295
+[perf] 779 1220 0 65177 29722 0 0 0 138 39 266
+[perf] 780 1220 0 62348 29851 0 0 0 6402 39 293
+[perf] 781 1220 0 62755 29902 0 0 0 140 38 296
+[perf] 782 1220 0 104574 30049 0 0 0 143 36 298
+[perf] 783 1220 0 62786 30070 0 0 0 6972 41 268
+[perf] 784 1220 1 69441 35321 24599 9630 6658 6455 38 295
+[progress] dispatch=540000 pc=0x08893478
+[progress] dispatch=550000 pc=0x08894DC8
+[split] 792 5611 19899 43916 30 6292 981 77
+[gap] 792 920 0 0
+[gap-loc] 792 665 70 1
+[progress] dispatch=560000 pc=0x0885973C
+[char-decode] 800 1 1220 7481 848
+[split] 800 5674 19748 46850 30 6465 981 77
+[gap] 800 941 0 0
+[gap-loc] 800 665 70 1
+[perf] 785 1220 0 76381 29883 0 0 0 142 39 298
+[perf] 786 1220 0 92008 30359 0 0 0 6668 39 295
+[perf] 787 1220 0 78072 30255 0 0 0 6923 39 249
+[perf] 788 1220 0 62883 30096 0 0 0 6657 39 292
+[perf] 789 1220 0 62439 29933 0 0 0 6602 40 293
+[perf] 790 1220 0 62379 29977 0 0 0 6430 39 292
+[perf] 791 1220 0 92011 29823 0 0 0 168 58 247
+[perf] 792 1220 1 69426 35268 24382 9532 6618 6431 39 294
+[perf] 793 1220 0 74586 30017 0 0 0 142 39 297
+[perf] 794 1220 0 62700 30098 0 0 0 6565 39 294
+[perf] 795 1220 0 62647 29849 0 0 0 6933 39 249
+[perf] 796 1220 0 105395 30099 0 0 0 6631 39 297
+[perf] 797 1220 0 63064 30202 0 0 0 6689 39 294
+[perf] 798 1220 0 62921 30221 0 0 0 6583 40 294
+[perf] 799 1220 0 70152 29934 0 0 0 142 39 250
+[perf] 800 1220 1 72272 38010 24598 9612 6666 6607 41 316
+[capture-us] frame=800 queue=14440 open=40977 pack=32207 write=321060 close=4930 total=413614
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/probe144_800.ppm
+[progress] dispatch=570000 pc=0x08831624
+[psv-media] ctrl buttons=00002000 (auto)
+[progress] dispatch=580000 pc=0x08894D88
+[char-decode] 808 1 1227 7494 868
+[split] 808 5928 21956 60121 30 6186 1063 82
+[gap] 808 921 0 0
+[gap-loc] 808 722 75 1
+[psv-media] ctrl buttons=00000000 (auto)
+[progress] dispatch=590000 pc=0x0882B3EC
+[progress] dispatch=600000 pc=0x08893314
+[split] 816 5959 22072 57179 31 6191 1067 85
+[gap] 816 915 0 0
+[gap-loc] 816 726 78 1
+[perf] 801 1220 0 524399 30652 0 0 0 2444 42 352
+[perf] 802 1220 0 63575 30565 0 0 0 6563 41 297
+[perf] 803 1220 0 86550 30012 0 0 0 6737 41 257
+[perf] 804 1220 0 68052 30138 0 0 0 5811 40 294
+[perf] 805 1227 0 103375 38864 0 0 0 6358 41 293
+[perf] 806 1227 0 69243 30521 0 0 0 150 44 302
+[perf] 807 1227 0 65596 30298 0 0 0 6743 42 246
+[perf] 808 1227 1 88005 38296 24826 9745 6668 6353 39 297
+[perf] 809 1227 0 72337 30389 0 0 0 145 39 295
+[perf] 810 1227 0 94141 30201 0 0 0 6308 40 296
+[perf] 811 1227 0 72680 30194 0 0 0 141 40 247
+[perf] 812 1227 0 65421 30307 0 0 0 6460 39 295
+[perf] 813 1227 0 64977 30114 0 0 0 6308 39 294
+[perf] 814 1227 0 100951 29933 0 0 0 170 39 297
+[perf] 815 1227 0 64837 30018 0 0 0 6496 40 248
+[perf] 816 1227 1 85210 35625 24684 9619 6665 6386 38 297
+[progress] dispatch=610000 pc=0x0882B3DC
+[progress] dispatch=620000 pc=0x08893488
+[split] 824 5934 21764 50927 31 4 1052 77
+[gap] 824 945 0 0
+[gap-loc] 824 711 70 1
+[pcm] blocks=4608 active=1735 peak=30792 invalid=0
+[progress] dispatch=630000 pc=0x0885973C
+[progress] dispatch=640000 pc=0x08894328
+[char-decode] 832 1 1227 7505 878
+[split] 832 34784 21560 54561 30 4 1053 78
+[gap] 832 29170 29170 1
+[gap-loc] 832 980 77 1
+[perf] 817 1227 0 64672 30171 0 0 0 143 39 295
+[perf] 818 1227 0 64558 30067 0 0 0 6592 40 303
+[perf] 819 1227 0 108489 29892 0 0 0 6837 43 252
+[perf] 820 1227 0 65134 30345 0 0 0 6755 40 293
+[perf] 821 1227 0 78835 30118 0 0 0 6729 40 300
+[perf] 822 1227 0 64716 30095 0 0 0 6612 39 295
+[perf] 823 1227 0 93645 29903 0 0 0 6898 38 249
+[perf] 824 1227 1 78625 35320 24540 9602 6624 153 41 300
+[perf] 825 1227 0 64647 30071 0 0 0 141 41 291
+[perf] 826 1227 0 64558 30004 0 0 0 6602 38 295
+[perf] 827 1227 0 73756 30012 0 0 0 144 39 249
+[perf] 828 1227 0 94356 30161 0 0 0 6777 40 294
+[perf] 829 1227 0 72804 30513 0 0 0 144 41 297
+[perf] 830 1227 0 65066 30259 0 0 0 6698 39 293
+[perf] 831 1227 0 64973 30111 0 0 0 6868 39 248
+[perf] 832 1227 1 110905 38242 24731 9736 6571 146 37 294
+[progress] dispatch=650000 pc=0x0882B3EC
+[char-decode] 840 1 1227 7649 841
+[split] 840 5947 21766 46747 30 6404 1052 77
+[gap] 840 990 0 0
+[gap-loc] 840 711 70 1
+[game-render] frame=840 calls=1227 triangles=4331 good=1 clear=1 content=1226 submits=135 reused=1164
+[progress] dispatch=660000 pc=0x088932AC
+[progress] dispatch=670000 pc=0x08831624
+[split] 848 5879 21612 58946 30 6526 1052 77
+[gap] 848 919 0 0
+[gap-loc] 848 711 70 1
+[perf] 833 1227 0 78628 30309 0 0 0 946 40 299
+[perf] 834 1227 0 64884 30230 0 0 0 6647 40 297
+[perf] 835 1227 0 64693 30188 0 0 0 6960 40 247
+[perf] 836 1227 0 78753 30054 0 0 0 6776 39 298
+[perf] 837 1227 0 94440 30159 0 0 0 6639 45 294
+[perf] 838 1227 0 76186 30149 0 0 0 6649 41 298
+[perf] 839 1227 0 64803 30282 0 0 0 6914 40 249
+[perf] 840 1227 1 74460 37937 24361 9441 6588 6545 40 293
+[perf] 841 1227 0 108683 30234 0 0 0 179 40 319
+[perf] 842 1227 0 64774 30129 0 0 0 6729 40 294
+[perf] 843 1227 0 79354 30193 0 0 0 6829 39 254
+[perf] 844 1227 0 64827 30011 0 0 0 6785 38 312
+[perf] 845 1227 0 64622 29957 0 0 0 6727 38 292
+[perf] 846 1227 0 105071 30337 0 0 0 6605 39 298
+[perf] 847 1227 0 65152 30464 0 0 0 6914 40 268
+[perf] 848 1227 1 86437 35663 24640 9718 6565 6668 39 296
+[progress] dispatch=680000 pc=0x088A1EE4
+[progress] dispatch=690000 pc=0x08831B24
+[split] 856 6056 21563 57314 29 6542 1053 78
+[gap] 856 929 0 0
+[gap-loc] 856 712 71 1
+[progress] dispatch=700000 pc=0x0890BAD0
+[progress] dispatch=710000 pc=0x08893FE8
+[char-decode] 864 1 1227 7427 891
+[split] 864 35756 21785 46954 32 6604 1052 77
+[gap] 864 29839 29839 1
+[gap-loc] 864 585 70 1
+[perf] 849 1227 0 65006 30341 0 0 0 142 37 293
+[perf] 850 1227 0 64552 30192 0 0 0 6679 38 246
+[perf] 851 1227 0 97527 30267 0 0 0 145 40 299
+[perf] 852 1227 0 65234 30302 0 0 0 6829 39 291
+[perf] 853 1227 0 64945 30228 0 0 0 6725 38 292
+[perf] 854 1227 0 79583 30202 0 0 0 6625 39 249
+[perf] 855 1227 0 94977 30299 0 0 0 6550 40 295
+[perf] 856 1227 1 84933 35578 24643 9676 6570 6685 42 301
+[perf] 857 1227 0 65111 30460 0 0 0 139 41 293
+[perf] 858 1227 0 64615 30133 0 0 0 6661 44 250
+[perf] 859 1227 0 79260 30269 0 0 0 6768 41 298
+[perf] 860 1227 0 88038 30128 0 0 0 142 44 293
+[perf] 861 1227 0 64799 30009 0 0 0 6720 40 295
+[perf] 862 1227 0 72205 30104 0 0 0 140 39 251
+[perf] 863 1227 0 64561 30088 0 0 0 6679 38 292
+[perf] 864 1227 1 104495 38003 24570 9547 6660 6750 39 291
+[psv-media] ctrl buttons=00002000 (auto)
+[progress] dispatch=720000 pc=0x08813364
+[pcm] blocks=4864 active=1991 peak=30792 invalid=0
+[psv-media] ctrl buttons=00000000 (auto)
+[char-decode] 872 1 1163 7423 818
+[split] 872 5094 16427 49529 30 4 672 81
+[gap] 872 927 0 0
+[gap-loc] 872 512 74 1
+[progress] dispatch=730000 pc=0x08894D88
+[split] 880 4984 16049 38790 30 5874 662 77
+[gap] 880 934 0 0
+[gap-loc] 880 502 70 1
+[perf] 865 1227 0 79879 30274 0 0 0 165 40 299
+[perf] 866 1227 0 73602 29980 0 0 0 6678 38 250
+[perf] 867 1227 0 76286 30250 0 0 0 5655 39 297
+[perf] 868 1163 0 63842 34140 0 0 0 6456 40 294
+[perf] 869 1163 0 85131 26100 0 0 0 5897 41 295
+[perf] 870 1163 0 59502 25775 0 0 0 144 41 252
+[perf] 871 1163 0 54418 25709 0 0 0 5866 40 317
+[perf] 872 1163 1 71050 33471 20657 6142 6653 153 42 295
+[perf] 873 1163 0 65468 25732 0 0 0 144 38 298
+[perf] 874 1163 0 54223 25827 0 0 0 5764 39 246
+[perf] 875 1163 0 54327 25732 0 0 0 5769 38 295
+[perf] 876 1163 0 84497 25702 0 0 0 5801 40 295
+[perf] 877 1163 0 59893 25683 0 0 0 148 41 299
+[perf] 878 1163 0 53613 25528 0 0 0 5721 40 249
+[perf] 879 1163 0 53887 25559 0 0 0 5625 40 294
+[perf] 880 1163 1 59823 30586 20475 5914 6647 6014 39 296
+[progress] dispatch=740000 pc=0x088DFBE4
+[split] 888 4996 16241 38979 31 5851 663 78
+[gap] 888 916 0 0
+[gap-loc] 888 503 71 1
+[progress] dispatch=750000 pc=0x088652D4
+[char-decode] 896 1 1163 7255 799
+[split] 896 5102 15956 53554 30 5787 662 77
+[gap] 896 1050 1050 1
+[gap-loc] 896 502 70 1
+[perf] 881 1163 0 67926 25622 0 0 0 144 41 297
+[perf] 882 1163 0 53682 25616 0 0 0 6073 40 260
+[perf] 883 1163 0 77581 25613 0 0 0 6112 43 294
+[perf] 884 1163 0 67037 25823 0 0 0 6156 41 317
+[perf] 885 1163 0 53825 25438 0 0 0 6101 40 293
+[perf] 886 1163 0 53321 25486 0 0 0 5977 42 248
+[perf] 887 1163 0 53879 25659 0 0 0 6098 39 295
+[perf] 888 1163 1 60216 30743 20493 5956 6677 5998 41 296
+[perf] 889 1163 0 64399 25678 0 0 0 176 41 296
+[perf] 890 1163 0 84849 25591 0 0 0 6037 42 250
+[perf] 891 1163 0 67526 25799 0 0 0 6154 40 301
+[perf] 892 1163 0 53733 25640 0 0 0 6022 39 293
+[perf] 893 1163 0 53558 25488 0 0 0 6111 39 312
+[perf] 894 1163 0 54037 25635 0 0 0 6108 36 299
+[perf] 895 1163 0 53676 25514 0 0 0 6437 39 246
+[perf] 896 1163 1 74612 32911 20290 5878 6572 5927 38 297
+[progress] dispatch=760000 pc=0x0885FAF4
+[game-render] frame=900 calls=1163 triangles=4277 good=1 clear=1 content=1162 submits=71 reused=1132
+[progress] dispatch=770000 pc=0x0885FAF4
+[char-decode] 904 1 1163 7257 814
+[split] 904 26872 16026 54797 51 5867 662 77
+[gap] 904 21809 21809 1
+[gap-loc] 904 453 70 1
+[progress] dispatch=780000 pc=0x08893F84
+[split] 912 5000 16185 46153 31 4 663 78
+[gap] 912 916 0 0
+[gap-loc] 912 503 71 1
+[perf] 897 1163 0 75704 25765 0 0 0 1019 39 296
+[perf] 898 1163 0 53818 25539 0 0 0 6059 41 247
+[perf] 899 1163 0 54093 25867 0 0 0 6148 40 295
+[perf] 900 1163 0 60726 25630 0 0 0 147 39 298
+[perf] 901 1163 0 54234 25783 0 0 0 1205 40 293
+[perf] 902 1163 0 53697 25816 0 0 0 6164 39 248
+[perf] 903 1163 0 53802 25708 0 0 0 6077 40 294
+[perf] 904 1163 1 97695 33365 20619 6135 6582 6039 37 297
+[perf] 905 1163 0 54272 25945 0 0 0 1154 41 294
+[perf] 906 1163 0 53372 25488 0 0 0 6139 40 247
+[perf] 907 1163 0 54020 25748 0 0 0 6110 42 313
+[perf] 908 1163 0 60526 25485 0 0 0 138 40 300
+[perf] 909 1163 0 53644 25473 0 0 0 6026 40 304
+[perf] 910 1163 0 53249 25496 0 0 0 6066 41 247
+[perf] 911 1163 0 75285 25457 0 0 0 6072 39 293
+[perf] 912 1163 1 67338 30935 20580 6015 6671 149 41 300
+[pcm] blocks=5120 active=2247 peak=30792 invalid=0
+[progress] dispatch=790000 pc=0x0880C13C
+[split] 920 5014 16152 51149 30 5854 662 77
+[gap] 920 947 0 0
+[gap-loc] 920 502 70 1
+[progress] dispatch=800000 pc=0x0889376C
+[char-decode] 928 1 1163 7285 781
+[split] 928 5006 16174 55101 30 5870 662 77
+[gap] 928 911 0 0
+[gap-loc] 928 502 70 1
+[perf] 913 1163 0 53868 25549 0 0 0 1048 40 293
+[perf] 914 1163 0 53506 25512 0 0 0 6151 40 246
+[perf] 915 1163 0 53747 25580 0 0 0 6104 39 294
+[perf] 916 1163 0 67629 25694 0 0 0 1166 41 297
+[perf] 917 1163 0 53670 25580 0 0 0 6100 41 293
+[perf] 918 1163 0 75836 25339 0 0 0 6137 40 264
+[perf] 919 1163 0 53905 25769 0 0 0 6128 40 295
+[perf] 920 1163 1 72315 30584 20392 5976 6593 5997 40 295
+[perf] 921 1163 0 54096 25688 0 0 0 1041 40 291
+[perf] 922 1163 0 53704 25771 0 0 0 6158 40 247
+[perf] 923 1163 0 53769 25697 0 0 0 6101 41 296
+[perf] 924 1163 0 53815 25593 0 0 0 6127 40 293
+[perf] 925 1163 0 88696 25480 0 0 0 6176 41 295
+[perf] 926 1163 0 53635 25596 0 0 0 6149 40 247
+[perf] 927 1163 0 53858 25713 0 0 0 6150 41 292
+[perf] 928 1163 1 76281 33151 20460 6013 6576 6014 40 296
+[progress] dispatch=810000 pc=0x088176F0
+[char-decode] 936 1 1163 7375 789
+[split] 936 4998 16285 41776 29 5954 663 78
+[gap] 936 920 0 0
+[gap-loc] 936 503 71 1
+[progress] dispatch=820000 pc=0x08890AFC
+[split] 944 4974 15977 38918 30 5881 662 77
+[gap] 944 974 0 0
+[gap-loc] 944 502 70 1
+[perf] 929 1163 0 54143 25873 0 0 0 1088 39 290
+[perf] 930 1163 0 53691 25801 0 0 0 6141 40 247
+[perf] 931 1163 0 53994 25496 0 0 0 6142 38 293
+[perf] 932 1163 0 75192 25497 0 0 0 6145 41 292
+[perf] 933 1163 0 61920 25703 0 0 0 150 41 298
+[perf] 934 1163 0 53932 25852 0 0 0 6166 39 247
+[perf] 935 1163 0 54310 26070 0 0 0 6067 41 293
+[perf] 936 1163 1 63059 33421 20685 6108 6686 6097 38 293
+[perf] 937 1163 0 68034 26102 0 0 0 1276 40 294
+[perf] 938 1163 0 54270 25815 0 0 0 6182 41 300
+[perf] 939 1163 0 75684 25652 0 0 0 6482 38 243
+[perf] 940 1163 0 54415 25982 0 0 0 6170 40 295
+[perf] 941 1163 0 65823 25936 0 0 0 6159 39 297
+[perf] 942 1163 0 53626 25832 0 0 0 6093 40 247
+[perf] 943 1163 0 53750 25506 0 0 0 6122 39 295
+[perf] 944 1163 1 59869 30673 20399 5971 6638 6022 39 294
+[progress] dispatch=830000 pc=0x08890970
+[split] 952 4937 16067 39038 31 5890 662 77
+[gap] 952 911 0 0
+[gap-loc] 952 502 70 1
+[progress] dispatch=840000 pc=0x0889165C
+[pcm] blocks=5376 active=2503 peak=30792 invalid=0
+[progress] dispatch=850000 pc=0x0889165C
+[char-decode] 960 1 1163 7484 787
+[split] 960 26579 16265 41538 30 5874 663 78
+[gap] 960 21551 21551 1
+[gap-loc] 960 264 71 1
+[perf] 945 1163 0 54113 25849 0 0 0 1211 40 294
+[perf] 946 1163 0 81223 25551 0 0 0 147 39 248
+[perf] 947 1163 0 53813 25600 0 0 0 6116 41 293
+[perf] 948 1163 0 53801 25513 0 0 0 6172 40 295
+[perf] 949 1163 0 67797 25463 0 0 0 6065 40 298
+[perf] 950 1163 0 53539 25690 0 0 0 6089 38 246
+[perf] 951 1163 0 53842 25561 0 0 0 6106 39 295
+[perf] 952 1163 1 60042 30809 20430 5956 6529 6035 39 293
+[perf] 953 1163 0 75153 25488 0 0 0 1139 39 290
+[perf] 954 1163 0 62370 25910 0 0 0 145 40 248
+[perf] 955 1163 0 54138 25939 0 0 0 6165 40 292
+[perf] 956 1163 0 53807 25543 0 0 0 6120 39 294
+[perf] 957 1163 0 53970 25708 0 0 0 6125 40 309
+[perf] 958 1163 0 68664 25516 0 0 0 6228 38 253
+[perf] 959 1163 0 53880 25639 0 0 0 6117 38 292
+[perf] 960 1163 1 84382 33298 20452 5899 6690 6019 41 293
+[game-render] frame=960 calls=1163 triangles=4277 good=1 clear=1 content=1162 submits=71 reused=1132
+[progress] dispatch=860000 pc=0x088176F0
+[char-decode] 968 1 1163 7405 799
+[split] 968 4994 15999 41549 30 5887 662 77
+[gap] 968 914 0 0
+[gap-loc] 968 502 70 1
+[progress] dispatch=870000 pc=0x08894328
+[split] 976 5037 16038 39048 30 5936 662 77
+[gap] 976 914 0 0
+[gap-loc] 976 502 70 1
+[perf] 961 1163 0 71393 25564 0 0 0 142 40 327
+[perf] 962 1163 0 53746 25576 0 0 0 6389 40 248
+[perf] 963 1163 0 53566 25422 0 0 0 6055 39 316
+[perf] 964 1163 0 53614 25515 0 0 0 6261 40 293
+[perf] 965 1163 0 53763 25601 0 0 0 6113 42 289
+[perf] 966 1163 0 68516 25317 0 0 0 6408 39 253
+[perf] 967 1163 0 75362 25494 0 0 0 6131 39 294
+[perf] 968 1163 1 62542 33329 20483 6034 6629 6032 40 292
+[perf] 969 1163 0 66602 25498 0 0 0 958 40 322
+[perf] 970 1163 0 53946 25523 0 0 0 6317 40 247
+[perf] 971 1163 0 53875 25647 0 0 0 6169 38 293
+[perf] 972 1163 0 53702 25567 0 0 0 6168 39 293
+[perf] 973 1163 0 53843 25582 0 0 0 6101 40 307
+[perf] 974 1163 0 90086 25534 0 0 0 6412 38 251
+[perf] 975 1163 0 54002 25759 0 0 0 6131 40 293
+[perf] 976 1163 1 60123 30786 20605 6075 6599 6079 40 293
+[progress] dispatch=880000 pc=0x08893F84
+[split] 984 5048 16010 38997 30 5990 662 77
+[gap] 984 917 0 0
+[gap-loc] 984 502 70 1
+[progress] dispatch=890000 pc=0x08817220
+[char-decode] 992 1 1163 7418 811
+[split] 992 4898 16031 41615 33 5950 663 78
+[gap] 992 938 0 0
+[gap-loc] 992 503 71 1
+[perf] 977 1163 0 66938 25526 0 0 0 1162 40 295
+[perf] 978 1163 0 53792 25620 0 0 0 6463 39 247
+[perf] 979 1163 0 53729 25549 0 0 0 6108 40 294
+[perf] 980 1163 0 53697 25595 0 0 0 6145 38 311
+[perf] 981 1163 0 75318 25464 0 0 0 6179 39 288
+[perf] 982 1163 0 60614 25576 0 0 0 144 41 248
+[perf] 983 1163 0 53855 25496 0 0 0 6055 38 294
+[perf] 984 1163 1 60055 30687 20382 5882 6610 6129 40 294
+[perf] 985 1163 0 53806 25552 0 0 0 1182 39 290
+[perf] 986 1163 0 67978 25520 0 0 0 6292 41 250
+[perf] 987 1163 0 53934 25687 0 0 0 6143 40 291
+[perf] 988 1163 0 75599 25738 0 0 0 6168 39 290
+[perf] 989 1163 0 54090 25707 0 0 0 6251 42 294
+[perf] 990 1163 0 69075 25921 0 0 0 6343 39 250
+[perf] 991 1163 0 53999 25828 0 0 0 6129 39 294
+[perf] 992 1163 1 62544 33229 20392 5934 6635 6096 40 292
+[progress] dispatch=900000 pc=0x08890970
+[char-decode] 1000 1 1163 7259 799
+[split] 1000 4940 16110 41336 31 5864 662 77
+[gap] 1000 913 0 0
+[gap-loc] 1000 502 70 1
+[capture-us] frame=1000 queue=13500 open=37757 pack=32226 write=313331 close=4891 total=401705
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/probe144_1000.ppm
+[progress] dispatch=910000 pc=0x0885973C
+[pcm] blocks=5632 active=2759 peak=30792 invalid=0
+[split] 1008 5146 16022 53464 29 5805 662 77
+[gap] 1008 977 0 0
+[gap-loc] 1008 502 70 1
+[perf] 993 1163 0 53776 25585 0 0 0 1115 40 289
+[perf] 994 1163 0 68956 25794 0 0 0 6414 38 248
+[perf] 995 1163 0 75498 25598 0 0 0 6131 39 293
+[perf] 996 1163 0 54045 25744 0 0 0 6121 39 292
+[perf] 997 1163 0 54003 25775 0 0 0 6116 38 294
+[perf] 998 1163 0 61547 25678 0 0 0 141 39 248
+[perf] 999 1163 0 53782 25737 0 0 0 6153 38 293
+[perf] 1000 1163 1 62386 33098 20434 5846 6691 6004 39 290
+[perf] 1001 1163 0 468025 26288 0 0 0 8478 45 300
+[perf] 1002 1163 0 76397 25882 0 0 0 6498 41 249
+[perf] 1003 1163 0 54374 25888 0 0 0 6171 41 296
+[perf] 1004 1163 0 68445 25789 0 0 0 6116 39 294
+[perf] 1005 1163 0 55099 25651 0 0 0 1181 39 291
+[perf] 1006 1163 0 54013 25588 0 0 0 7392 40 250
+[perf] 1007 1163 0 53755 25566 0 0 0 6080 39 290
+[perf] 1008 1163 1 74632 30805 20519 5950 6586 5949 38 292
+[progress] dispatch=920000 pc=0x08831DA4
+[psv-media] ctrl buttons=00002000 (auto)
+[split] 1016 3750 7861 33438 29 4 194 86
+[gap] 1016 908 0 0
+[gap-loc] 1016 162 79 1
+[psv-media] ctrl buttons=00000000 (auto)
+[game-render] frame=1020 calls=1128 triangles=3497 good=1 clear=1 content=1127 submits=36 reused=1116
+[progress] dispatch=930000 pc=0x0890C060
+[char-decode] 1024 1 1128 7108 779
+[split] 1024 3761 7735 35379 30 3 193 89
+[gap] 1024 906 0 0
+[gap-loc] 1024 161 82 1
+[perf] 1009 1163 0 76421 25967 0 0 0 1052 41 293
+[perf] 1010 1163 0 54525 26076 0 0 0 6322 41 251
+[perf] 1011 1163 0 78708 25789 0 0 0 6215 39 299
+[perf] 1012 1163 0 45719 25911 0 0 0 1949 41 293
+[perf] 1013 1128 0 40396 20509 0 0 0 197 39 5209
+[perf] 1014 1128 0 40173 21200 0 0 0 5002 39 242
+[perf] 1015 1128 0 38796 20104 0 0 0 609 38 4197
+[perf] 1016 1128 1 45049 24880 14992 1834 6642 186 38 5351
+[perf] 1017 1128 0 49110 19925 0 0 0 211 39 5098
+[perf] 1018 1128 0 38721 20002 0 0 0 5058 38 241
+[perf] 1019 1128 0 39496 19828 0 0 0 184 37 5520
+[perf] 1020 1128 0 53452 19891 0 0 0 177 37 5287
+[perf] 1021 1128 0 39318 20031 0 0 0 176 36 290
+[perf] 1022 1128 0 39800 19815 0 0 0 5118 38 237
+[perf] 1023 1128 0 60792 19865 0 0 0 378 38 5826
+[perf] 1024 1128 1 46875 27276 15121 1862 6696 184 39 5799
+[char-decode] 1032 1 1128 7100 777
+[split] 1032 3600 7172 36128 30 3 173 77
+[gap] 1032 900 0 0
+[gap-loc] 1032 141 70 1
+[split] 1040 3647 7156 33712 29 3 174 78
+[gap] 1040 901 0 0
+[gap-loc] 1040 142 71 1
+[perf] 1025 1128 0 38599 19845 0 0 0 179 38 972
+[perf] 1026 1128 0 38168 19812 0 0 0 5261 38 709
+[perf] 1027 1128 0 38847 19777 0 0 0 176 38 6466
+[perf] 1028 1128 0 39566 19919 0 0 0 171 38 6525
+[perf] 1029 1128 0 39492 19802 0 0 0 179 39 7049
+[perf] 1030 1128 0 53344 19790 0 0 0 4774 38 1353
+[perf] 1031 1128 0 38828 20047 0 0 0 171 37 291
+[perf] 1032 1128 1 46900 27176 15008 1837 6562 176 38 6746
+[perf] 1033 1128 0 44234 19896 0 0 0 180 38 6485
+[perf] 1034 1128 0 38181 19813 0 0 0 5317 37 979
+[perf] 1035 1128 0 39110 19820 0 0 0 173 38 6732
+[perf] 1036 1128 0 39646 19856 0 0 0 179 38 7073
+[perf] 1037 1128 0 39452 19896 0 0 0 177 41 6763
+[perf] 1038 1128 0 38044 19783 0 0 0 5111 37 1253
+[perf] 1039 1128 0 39183 19691 0 0 0 177 37 6891
+[perf] 1040 1128 1 44515 24948 15025 1811 6681 176 37 6602
+[progress] dispatch=940000 pc=0x08863D08
+[split] 1048 3766 7291 33784 29 4 173 77
+[gap] 1048 898 0 0
+[gap-loc] 1048 141 70 1
+[pcm] blocks=5888 active=3015 peak=32768 invalid=0
+[char-decode] 1056 1 1128 7038 797
+[split] 1056 3763 7703 35497 29 4 180 79
+[gap] 1056 1007 1007 1
+[gap-loc] 1056 148 72 1
+[perf] 1041 1128 0 39278 19865 0 0 0 179 40 1492
+[perf] 1042 1128 0 52893 19797 0 0 0 5142 38 1098
+[perf] 1043 1128 0 38856 20092 0 0 0 172 38 290
+[perf] 1044 1128 0 39719 19931 0 0 0 175 37 7279
+[perf] 1045 1128 0 61735 19774 0 0 0 181 37 6860
+[perf] 1046 1128 0 38206 19928 0 0 0 5886 38 246
+[perf] 1047 1128 0 39481 19906 0 0 0 179 38 6930
+[perf] 1048 1128 1 44841 24947 15147 1870 6659 179 38 6680
+[perf] 1049 1128 0 44115 19960 0 0 0 177 37 6407
+[perf] 1050 1128 0 38389 19681 0 0 0 180 38 1346
+[perf] 1051 1128 0 39255 19949 0 0 0 181 39 6729
+[perf] 1052 1128 0 50242 19788 0 0 0 177 38 6820
+[perf] 1053 1128 0 40147 19801 0 0 0 172 38 299
+[perf] 1054 1128 0 38709 19912 0 0 0 5115 37 924
+[perf] 1055 1128 0 38886 19750 0 0 0 175 38 6109
+[perf] 1056 1128 1 46963 27209 15097 1820 6710 179 37 6136
+[char-decode] 1064 1 1128 7163 753
+[split] 1064 3709 7699 35935 29 4 181 80
+[gap] 1064 905 0 0
+[gap-loc] 1064 149 73 1
+[progress] dispatch=950000 pc=0x0885FAF4
+[split] 1072 3663 7759 33512 30 4 189 84
+[gap] 1072 896 0 0
+[gap-loc] 1072 157 77 1
+[perf] 1057 1128 0 38237 19965 0 0 0 181 37 244
+[perf] 1058 1128 0 38407 19806 0 0 0 5053 38 776
+[perf] 1059 1128 0 39325 19911 0 0 0 186 36 6342
+[perf] 1060 1128 0 39438 20053 0 0 0 175 37 6284
+[perf] 1061 1128 0 38313 19927 0 0 0 595 38 5061
+[perf] 1062 1128 0 38697 20001 0 0 0 5158 38 692
+[perf] 1063 1128 0 39225 19925 0 0 0 177 46 6202
+[perf] 1064 1128 1 47343 27379 15197 1825 6751 208 37 6359
+[perf] 1065 1128 0 57599 19898 0 0 0 182 38 4866
+[perf] 1066 1128 0 38850 19867 0 0 0 176 37 290
+[perf] 1067 1128 0 61875 19920 0 0 0 190 39 6030
+[perf] 1068 1128 0 38811 19856 0 0 0 5520 38 289
+[perf] 1069 1128 0 38333 20037 0 0 0 731 42 5025
+[perf] 1070 1128 0 38492 19817 0 0 0 5106 38 765
+[perf] 1071 1128 0 39624 19902 0 0 0 177 37 6593
+[perf] 1072 1128 1 44934 25049 15114 1793 6753 178 38 6272
+[split] 1080 3667 7884 33528 30 4 188 83
+[gap] 1080 903 0 0
+[gap-loc] 1080 156 76 1
+[game-render] frame=1080 calls=1128 triangles=3488 good=1 clear=1 content=1127 submits=35 reused=1116
+[char-decode] 1088 1 1128 7146 812
+[split] 1088 3656 7692 35124 29 443 188 83
+[gap] 1088 903 0 0
+[gap-loc] 1088 156 76 1
+[perf] 1073 1128 0 38446 19981 0 0 0 199 37 242
+[perf] 1074 1128 0 38759 19924 0 0 0 5123 37 729
+[perf] 1075 1128 0 39373 19936 0 0 0 173 37 6242
+[perf] 1076 1128 0 50514 19898 0 0 0 185 37 6003
+[perf] 1077 1128 0 38458 19861 0 0 0 177 38 265
+[perf] 1078 1128 0 38860 19956 0 0 0 5158 40 678
+[perf] 1079 1128 0 38754 19785 0 0 0 169 37 5970
+[perf] 1080 1128 1 45079 24980 15202 1798 6833 179 37 6160
+[perf] 1081 1128 0 38178 19733 0 0 0 174 38 243
+[perf] 1082 1128 0 38730 19936 0 0 0 5052 38 682
+[perf] 1083 1128 0 39481 19927 0 0 0 181 49 6330
+[perf] 1084 1128 0 39673 19969 0 0 0 179 59 6466
+[perf] 1085 1128 0 38380 19953 0 0 0 583 37 5203
+[perf] 1086 1128 0 38537 19829 0 0 0 5131 40 706
+[perf] 1087 1128 0 39603 19801 0 0 0 183 37 6728
+[perf] 1088 1128 1 46472 27491 15204 1826 6756 620 37 4985
+[progress] dispatch=960000 pc=0x0885906C
+[pcm] blocks=6144 active=3271 peak=32768 invalid=0
+[char-decode] 1096 1 1128 7138 788
+[split] 1096 3960 8256 35047 30 467 233 84
+[gap] 1096 904 0 0
+[gap-loc] 1096 201 77 1
+[split] 1104 3997 8215 32662 31 1030 232 83
+[gap] 1104 900 0 0
+[gap-loc] 1104 200 76 1
+[perf] 1089 1128 0 71415 19949 0 0 0 217 59 244
+[perf] 1090 1128 0 38830 20017 0 0 0 1599 39 291
+[perf] 1091 1128 0 39394 19975 0 0 0 173 37 6459
+[perf] 1092 1128 0 38607 19895 0 0 0 589 37 5172
+[perf] 1093 1128 0 38217 19903 0 0 0 529 37 5263
+[perf] 1094 1128 0 39239 20032 0 0 0 177 39 833
+[perf] 1095 1128 0 39217 20028 0 0 0 186 37 6200
+[perf] 1096 1128 1 47263 27413 15087 1798 6713 642 37 4950
+[perf] 1097 1128 0 42036 19898 0 0 0 180 38 3902
+[perf] 1098 1128 0 39603 20084 0 0 0 5027 37 768
+[perf] 1099 1128 0 38805 19896 0 0 0 369 39 5531
+[perf] 1100 1128 0 39537 19910 0 0 0 820 38 5073
+[perf] 1101 1128 0 38282 19989 0 0 0 1594 36 4278
+[perf] 1102 1128 0 39369 19866 0 0 0 5024 37 884
+[perf] 1103 1128 0 51265 19868 0 0 0 330 37 5615
+[perf] 1104 1128 1 44874 24991 15204 1814 6774 1207 36 296
+[progress] dispatch=970000 pc=0x088632D0
+[split] 1112 3946 8197 32623 29 664 224 79
+[gap] 1112 903 0 0
+[gap-loc] 1112 192 72 1
+[char-decode] 1120 1 1128 7094 810
+[split] 1120 3973 8234 35062 29 327 225 80
+[gap] 1120 901 0 0
+[gap-loc] 1120 193 73 1
+[perf] 1105 1128 0 38303 19954 0 0 0 181 38 248
+[perf] 1106 1128 0 39674 19920 0 0 0 5362 37 628
+[perf] 1107 1128 0 38700 19960 0 0 0 602 38 5225
+[perf] 1108 1128 0 39660 19924 0 0 0 638 37 5243
+[perf] 1109 1128 0 61602 19912 0 0 0 1742 38 4091
+[perf] 1110 1128 0 39758 20103 0 0 0 5452 38 293
+[perf] 1111 1128 0 38995 20039 0 0 0 371 37 5499
+[perf] 1112 1128 1 44766 24876 15077 1819 6675 842 40 4882
+[perf] 1113 1128 0 51519 19948 0 0 0 181 37 4010
+[perf] 1114 1128 0 40007 20040 0 0 0 173 39 291
+[perf] 1115 1128 0 38819 19894 0 0 0 294 37 5643
+[perf] 1116 1128 0 39483 19861 0 0 0 557 36 5341
+[perf] 1117 1128 0 38192 19944 0 0 0 1493 37 4293
+[perf] 1118 1128 0 39480 19894 0 0 0 4981 36 891
+[perf] 1119 1128 0 38725 19940 0 0 0 192 38 5687
+[perf] 1120 1128 1 47269 27284 15150 1796 6677 506 37 5279
+[char-decode] 1128 1 1128 7228 805
+[split] 1128 4096 8361 35999 30 4 224 85
+[gap] 1128 910 0 0
+[gap-loc] 1128 192 78 1
+[progress] dispatch=980000 pc=0x088C3ACC
+[split] 1136 3969 8179 45654 29 287 224 79
+[gap] 1136 903 0 0
+[gap-loc] 1136 192 72 1
+[perf] 1121 1128 0 38793 19982 0 0 0 178 38 244
+[perf] 1122 1128 0 39371 19785 0 0 0 4798 37 1128
+[perf] 1123 1128 0 38812 19982 0 0 0 1593 39 4232
+[perf] 1124 1128 0 39554 19941 0 0 0 504 38 5355
+[perf] 1125 1128 0 38264 19962 0 0 0 1606 37 4173
+[perf] 1126 1128 0 39711 19925 0 0 0 5214 38 699
+[perf] 1127 1128 0 51658 19984 0 0 0 1719 37 4183
+[perf] 1128 1128 1 48456 27506 15191 1885 6691 188 40 319
+[perf] 1129 1128 0 68784 19952 0 0 0 197 38 3734
+[perf] 1130 1128 0 39754 20012 0 0 0 5683 39 291
+[perf] 1131 1128 0 38946 19931 0 0 0 1561 38 4208
+[perf] 1132 1128 0 39568 19863 0 0 0 1049 39 4930
+[perf] 1133 1128 0 38320 19873 0 0 0 1645 39 4293
+[perf] 1134 1128 0 39611 19998 0 0 0 4678 37 1184
+[perf] 1135 1128 0 38689 19863 0 0 0 1270 38 4586
+[perf] 1136 1128 1 57802 25007 15159 1842 6721 468 37 5388
+[pcm] blocks=6400 active=3527 peak=32768 invalid=0
+[game-render] frame=1140 calls=1128 triangles=3494 good=1 clear=1 content=1127 submits=36 reused=1116
+[split] 1144 3955 8214 32805 29 468 225 80
+[gap] 1144 925 0 0
+[gap-loc] 1144 193 73 1
+[progress] dispatch=990000 pc=0x088595E8
+[char-decode] 1152 1 1129 7264 789
+[split] 1152 3865 6670 37094 30 1131 194 69
+[gap] 1152 900 0 0
+[gap-loc] 1152 162 62 1
+[perf] 1137 1128 0 39055 19930 0 0 0 179 37 243
+[perf] 1138 1128 0 39684 20143 0 0 0 5238 37 755
+[perf] 1139 1128 0 43525 19892 0 0 0 181 38 4602
+[perf] 1140 1128 0 39674 20174 0 0 0 579 37 5346
+[perf] 1141 1128 0 38875 19904 0 0 0 180 38 244
+[perf] 1142 1128 0 39848 19910 0 0 0 5324 37 711
+[perf] 1143 1128 0 38831 20068 0 0 0 1663 38 4264
+[perf] 1144 1128 1 44974 24983 15176 1852 6767 646 38 5153
+[perf] 1145 1128 0 42550 19911 0 0 0 177 38 4019
+[perf] 1146 1128 0 39774 19893 0 0 0 5333 38 644
+[perf] 1147 1128 0 46985 20085 0 0 0 1659 39 4499
+[perf] 1148 1129 0 54598 20583 0 0 0 6960 54 301
+[perf] 1149 1129 0 65946 20082 0 0 0 2319 39 247
+[perf] 1150 1129 0 40075 20075 0 0 0 8399 39 293
+[perf] 1151 1129 0 39158 19977 0 0 0 2076 38 6614
+[perf] 1152 1129 1 47629 27443 15037 1794 6707 1262 37 7312
+[char-decode] 1160 1 1129 7078 875
+[split] 1160 3931 6612 36887 30 923 194 69
+[gap] 1160 924 0 0
+[gap-loc] 1160 162 62 1
+[aot] unload demo_sub
+[overlay] 09C14280 pc=09C15F38 name=game_sub size=745016 hash=88A1A3CEA30FED73
+[overlay] 09A5A580 pc=09A6726C name=lobby_task size=664344 hash=2451F70A420FD294
+[progress] dispatch=1000000 pc=0x0890BAC8
+[pcm] blocks=6656 active=3575 peak=32768 invalid=0
+[game-render] frame=1200 calls=12 triangles=24 good=1 clear=1 content=11 submits=12 reused=10
+[progress] dispatch=1010000 pc=0x0890BA90
+[overlay] 09D5DF80 pc=09D5E014 name=stage139 size=776 hash=55CB8A353B7519D1
+[aot] loaded stage139
+[pcm] blocks=6912 active=3575 peak=32768 invalid=0
+[progress] dispatch=1020000 pc=0x088A68BC
+[progress] dispatch=1030000 pc=0x0884FDC4
+[atrac-pcm] ux0:data/BridgeCheck/p2g/62d40c01.pcm ready=1
+[atrac-pcm] frame=1 bytes=4096
+[out] mixed BGM with SAS, silent=1
+[progress] dispatch=1040000 pc=0x09D5E1F8
+[game-render] frame=1260 calls=9338 triangles=22298 good=1 clear=1 content=9337 submits=160 reused=9227
+[capture-us] frame=1260 queue=28094 open=28483 pack=32001 write=319121 close=15740 total=423439
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/probe144_1260.ppm
+[progress] dispatch=1050000 pc=0x09CBFC6C
+[split] 1264 19815 76492 233577 58 18764 1167 89
+[gap] 1264 757 0 0
+[gap-loc] 1264 838 78 1
+[perf] 1153 1129 0 39079 19949 0 0 0 2028 39 537
+[perf] 1154 1129 0 39964 20113 0 0 0 6364 40 2358
+[perf] 1155 1129 0 39012 19812 0 0 0 1670 37 6967
+[perf] 1156 1129 0 39805 19912 0 0 0 1231 38 7397
+[perf] 1157 1129 0 54244 19885 0 0 0 1935 38 6726
+[perf] 1158 1129 0 39841 19853 0 0 0 1248 37 288
+[perf] 1159 1129 0 38932 19817 0 0 0 2127 38 6522
+[perf] 1160 1129 1 47430 27240 15040 1768 6676 1054 36 7527
+[perf] 1161 1129 0 38887 19914 0 0 0 1563 38 1207
+[perf] 1162 1129 0 39820 19886 0 0 0 1034 39 7605
+[perf] 1163 1129 0 33900 19932 0 0 0 1890 37 6774
+[perf] 1258 9338 0 391565 267337 0 0 0 192 48 544
+[perf] 1259 9338 0 285292 156688 0 0 0 18534 49 769
+[perf] 1260 9338 0 282040 156276 0 0 0 18139 48 553
+[perf] 1261 9338 0 740678 157221 0 0 0 15157 48 705
+[perf] 1262 9338 0 285624 157075 0 0 0 5942 45 555
+[perf] 1263 9338 0 281809 157119 0 0 0 18287 47 764
+[perf] 1264 9338 1 329884 198717 120256 18273 53914 18977 48 491
+[progress] dispatch=1060000 pc=0x08865BA4
+[pcm] blocks=7168 active=3655 peak=32768 invalid=0
+[progress] dispatch=1070000 pc=0x08816EA8
+[split] 1272 19106 75009 231373 33 18187 1145 92
+[gap] 1272 730 0 0
+[gap-loc] 1272 838 81 1
+[progress] dispatch=1080000 pc=0x09C15B00
+[progress] dispatch=1090000 pc=0x09A67464
+[split] 1280 19127 75001 209143 34 16447 1148 92
+[gap] 1280 730 0 0
+[gap-loc] 1280 837 78 1
+[perf] 1265 9338 0 314328 156119 0 0 0 192 47 554
+[perf] 1266 9338 0 284206 157035 0 0 0 4512 50 772
+[perf] 1267 9338 0 285776 157023 0 0 0 12085 48 554
+[perf] 1268 9338 0 280563 156611 0 0 0 18330 47 718
+[perf] 1269 9338 0 313642 156231 0 0 0 12745 48 548
+[perf] 1270 9338 0 285483 156927 0 0 0 5931 65 764
+[perf] 1271 9338 0 282788 156970 0 0 0 19159 47 548
+[perf] 1272 9337 1 325488 199211 120461 18416 53776 18373 71 495
+[perf] 1273 8519 0 294471 140726 0 0 0 10499 49 763
+[perf] 1274 8519 0 264120 140532 0 0 0 3603 48 549
+[perf] 1275 8519 0 262977 141115 0 0 0 16054 68 767
+[perf] 1276 8519 0 266063 141230 0 0 0 16037 47 491
+[perf] 1277 8519 0 293536 141011 0 0 0 15929 50 767
+[perf] 1278 8519 0 264828 140413 0 0 0 2862 48 557
+[perf] 1279 8519 0 266256 140905 0 0 0 15930 47 762
+[perf] 1280 8519 1 303271 179318 109675 17422 48754 16632 48 553
+[progress] dispatch=1100000 pc=0x09C53A84
+[progress] dispatch=1110000 pc=0x08865F60
+[split] 1288 18998 75006 210957 33 15793 1144 91
+[gap] 1288 728 0 0
+[gap-loc] 1288 837 80 1
+[progress] dispatch=1120000 pc=0x09AF2FE8
+[progress] dispatch=1130000 pc=0x088C9514
+[split] 1296 19127 75044 208669 33 16301 1145 90
+[gap] 1296 732 0 0
+[gap-loc] 1296 838 79 1
+[perf] 1281 8519 0 293472 140678 0 0 0 9668 49 499
+[perf] 1282 8519 0 266182 141293 0 0 0 2412 47 764
+[perf] 1283 8519 0 261791 141025 0 0 0 16084 46 548
+[perf] 1284 8519 0 262085 140526 0 0 0 15910 48 713
+[perf] 1285 8519 0 293791 140726 0 0 0 16729 46 548
+[perf] 1286 8519 0 263755 140694 0 0 0 3814 50 762
+[perf] 1287 8519 0 264257 141114 0 0 0 16736 46 554
+[perf] 1288 8519 1 304961 179365 109474 17526 48651 15975 45 495
+[perf] 1289 8519 0 293616 141017 0 0 0 9634 46 766
+[perf] 1290 8519 0 264324 140997 0 0 0 2841 47 552
+[perf] 1291 8519 0 264977 140998 0 0 0 16140 46 786
+[perf] 1292 8519 0 266768 141154 0 0 0 16783 47 490
+[perf] 1293 8519 0 293279 140484 0 0 0 16027 45 760
+[perf] 1294 8519 0 265838 141042 0 0 0 3799 57 556
+[perf] 1295 8519 0 262143 140763 0 0 0 15993 50 757
+[perf] 1296 8519 1 302840 179227 109510 17396 48813 16487 49 519
+[progress] dispatch=1140000 pc=0x0885972C
+[progress] dispatch=1150000 pc=0x088266AC
+[pcm] blocks=7424 active=3911 peak=32768 invalid=0
+[split] 1304 19060 76046 206375 34 15845 1147 90
+[gap] 1304 729 0 0
+[gap-loc] 1304 841 79 1
+[progress] dispatch=1160000 pc=0x09D5E1F8
+[progress] dispatch=1170000 pc=0x08860A70
+[split] 1312 19180 74786 211739 33 16460 1144 89
+[gap] 1312 727 0 0
+[gap-loc] 1312 837 78 1
+[perf] 1297 8519 0 294091 140637 0 0 0 9407 48 543
+[perf] 1298 8519 0 263962 140586 0 0 0 2535 47 765
+[perf] 1299 8519 0 261736 140854 0 0 0 16143 46 545
+[perf] 1300 8519 0 267995 141078 0 0 0 16107 46 712
+[perf] 1301 8519 0 294224 141132 0 0 0 16823 48 547
+[perf] 1302 8519 0 263682 140463 0 0 0 3817 47 761
+[perf] 1303 8519 0 264293 140665 0 0 0 16744 45 551
+[perf] 1304 8519 1 301481 179052 109429 17458 48612 16031 49 496
+[perf] 1305 8519 0 293536 140671 0 0 0 9684 46 769
+[perf] 1306 8519 0 265064 140190 0 0 0 3699 49 549
+[perf] 1307 8519 0 260656 140105 0 0 0 15975 51 792
+[perf] 1308 8519 0 266200 140622 0 0 0 16809 49 492
+[perf] 1309 8519 0 293940 140832 0 0 0 16059 48 759
+[perf] 1310 8519 0 265527 141251 0 0 0 3928 44 545
+[perf] 1311 8519 0 267820 140571 0 0 0 16055 49 765
+[perf] 1312 8519 1 305705 179340 109516 17465 48679 16647 47 497
+[progress] dispatch=1180000 pc=0x09AB3598
+[progress] dispatch=1190000 pc=0x09AF2F10
+[split] 1320 19068 74914 207227 34 15917 1145 91
+[gap] 1320 729 0 0
+[gap-loc] 1320 838 80 1
+[game-render] frame=1320 calls=8519 triangles=19534 good=1 clear=1 content=8518 submits=147 reused=8411
+[progress] dispatch=1200000 pc=0x0884BF58
+[progress] dispatch=1210000 pc=0x08862760
+[split] 1328 18978 75089 208397 33 16313 1144 89
+[gap] 1328 728 0 0
+[gap-loc] 1328 837 78 1
+[perf] 1313 8519 0 293012 140104 0 0 0 9350 47 617
+[perf] 1314 8519 0 263099 140040 0 0 0 2630 49 767
+[perf] 1315 8519 0 264216 140404 0 0 0 15958 50 557
+[perf] 1316 8519 0 260163 140224 0 0 0 15860 47 753
+[perf] 1317 8519 0 294597 140492 0 0 0 16677 45 548
+[perf] 1318 8519 0 264458 140664 0 0 0 3903 48 783
+[perf] 1319 8519 0 262883 140866 0 0 0 16671 46 550
+[perf] 1320 8519 1 301209 178323 108729 17406 48193 16102 47 500
+[perf] 1321 8519 0 293935 140201 0 0 0 9491 47 757
+[perf] 1322 8519 0 264274 141165 0 0 0 3999 48 552
+[perf] 1323 8519 0 262740 140698 0 0 0 9419 48 768
+[perf] 1324 8519 0 266244 140782 0 0 0 16719 49 495
+[perf] 1325 8519 0 294190 140960 0 0 0 15988 45 771
+[perf] 1326 8519 0 265790 141558 0 0 0 2519 46 555
+[perf] 1327 8519 0 267110 140958 0 0 0 15994 46 767
+[perf] 1328 8519 1 302464 179348 109296 17387 48438 16501 48 496
+[progress] dispatch=1220000 pc=0x09C5327C
+[progress] dispatch=1230000 pc=0x09C532A0
+[split] 1336 19067 75662 210408 33 15780 1147 90
+[gap] 1336 725 0 0
+[gap-loc] 1336 841 79 1
+[progress] dispatch=1240000 pc=0x08861714
+[pcm] blocks=7680 active=4167 peak=32768 invalid=0
+[progress] dispatch=1250000 pc=0x088641B8
+[split] 1344 19093 75491 208540 35 15829 1147 100
+[gap] 1344 725 0 0
+[gap-loc] 1344 840 89 1
+[perf] 1329 8519 0 294144 140925 0 0 0 9348 47 541
+[perf] 1330 8519 0 266795 141161 0 0 0 2935 49 780
+[perf] 1331 8519 0 261485 140970 0 0 0 16088 46 551
+[perf] 1332 8519 0 263282 140936 0 0 0 16098 46 704
+[perf] 1333 8519 0 295896 141107 0 0 0 16898 47 552
+[perf] 1334 8519 0 263100 140895 0 0 0 3956 46 766
+[perf] 1335 8519 0 261955 140163 0 0 0 16774 49 568
+[perf] 1336 8519 1 305137 178485 109037 17410 48367 15971 47 496
+[perf] 1337 8519 0 293562 140557 0 0 0 9591 47 766
+[perf] 1338 8519 0 263544 140531 0 0 0 3073 47 554
+[perf] 1339 8519 0 264552 140469 0 0 0 16240 46 768
+[perf] 1340 8519 0 265549 140942 0 0 0 10258 44 500
+[perf] 1341 8519 0 293783 140469 0 0 0 16016 44 766
+[perf] 1342 8519 0 265548 140706 0 0 0 4140 46 547
+[perf] 1343 8519 0 262276 140515 0 0 0 15784 47 612
+[perf] 1344 8519 1 303124 179147 109186 17523 48485 16022 54 716
+[progress] dispatch=1260000 pc=0x088A177C
+[progress] dispatch=1270000 pc=0x08893488
+[split] 1352 19060 74834 206652 33 15671 1144 90
+[gap] 1352 728 0 0
+[gap-loc] 1352 837 79 1
+[progress] dispatch=1280000 pc=0x0890BAE8
+[progress] dispatch=1290000 pc=0x088A51BC
+[split] 1360 18911 74936 212144 33 15912 1145 99
+[gap] 1360 730 0 0
+[gap-loc] 1360 839 88 1
+[perf] 1345 8519 0 294637 140468 0 0 0 4246 48 544
+[perf] 1346 8519 0 263519 140648 0 0 0 2906 46 773
+[perf] 1347 8519 0 261958 140682 0 0 0 16015 46 571
+[perf] 1348 8519 0 266141 140562 0 0 0 16138 48 770
+[perf] 1349 8519 0 295097 140668 0 0 0 17105 48 497
+[perf] 1350 8519 0 263705 141321 0 0 0 2800 46 844
+[perf] 1351 8519 0 265691 141036 0 0 0 16887 49 548
+[perf] 1352 8519 1 300546 179245 109347 17486 48693 15859 45 495
+[perf] 1353 8519 0 265558 141028 0 0 0 9585 54 786
+[perf] 1354 8519 0 291377 140507 0 0 0 191 45 567
+[perf] 1355 8519 0 261065 140247 0 0 0 15981 47 785
+[perf] 1356 8519 0 265353 140452 0 0 0 16799 46 500
+[perf] 1357 8519 0 294239 140243 0 0 0 15976 48 784
+[perf] 1358 8519 0 264411 140563 0 0 0 4205 47 552
+[perf] 1359 8519 0 262271 140351 0 0 0 16036 48 557
+[perf] 1360 8519 1 305991 178982 109367 17504 48649 16098 46 710
+[progress] dispatch=1300000 pc=0x0889442C
+[progress] dispatch=1310000 pc=0x08893478
+[split] 1368 19007 75333 212480 34 15943 1149 95
+[gap] 1368 728 0 0
+[gap-loc] 1368 842 84 1
+[progress] dispatch=1320000 pc=0x08894D88
+[progress] dispatch=1330000 pc=0x088A63E4
+[pcm] blocks=7936 active=4423 peak=32768 invalid=0
+[split] 1376 19708 77546 212408 33 9546 1241 99
+[gap] 1376 726 0 0
+[gap-loc] 1376 934 88 1
+[perf] 1361 8519 0 294269 140559 0 0 0 9389 46 544
+[perf] 1362 8519 0 263192 140430 0 0 0 3127 50 766
+[perf] 1363 8519 0 264724 140723 0 0 0 15990 47 547
+[perf] 1364 8519 0 262360 140594 0 0 0 15984 48 708
+[perf] 1365 8519 0 293901 140134 0 0 0 16670 47 552
+[perf] 1366 8519 0 265936 141135 0 0 0 4201 47 761
+[perf] 1367 8519 0 263203 141235 0 0 0 16773 46 578
+[perf] 1368 8519 1 306820 179182 109702 17504 48600 16131 46 556
+[perf] 1369 8519 0 295046 140799 0 0 0 9571 47 712
+[perf] 1370 8519 0 263967 140958 0 0 0 5619 47 552
+[perf] 1371 8519 0 262074 140901 0 0 0 15940 47 762
+[perf] 1372 8519 0 266440 140595 0 0 0 17031 46 495
+[perf] 1373 8519 0 265250 141035 0 0 0 15977 50 786
+[perf] 1374 8519 0 284971 140271 0 0 0 196 46 552
+[perf] 1375 8519 0 265792 140754 0 0 0 15933 48 552
+[perf] 1376 8519 1 309662 178976 109331 17511 48390 9740 48 793
+[progress] dispatch=1340000 pc=0x088A8BDC
+[game-render] frame=1380 calls=8519 triangles=19548 good=1 clear=1 content=8518 submits=147 reused=8411
+[progress] dispatch=1350000 pc=0x09D5E228
+[split] 1384 19018 76391 211028 33 14816 1170 98
+[gap] 1384 729 0 0
+[gap-loc] 1384 863 87 1
+[progress] dispatch=1360000 pc=0x0884C9A8
+[progress] dispatch=1370000 pc=0x08864000
+[split] 1392 19421 77388 210442 36 15035 1178 108
+[gap] 1392 818 0 0
+[gap-loc] 1392 871 97 1
+[perf] 1377 8519 0 300213 141402 0 0 0 203 47 556
+[perf] 1378 8519 0 271244 140221 0 0 0 3198 51 771
+[perf] 1379 8519 0 261623 140559 0 0 0 13823 50 557
+[perf] 1380 8519 0 266294 140698 0 0 0 15279 49 720
+[perf] 1381 8519 0 294951 140162 0 0 0 8814 49 579
+[perf] 1382 8519 0 262604 140378 0 0 0 4602 48 764
+[perf] 1383 8519 0 262523 140584 0 0 0 15569 48 547
+[perf] 1384 8519 1 306437 179474 109677 17549 49002 15000 47 503
+[perf] 1385 8519 0 306540 141240 0 0 0 8298 47 782
+[perf] 1386 8519 0 263397 141108 0 0 0 3268 47 548
+[perf] 1387 8519 0 266224 140966 0 0 0 14966 46 776
+[perf] 1388 8519 0 266274 140968 0 0 0 15951 45 498
+[perf] 1389 8519 0 300450 140797 0 0 0 14706 47 858
+[perf] 1390 8519 0 269046 141066 0 0 0 4642 49 552
+[perf] 1391 8519 0 262858 141186 0 0 0 14755 47 547
+[perf] 1392 8519 1 307251 178921 109434 17524 48613 15224 47 713
+[progress] dispatch=1380000 pc=0x09A969B8
+[progress] dispatch=1390000 pc=0x088632D0
+[split] 1400 18979 75489 212417 33 16065 1156 90
+[gap] 1400 742 0 0
+[gap-loc] 1400 849 79 1
+[capture-us] frame=1400 queue=31288 open=29142 pack=32132 write=331066 close=4918 total=428546
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/probe144_1400.ppm
+[progress] dispatch=1400000 pc=0x0884FDC4
+[progress] dispatch=1410000 pc=0x09A94A5C
+[split] 1408 19133 75221 211595 33 16682 1155 89
+[gap] 1408 726 0 0
+[gap-loc] 1408 848 78 1
+[perf] 1393 8519 0 294950 140960 0 0 0 7762 48 568
+[perf] 1394 8519 0 263860 141111 0 0 0 3703 47 763
+[perf] 1395 8519 0 263763 141045 0 0 0 14944 46 557
+[perf] 1396 8519 0 267991 141002 0 0 0 15242 46 718
+[perf] 1397 8519 0 296192 140993 0 0 0 15635 45 571
+[perf] 1398 8519 0 262693 140419 0 0 0 4442 48 789
+[perf] 1399 8519 0 261989 140032 0 0 0 16762 46 550
+[perf] 1400 8519 1 306885 179363 109371 17506 48595 16254 47 500
+[perf] 1401 8519 0 727800 140697 0 0 0 19069 50 788
+[perf] 1402 8519 0 263189 140387 0 0 0 5252 46 553
+[perf] 1403 8519 0 262927 140917 0 0 0 16031 45 764
+[perf] 1404 8519 0 266289 140553 0 0 0 16998 46 497
+[perf] 1405 8519 0 296125 140803 0 0 0 16071 49 758
+[perf] 1406 8519 0 263842 140215 0 0 0 4579 46 555
+[perf] 1407 8519 0 263946 140734 0 0 0 16255 47 784
+[perf] 1408 8519 1 305949 178532 109081 17375 48385 16870 48 496
+[progress] dispatch=1420000 pc=0x09A94844
+[pcm] blocks=8192 active=4679 peak=32768 invalid=0
+[progress] dispatch=1430000 pc=0x09C14E78
+[split] 1416 19194 76184 210506 33 15396 1164 93
+[gap] 1416 822 0 0
+[gap-loc] 1416 858 82 1
+[progress] dispatch=1440000 pc=0x088632D0
+[progress] dispatch=1450000 pc=0x0884FA7C
+[split] 1424 19091 76282 209582 34 15441 1168 104
+[gap] 1424 728 0 0
+[gap-loc] 1424 861 93 1
+[perf] 1409 8519 0 287480 141125 0 0 0 7671 47 543
+[perf] 1410 8519 0 264112 140667 0 0 0 3594 48 763
+[perf] 1411 8519 0 268824 140734 0 0 0 16663 47 547
+[perf] 1412 8519 0 266505 140989 0 0 0 5231 46 709
+[perf] 1413 8519 0 287134 141004 0 0 0 16080 49 624
+[perf] 1414 8519 0 263183 140622 0 0 0 5278 48 768
+[perf] 1415 8519 0 262232 140401 0 0 0 16137 48 549
+[perf] 1416 8519 1 305884 178315 108783 17376 48212 15582 46 592
+[perf] 1417 8519 0 284580 140184 0 0 0 10601 48 768
+[perf] 1418 8519 0 262576 140212 0 0 0 4356 47 551
+[perf] 1419 8519 0 263739 140253 0 0 0 15481 48 771
+[perf] 1420 8519 0 266308 140697 0 0 0 16595 46 502
+[perf] 1421 8519 0 285253 140246 0 0 0 15445 46 761
+[perf] 1422 8519 0 264304 140695 0 0 0 4709 45 572
+[perf] 1423 8519 0 263712 140600 0 0 0 8944 48 565
+[perf] 1424 8519 1 304955 178695 109081 17346 48421 15630 46 711
+[progress] dispatch=1460000 pc=0x0888FD60
+[progress] dispatch=1470000 pc=0x08886208
+[progress] dispatch=1480000 pc=0x08862BB0
+[split] 1432 40605 76416 210735 34 15323 1165 93
+[gap] 1432 21467 21467 1
+[gap-loc] 1432 1034 82 1
+[progress] dispatch=1490000 pc=0x0884BF58
+[progress] dispatch=1500000 pc=0x0884BF58
+[split] 1440 40632 76412 210862 34 15325 1166 104
+[gap] 1440 21491 21491 1
+[gap-loc] 1440 885 93 1
+[perf] 1425 8519 0 274191 140826 0 0 0 10161 45 546
+[perf] 1426 8519 0 265977 140682 0 0 0 15346 46 765
+[perf] 1427 8519 0 265630 140893 0 0 0 14837 48 548
+[perf] 1428 8519 0 287779 140717 0 0 0 15161 48 708
+[perf] 1429 8519 0 265804 140983 0 0 0 4293 48 553
+[perf] 1430 8519 0 264744 140861 0 0 0 14905 48 760
+[perf] 1431 8519 0 264715 140520 0 0 0 15883 49 548
+[perf] 1432 8519 1 327756 178693 109112 17440 48440 15506 47 499
+[perf] 1433 8519 0 267376 140667 0 0 0 191 48 800
+[perf] 1434 8519 0 265995 141201 0 0 0 9089 48 551
+[perf] 1435 8519 0 264484 141231 0 0 0 15350 47 782
+[perf] 1436 8519 0 288146 140928 0 0 0 16513 44 494
+[perf] 1437 8519 0 265435 140971 0 0 0 3195 46 783
+[perf] 1438 8519 0 264350 141124 0 0 0 16195 47 552
+[perf] 1439 8519 0 263479 141273 0 0 0 15399 48 570
+[perf] 1440 8519 1 327906 179173 109288 17629 48431 15513 45 715
+[game-render] frame=1440 calls=8519 triangles=19548 good=1 clear=1 content=8518 submits=147 reused=8411
+[progress] dispatch=1510000 pc=0x088CD228
+[pcm] blocks=8448 active=4935 peak=32768 invalid=0
+[progress] dispatch=1520000 pc=0x08863190
+[split] 1448 41092 79496 212254 33 16110 1331 98
+[gap] 1448 21559 21559 1
+[gap-loc] 1448 732 79 1
+[progress] dispatch=1530000 pc=0x0884FA7C
+[progress] dispatch=1540000 pc=0x0885FAE4
+[split] 1456 40888 76586 210207 34 15304 1185 108
+[gap] 1456 21600 21600 1
+[gap-loc] 1456 138 93 1
+[perf] 1441 8519 0 264296 140369 0 0 0 6106 47 571
+[perf] 1442 8519 0 263885 140556 0 0 0 15440 46 786
+[perf] 1443 8519 0 268186 140491 0 0 0 16107 47 547
+[perf] 1444 8519 0 288622 140396 0 0 0 15642 47 712
+[perf] 1445 8519 0 266489 140822 0 0 0 3419 47 560
+[perf] 1446 8519 0 264984 140119 0 0 0 15391 47 789
+[perf] 1447 8519 0 264531 140522 0 0 0 11944 49 546
+[perf] 1448 8519 1 332842 179098 109246 17572 48381 16297 47 498
+[perf] 1449 8519 0 268776 141010 0 0 0 195 44 781
+[perf] 1450 8519 0 265028 141092 0 0 0 15850 45 547
+[perf] 1451 8519 0 264822 140691 0 0 0 15673 48 767
+[perf] 1452 8519 0 287705 140348 0 0 0 16680 46 597
+[perf] 1453 8519 0 267735 140624 0 0 0 3418 48 761
+[perf] 1454 8519 0 265012 140618 0 0 0 15400 48 573
+[perf] 1455 8519 0 264883 140404 0 0 0 15451 47 568
+[perf] 1456 8519 1 327681 178379 109019 17460 48488 15498 49 722
+[progress] dispatch=1550000 pc=0x0890BA88
+[progress] dispatch=1560000 pc=0x08865DB4
+[split] 1464 19327 76929 210495 35 3748 1198 108
+[gap] 1464 726 0 0
+[gap-loc] 1464 892 97 1
+[progress] dispatch=1570000 pc=0x08860C4C
+[progress] dispatch=1580000 pc=0x088346B4
+[split] 1472 19202 76208 211189 34 1758 1180 108
+[gap] 1472 751 0 0
+[gap-loc] 1472 873 97 1
+[perf] 1457 8519 0 266922 140614 0 0 0 189 48 555
+[perf] 1458 8519 0 264290 140323 0 0 0 15713 48 767
+[perf] 1459 8519 0 265540 140032 0 0 0 16321 46 542
+[perf] 1460 8519 0 275690 140500 0 0 0 16105 47 717
+[perf] 1461 8519 0 265639 140631 0 0 0 16402 50 552
+[perf] 1462 8519 0 264939 140399 0 0 0 15744 48 765
+[perf] 1463 8519 0 290749 140659 0 0 0 16391 47 546
+[perf] 1464 8519 1 306751 179218 109565 17521 48379 3938 47 496
+[perf] 1465 8519 0 265576 141017 0 0 0 10649 46 795
+[perf] 1466 8519 0 266510 140959 0 0 0 15827 46 543
+[perf] 1467 8519 0 290227 140511 0 0 0 15859 46 759
+[perf] 1468 8519 0 266910 140383 0 0 0 4071 48 497
+[perf] 1469 8519 0 264497 140557 0 0 0 15681 46 766
+[perf] 1470 8519 0 265592 140093 0 0 0 16512 48 552
+[perf] 1471 8519 0 287177 140493 0 0 0 15584 47 500
+[perf] 1472 8519 1 306599 179412 109698 17507 49041 1949 45 757
+[progress] dispatch=1590000 pc=0x09A67470
+[progress] dispatch=1600000 pc=0x09A9952C
+[split] 1480 19328 75219 211811 35 6342 1163 89
+[gap] 1480 731 0 0
+[gap-loc] 1480 856 78 1
+[pcm] blocks=8704 active=5191 peak=32768 invalid=0
+[progress] dispatch=1610000 pc=0x0885FAF4
+[progress] dispatch=1620000 pc=0x0884FDC4
+[split] 1488 19557 79784 211026 35 2015 1336 111
+[gap] 1488 753 0 0
+[gap-loc] 1488 1022 96 1
+[perf] 1473 8519 0 266138 140520 0 0 0 10334 47 553
+[perf] 1474 8519 0 264483 140535 0 0 0 15794 46 766
+[perf] 1475 8519 0 287338 140571 0 0 0 16691 47 491
+[perf] 1476 8519 0 266122 140635 0 0 0 1955 48 765
+[perf] 1477 8519 0 266308 140579 0 0 0 16847 47 552
+[perf] 1478 8519 0 264296 140415 0 0 0 16180 48 550
+[perf] 1479 8519 0 288577 140212 0 0 0 9566 46 757
+[perf] 1480 8519 1 306358 178957 109318 17419 48624 6531 48 500
+[perf] 1481 8519 0 265282 140322 0 0 0 10999 49 768
+[perf] 1482 8519 0 265689 140089 0 0 0 16132 47 548
+[perf] 1483 8519 0 287425 140477 0 0 0 10802 47 712
+[perf] 1484 8519 0 267067 140887 0 0 0 2083 48 554
+[perf] 1485 8519 0 265734 140452 0 0 0 16163 47 785
+[perf] 1486 8519 0 264409 140332 0 0 0 16891 47 547
+[perf] 1487 8519 0 288305 140354 0 0 0 16047 48 494
+[perf] 1488 8519 1 310367 178489 109234 17694 48239 2207 48 763
+[progress] dispatch=1630000 pc=0x09A947D4
+[progress] dispatch=1640000 pc=0x09A936E8
+[split] 1496 19121 76536 210368 36 1957 1177 97
+[gap] 1496 729 0 0
+[gap-loc] 1496 871 86 1
+[progress] dispatch=1650000 pc=0x088633C4
+[game-render] frame=1500 calls=8519 triangles=19548 good=1 clear=1 content=8518 submits=147 reused=8411
+[progress] dispatch=1660000 pc=0x0884BF58
+[split] 1504 19358 77015 211233 34 15287 1182 107
+[gap] 1504 725 0 0
+[gap-loc] 1504 876 96 1
+[perf] 1489 8519 0 268457 140971 0 0 0 185 46 547
+[perf] 1490 8519 0 265717 140409 0 0 0 9412 48 766
+[perf] 1491 8519 0 287922 140621 0 0 0 16205 46 494
+[perf] 1492 8519 0 266957 141001 0 0 0 2151 48 761
+[perf] 1493 8519 0 266450 140933 0 0 0 16028 47 651
+[perf] 1494 8519 0 266397 140924 0 0 0 15538 48 549
+[perf] 1495 8519 0 288777 141101 0 0 0 15435 48 702
+[perf] 1496 8519 1 306025 179035 109505 17443 48651 2149 45 554
+[perf] 1497 8519 0 267104 141205 0 0 0 10387 46 772
+[perf] 1498 8519 0 265557 141009 0 0 0 15738 47 543
+[perf] 1499 8519 0 289376 141021 0 0 0 16122 50 824
+[perf] 1500 8519 0 266603 141093 0 0 0 8179 47 510
+[perf] 1501 8519 0 270158 140746 0 0 0 5821 80 784
+[perf] 1502 8519 0 286652 140358 0 0 0 15699 73 629
+[perf] 1503 8519 0 265733 140242 0 0 0 2718 47 501
+[perf] 1504 8519 1 307606 178857 109282 17492 48476 15474 47 771
+[progress] dispatch=1670000 pc=0x09CBF270
+[progress] dispatch=1680000 pc=0x08865BA4
+[split] 1512 19384 78234 211781 34 8850 1208 111
+[gap] 1512 732 0 0
+[gap-loc] 1512 901 100 1
+[progress] dispatch=1690000 pc=0x08864340
+[pcm] blocks=8960 active=5447 peak=32768 invalid=0
+[progress] dispatch=1700000 pc=0x0886468C
+[split] 1520 19543 79447 211677 33 16055 1328 106
+[gap] 1520 726 0 0
+[gap-loc] 1520 1014 91 1
+[perf] 1505 8519 0 266630 140790 0 0 0 10493 46 539
+[perf] 1506 8519 0 289725 140709 0 0 0 15836 48 818
+[perf] 1507 8519 0 270512 140525 0 0 0 6233 46 500
+[perf] 1508 8519 0 266703 140772 0 0 0 14724 48 768
+[perf] 1509 8519 0 267485 140886 0 0 0 16254 49 547
+[perf] 1510 8519 0 288566 140722 0 0 0 15315 47 552
+[perf] 1511 8519 0 267153 141143 0 0 0 2584 47 711
+[perf] 1512 8519 1 309399 179221 109522 17443 48622 9036 49 549
+[perf] 1513 8519 0 266583 140466 0 0 0 11979 49 762
+[perf] 1514 8519 0 299167 140620 0 0 0 15644 46 547
+[perf] 1515 8519 0 266641 140261 0 0 0 2431 49 711
+[perf] 1516 8519 0 266872 140528 0 0 0 16369 47 550
+[perf] 1517 8519 0 266329 140383 0 0 0 15664 50 757
+[perf] 1518 8519 0 287834 140007 0 0 0 16481 46 545
+[perf] 1519 8519 0 265442 140493 0 0 0 4280 48 554
+[perf] 1520 8519 1 310667 178772 108942 17544 48150 16242 45 709
+[progress] dispatch=1710000 pc=0x0884FA7C
+[progress] dispatch=1720000 pc=0x09D5E1E0
+[split] 1528 19147 75624 211789 33 15302 1177 97
+[gap] 1528 728 0 0
+[gap-loc] 1528 871 86 1
+[progress] dispatch=1730000 pc=0x08890120
+[progress] dispatch=1740000 pc=0x08894DC8
+[split] 1536 19416 75769 211188 34 15764 1168 104
+[gap] 1536 807 0 0
+[gap-loc] 1536 862 93 1
+[perf] 1521 8519 0 269721 141050 0 0 0 207 46 583
+[perf] 1522 8519 0 289076 141037 0 0 0 15742 47 778
+[perf] 1523 8519 0 267013 140566 0 0 0 5414 49 497
+[perf] 1524 8519 0 266154 140328 0 0 0 15692 48 752
+[perf] 1525 8519 0 265281 140163 0 0 0 16405 47 604
+[perf] 1526 8519 0 286792 140464 0 0 0 15750 46 546
+[perf] 1527 8519 0 265081 140491 0 0 0 1142 47 707
+[perf] 1528 8519 1 306560 179066 109276 17576 48438 15486 45 540
+[perf] 1529 8519 0 266582 140836 0 0 0 10507 49 764
+[perf] 1530 8519 0 271726 140538 0 0 0 190 47 552
+[perf] 1531 8519 0 265617 140569 0 0 0 15428 47 706
+[perf] 1532 8519 0 266567 140979 0 0 0 16901 47 546
+[perf] 1533 8519 0 288806 140612 0 0 0 16091 48 772
+[perf] 1534 8519 0 264418 140248 0 0 0 4807 46 548
+[perf] 1535 8519 0 265855 141100 0 0 0 15917 46 497
+[perf] 1536 8519 1 306373 179032 109127 17544 48405 15953 47 764
+[progress] dispatch=1750000 pc=0x0889442C
+[progress] dispatch=1760000 pc=0x0884BF58
+[split] 1544 19176 75552 210905 34 15745 1167 92
+[gap] 1544 751 0 0
+[gap-loc] 1544 860 81 1
+[progress] dispatch=1770000 pc=0x0886234C
+[progress] dispatch=1780000 pc=0x088595E8
+[split] 1552 19109 75996 210936 35 15776 1168 101
+[gap] 1552 726 0 0
+[gap-loc] 1552 861 90 1
+[perf] 1537 8519 0 288675 141220 0 0 0 10578 50 550
+[perf] 1538 8519 0 265097 140662 0 0 0 5490 45 765
+[perf] 1539 8519 0 265549 140219 0 0 0 16702 46 489
+[perf] 1540 8519 0 265159 140762 0 0 0 16046 47 760
+[perf] 1541 8519 0 287694 140455 0 0 0 16861 49 547
+[perf] 1542 8519 0 265219 140833 0 0 0 5484 45 627
+[perf] 1543 8519 0 266148 141143 0 0 0 15943 103 733
+[perf] 1544 8519 1 305633 178794 109028 17276 48501 15932 47 544
+[perf] 1545 8519 0 289628 140529 0 0 0 10777 49 767
+[perf] 1546 8519 0 266591 140535 0 0 0 4922 49 547
+[perf] 1547 8519 0 265130 140570 0 0 0 16110 49 703
+[perf] 1548 8519 0 270713 140487 0 0 0 16765 47 552
+[perf] 1549 8519 0 288920 140594 0 0 0 15382 46 756
+[perf] 1550 8519 0 265364 140286 0 0 0 5422 49 550
+[perf] 1551 8519 0 265718 140277 0 0 0 15595 48 555
+[perf] 1552 8519 1 306041 179351 109715 17448 48771 15964 46 703
+[progress] dispatch=1790000 pc=0x0884CADC
+[pcm] blocks=9216 active=5703 peak=32768 invalid=0
+[progress] dispatch=1800000 pc=0x0885FAF4
+[split] 1560 19198 75498 210541 33 15787 1166 92
+[gap] 1560 726 0 0
+[gap-loc] 1560 860 81 1
+[game-render] frame=1560 calls=8519 triangles=19551 good=1 clear=1 content=8518 submits=147 reused=8411
+[progress] dispatch=1810000 pc=0x0884FDC4
+[progress] dispatch=1820000 pc=0x088632D0
+[split] 1568 19152 75612 210822 35 8918 1169 104
+[gap] 1568 729 0 0
+[gap-loc] 1568 862 93 1
+[perf] 1553 8519 0 287222 140414 0 0 0 9944 46 545
+[perf] 1554 8519 0 266330 140707 0 0 0 214 49 837
+[perf] 1555 8519 0 265252 140098 0 0 0 16547 47 490
+[perf] 1556 8519 0 270409 140480 0 0 0 15783 47 757
+[perf] 1557 8519 0 287238 140302 0 0 0 16492 46 565
+[perf] 1558 8519 0 265776 140238 0 0 0 4097 47 768
+[perf] 1559 8519 0 266197 140610 0 0 0 16838 49 494
+[perf] 1560 8519 1 305237 178604 109064 17540 48253 15967 47 545
+[perf] 1561 8519 0 288558 140699 0 0 0 10432 48 776
+[perf] 1562 8519 0 266024 140803 0 0 0 5715 46 551
+[perf] 1563 8519 0 265842 140726 0 0 0 15918 45 709
+[perf] 1564 8519 0 265571 141115 0 0 0 16729 46 542
+[perf] 1565 8519 0 289918 141380 0 0 0 16061 45 756
+[perf] 1566 8519 0 266694 141447 0 0 0 5806 48 551
+[perf] 1567 8519 0 265370 140666 0 0 0 16210 48 491
+[perf] 1568 8519 1 305586 179056 109497 17439 48904 9120 48 772
+[progress] dispatch=1830000 pc=0x09C151C8
+[progress] dispatch=1840000 pc=0x0885FAF4
+[split] 1576 19120 76013 212075 35 15805 1164 93
+[gap] 1576 726 0 0
+[gap-loc] 1576 857 82 1
+[progress] dispatch=1850000 pc=0x0885FAF4
+[progress] dispatch=1860000 pc=0x09C15E78
+[split] 1584 19071 76067 212004 33 15604 1208 104
+[gap] 1584 728 0 0
+[gap-loc] 1584 901 93 1
+[perf] 1569 8519 0 289223 140437 0 0 0 10392 49 539
+[perf] 1570 8519 0 266106 140356 0 0 0 3793 47 767
+[perf] 1571 8519 0 265281 140275 0 0 0 16805 50 622
+[perf] 1572 8519 0 265313 140207 0 0 0 16397 48 705
+[perf] 1573 8519 0 289954 140345 0 0 0 16757 48 543
+[perf] 1574 8519 0 265861 140398 0 0 0 5883 48 555
+[perf] 1575 8519 0 266464 140186 0 0 0 16418 48 714
+[perf] 1576 8519 1 307208 178854 109008 17456 48390 15994 46 547
+[perf] 1577 8519 0 288995 140785 0 0 0 11008 48 759
+[perf] 1578 8519 0 265419 140843 0 0 0 6102 49 545
+[perf] 1579 8519 0 267033 140579 0 0 0 9899 46 730
+[perf] 1580 8519 0 265042 140376 0 0 0 16888 48 542
+[perf] 1581 8519 0 289807 140092 0 0 0 16083 48 765
+[perf] 1582 8519 0 265933 140385 0 0 0 3801 48 551
+[perf] 1583 8519 0 266054 140309 0 0 0 16240 48 492
+[perf] 1584 8519 1 307142 179013 109334 17444 48806 15794 47 757
+[progress] dispatch=1870000 pc=0x0885FAE4
+[pcm] blocks=9472 active=5959 peak=32768 invalid=0
+[progress] dispatch=1880000 pc=0x088632D0
+[split] 1592 19456 75127 211223 34 16127 1151 87
+[gap] 1592 727 0 0
+[gap-loc] 1592 844 76 1
+[progress] dispatch=1890000 pc=0x0884FDC4
+[progress] dispatch=1900000 pc=0x09A93698
+[split] 1600 19253 75351 211252 34 15727 1162 105
+[gap] 1600 727 0 0
+[gap-loc] 1600 855 94 1
+[perf] 1585 8519 0 288799 140668 0 0 0 10234 47 540
+[perf] 1586 8519 0 266489 140633 0 0 0 6509 49 759
+[perf] 1587 8519 0 266912 140464 0 0 0 17372 46 493
+[perf] 1588 8519 0 266690 140281 0 0 0 16023 48 755
+[perf] 1589 8519 0 289148 140306 0 0 0 16963 48 544
+[perf] 1590 8519 0 265496 140392 0 0 0 2721 47 553
+[perf] 1591 8519 0 267617 140467 0 0 0 16416 48 768
+[perf] 1592 8519 1 305806 178457 109079 17466 48307 16318 48 492
+[perf] 1593 8519 0 289695 140758 0 0 0 10539 46 764
+[perf] 1594 8519 0 266850 140330 0 0 0 3818 48 556
+[perf] 1595 8519 0 266533 140523 0 0 0 16396 48 711
+[perf] 1596 8519 0 265693 140622 0 0 0 16954 47 552
+[perf] 1597 8519 0 290138 140291 0 0 0 16233 48 756
+[perf] 1598 8519 0 265556 140573 0 0 0 6910 48 548
+[perf] 1599 8519 0 266548 140397 0 0 0 16365 46 519
+[perf] 1600 8519 1 305856 178711 109133 17509 48396 15916 49 780
+[capture-us] frame=1600 queue=21737 open=46332 pack=32112 write=324436 close=4884 total=429501
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/probe144_1600.ppm
+[progress] dispatch=1910000 pc=0x09C15B00
+[progress] dispatch=1920000 pc=0x088660A0
+[split] 1608 19023 75370 211549 34 15743 1159 92
+[gap] 1608 727 0 0
+[gap-loc] 1608 852 81 1
+[progress] dispatch=1930000 pc=0x0885FAF4
+[progress] dispatch=1940000 pc=0x0885FAE4
+[split] 1616 19161 75273 211827 34 15733 1165 106
+[gap] 1616 726 0 0
+[gap-loc] 1616 858 95 1
+[perf] 1601 8519 0 730942 140810 0 0 0 13461 47 549
+[perf] 1602 8519 0 266120 140816 0 0 0 5961 48 761
+[perf] 1603 8519 0 267023 140190 0 0 0 17140 46 495
+[perf] 1604 8519 0 265558 140071 0 0 0 16059 47 758
+[perf] 1605 8519 0 289607 140276 0 0 0 16806 47 571
+[perf] 1606 8519 0 265501 140458 0 0 0 3552 48 551
+[perf] 1607 8519 0 265867 140151 0 0 0 16488 48 715
+[perf] 1608 8519 1 305942 178305 109179 17485 48264 15931 45 544
+[perf] 1609 8519 0 290257 140528 0 0 0 10453 46 768
+[perf] 1610 8519 0 266327 140635 0 0 0 6244 47 549
+[perf] 1611 8519 0 267801 140136 0 0 0 16462 46 773
+[perf] 1612 8519 0 266371 140389 0 0 0 17047 48 496
+[perf] 1613 8519 0 289134 140361 0 0 0 16042 46 570
+[perf] 1614 8519 0 266310 140532 0 0 0 2178 48 764
+[perf] 1615 8519 0 266292 140519 0 0 0 16288 49 494
+[perf] 1616 8519 1 306261 178748 109297 17497 48393 15916 48 765
+[progress] dispatch=1950000 pc=0x0885FAE4
+[game-render] frame=1620 calls=8519 triangles=19537 good=1 clear=1 content=8518 submits=147 reused=8411
+[progress] dispatch=1960000 pc=0x0885FB4C
+[split] 1624 19062 75386 210705 34 15680 1164 95
+[gap] 1624 729 0 0
+[gap-loc] 1624 857 84 1
+[pcm] blocks=9728 active=6215 peak=32768 invalid=0
+[progress] dispatch=1970000 pc=0x08894490
+[progress] dispatch=1980000 pc=0x0890C078
+[split] 1632 19312 76438 211385 34 15597 1169 106
+[gap] 1632 728 0 0
+[gap-loc] 1632 862 95 1
+[perf] 1617 8519 0 293022 140430 0 0 0 9600 45 612
+[perf] 1618 8519 0 266058 140362 0 0 0 3150 49 760
+[perf] 1619 8519 0 266221 140322 0 0 0 17156 48 494
+[perf] 1620 8519 0 264657 140062 0 0 0 15975 47 761
+[perf] 1621 8519 0 293217 140393 0 0 0 10617 47 543
+[perf] 1622 8519 0 265214 140312 0 0 0 6553 45 548
+[perf] 1623 8519 0 265079 140341 0 0 0 16316 48 709
+[perf] 1624 8519 1 305153 178249 109052 17640 48229 15867 46 546
+[perf] 1625 8519 0 291932 140367 0 0 0 9931 45 767
+[perf] 1626 8519 0 266158 140412 0 0 0 6242 48 551
+[perf] 1627 8519 0 266086 140174 0 0 0 16396 46 706
+[perf] 1628 8519 0 265832 140185 0 0 0 16710 47 552
+[perf] 1629 8519 0 290497 140379 0 0 0 15940 47 552
+[perf] 1630 8519 0 266136 140515 0 0 0 3188 47 766
+[perf] 1631 8519 0 266486 140658 0 0 0 16450 48 496
+[perf] 1632 8519 1 307135 178862 109466 17661 48429 15786 47 757
+[progress] dispatch=1990000 pc=0x0890BB68
+[progress] dispatch=2000000 pc=0x088133D0
+[progress] dispatch=2010000 pc=0x08858FF0
+[split] 1640 45872 75253 212020 31 15690 1162 94
+[gap] 1640 26805 26805 1
+[gap-loc] 1640 1161 93 1
+[progress] dispatch=2020000 pc=0x088932AC
+[progress] dispatch=2030000 pc=0x09CB5D54
+[split] 1648 45830 75556 210184 35 15520 1166 107
+[gap] 1648 26847 26847 1
+[gap-loc] 1648 1097 96 1
+[perf] 1633 8519 0 283495 141495 0 0 0 183 47 541
+[perf] 1634 8519 0 269971 140731 0 0 0 15979 46 764
+[perf] 1635 8519 0 266900 140592 0 0 0 17257 48 491
+[perf] 1636 8519 0 292298 140529 0 0 0 16099 48 760
+[perf] 1637 8519 0 266114 140251 0 0 0 5382 47 548
+[perf] 1638 8519 0 266334 140364 0 0 0 16059 47 548
+[perf] 1639 8519 0 266514 140688 0 0 0 16358 49 714
+[perf] 1640 8519 1 333145 178732 109187 17457 48430 15867 46 547
+[perf] 1641 8519 0 266903 140623 0 0 0 189 48 766
+[perf] 1642 8519 0 266236 140265 0 0 0 16746 48 544
+[perf] 1643 8519 0 266391 140523 0 0 0 16277 45 709
+[perf] 1644 8519 0 304385 140658 0 0 0 16717 45 558
+[perf] 1645 8519 0 266932 140704 0 0 0 2882 47 559
+[perf] 1646 8519 0 266624 140494 0 0 0 9105 48 751
+[perf] 1647 8519 0 267943 140455 0 0 0 16321 48 492
+[perf] 1648 8519 1 331570 179142 109249 17418 48497 15711 48 829
+[progress] dispatch=2040000 pc=0x08861714
+[progress] dispatch=2050000 pc=0x09C52EB0
+[split] 1656 46088 75559 210442 33 15458 1159 92
+[gap] 1656 26880 26880 1
+[gap-loc] 1656 1022 81 1
+[progress] dispatch=2060000 pc=0x08865DB4
+[pcm] blocks=9984 active=6471 peak=32768 invalid=0
+[progress] dispatch=2070000 pc=0x09C52D74
+[split] 1664 46322 76647 212276 35 15494 1164 104
+[gap] 1664 27022 27022 1
+[gap-loc] 1664 986 93 1
+[perf] 1649 8519 0 266858 140641 0 0 0 191 47 553
+[perf] 1650 8519 0 261394 140354 0 0 0 15905 46 762
+[perf] 1651 8519 0 266114 140648 0 0 0 16977 48 495
+[perf] 1652 8519 0 292700 140690 0 0 0 15615 48 760
+[perf] 1653 8519 0 263149 140598 0 0 0 5758 54 549
+[perf] 1654 8519 0 263374 140625 0 0 0 15983 47 547
+[perf] 1655 8519 0 265760 140285 0 0 0 16368 49 717
+[perf] 1656 8519 1 332089 179086 109361 17528 48501 15644 47 549
+[perf] 1657 8519 0 265498 140374 0 0 0 197 49 763
+[perf] 1658 8519 0 267107 140503 0 0 0 16878 47 547
+[perf] 1659 8519 0 266247 140888 0 0 0 16319 46 707
+[perf] 1660 8519 0 291925 140665 0 0 0 16827 47 551
+[perf] 1661 8519 0 267065 141059 0 0 0 193 48 547
+[perf] 1662 8519 0 261575 140743 0 0 0 15799 49 787
+[perf] 1663 8519 0 265996 140756 0 0 0 16102 47 497
+[perf] 1664 8519 1 335245 179267 109547 17396 48862 15683 47 765
+[progress] dispatch=2080000 pc=0x0886234C
+[progress] dispatch=2090000 pc=0x09CBFB34
+[split] 1672 46382 75802 210824 35 15831 1159 92
+[gap] 1672 27281 27281 1
+[gap-loc] 1672 957 81 1
+[progress] dispatch=2100000 pc=0x08860C4C
+[progress] dispatch=2110000 pc=0x08860C4C
+[split] 1680 46625 76218 209875 54 15554 1166 105
+[gap] 1680 27251 27251 1
+[gap-loc] 1680 920 94 1
+[perf] 1665 8519 0 266699 140373 0 0 0 4013 47 541
+[perf] 1666 8519 0 263587 140600 0 0 0 15959 48 777
+[perf] 1667 8519 0 267134 140983 0 0 0 17110 46 490
+[perf] 1668 8519 0 293187 141408 0 0 0 9466 48 759
+[perf] 1669 8519 0 263661 141215 0 0 0 2024 49 614
+[perf] 1670 8519 0 262417 141033 0 0 0 16032 48 544
+[perf] 1671 8519 0 266769 141214 0 0 0 16241 47 733
+[perf] 1672 8519 1 333008 179338 109511 17520 48523 16023 48 543
+[perf] 1673 8519 0 263001 140462 0 0 0 193 48 791
+[perf] 1674 8519 0 265890 140311 0 0 0 16757 47 541
+[perf] 1675 8519 0 267157 140990 0 0 0 16201 45 710
+[perf] 1676 8519 0 292080 140988 0 0 0 16644 45 547
+[perf] 1677 8519 0 262756 140999 0 0 0 4969 47 546
+[perf] 1678 8519 0 264743 141174 0 0 0 16164 47 766
+[perf] 1679 8519 0 266906 141436 0 0 0 9974 45 505
+[perf] 1680 8519 1 332718 179433 109635 17529 48749 15763 47 767
+[game-render] frame=1680 calls=8519 triangles=19549 good=1 clear=1 content=8518 submits=147 reused=8411
+[progress] dispatch=2120000 pc=0x08861714
+[progress] dispatch=2130000 pc=0x09AB3650
+[split] 1688 46870 75589 210725 54 15575 1159 92
+[gap] 1688 27901 27901 1
+[gap-loc] 1688 888 81 1
+[progress] dispatch=2140000 pc=0x09D5E1F8
+[pcm] blocks=10240 active=6727 peak=32768 invalid=0
+[progress] dispatch=2150000 pc=0x088C5CE0
+[split] 1696 48274 75579 210035 34 15621 1193 104
+[gap] 1696 28748 28748 1
+[gap-loc] 1696 797 89 1
+[perf] 1681 8519 0 273058 140946 0 0 0 186 47 545
+[perf] 1682 8519 0 261645 140938 0 0 0 15794 47 733
+[perf] 1683 8519 0 266142 140739 0 0 0 16680 45 570
+[perf] 1684 8519 0 292968 141172 0 0 0 15980 47 777
+[perf] 1685 8519 0 263049 141122 0 0 0 4239 49 556
+[perf] 1686 8519 0 261575 140840 0 0 0 16014 49 493
+[perf] 1687 8519 0 265883 141038 0 0 0 15941 48 766
+[perf] 1688 8519 1 333184 179550 109787 17514 48815 15783 48 578
+[perf] 1689 8519 0 263445 140734 0 0 0 186 46 763
+[perf] 1690 8519 0 266101 140130 0 0 0 16705 48 489
+[perf] 1691 8519 0 266777 140996 0 0 0 15925 48 761
+[perf] 1692 8519 0 291192 140573 0 0 0 16714 48 547
+[perf] 1693 8519 0 264243 141002 0 0 0 4894 46 550
+[perf] 1694 8519 0 262388 141128 0 0 0 15971 45 713
+[perf] 1695 8519 0 264916 140895 0 0 0 16068 52 546
+[perf] 1696 8519 1 333888 179143 109667 17644 48437 15804 49 766
+[progress] dispatch=2160000 pc=0x088C5D68
+[progress] dispatch=2170000 pc=0x09C53548
+[split] 1704 47381 75501 210483 35 15700 1160 93
+[gap] 1704 28203 28203 1
+[gap-loc] 1704 739 78 1
+[progress] dispatch=2180000 pc=0x08865BA4
+[progress] dispatch=2190000 pc=0x08865F60
+[split] 1712 47343 75946 210883 56 15478 1161 104
+[gap] 1712 28168 28168 1
+[gap-loc] 1712 703 89 1
+[perf] 1697 8519 0 265159 140544 0 0 0 186 48 550
+[perf] 1698 8519 0 260520 140302 0 0 0 15952 47 834
+[perf] 1699 8519 0 265626 140680 0 0 0 16942 48 499
+[perf] 1700 8519 0 293439 140891 0 0 0 15962 47 766
+[perf] 1701 8519 0 262320 140903 0 0 0 4335 48 553
+[perf] 1702 8519 0 265803 140885 0 0 0 16091 47 512
+[perf] 1703 8519 0 266805 141396 0 0 0 15924 47 764
+[perf] 1704 8519 1 333365 179284 109334 17406 48520 15892 49 567
+[perf] 1705 8519 0 264958 141077 0 0 0 194 48 762
+[perf] 1706 8519 0 265989 141196 0 0 0 16604 47 500
+[perf] 1707 8519 0 264970 141207 0 0 0 15967 46 757
+[perf] 1708 8519 0 292893 140940 0 0 0 16722 46 542
+[perf] 1709 8519 0 262360 141081 0 0 0 5042 48 545
+[perf] 1710 8519 0 262558 140768 0 0 0 16106 48 716
+[perf] 1711 8519 0 266249 140867 0 0 0 15990 47 548
+[perf] 1712 8519 1 334172 179247 109488 17368 48454 15695 46 770
+[progress] dispatch=2200000 pc=0x08866768
+[dispatch-count] executed=2200000 chained=554887 total=2754887 pc=0x08866768
+[interpreter] instructions=67931305 entries=988659 unique_addresses=1131
+[interpreter] 0x0885FAF4 instructions=5136892
+[interpreter] 0x088D199C instructions=3128821
+[interpreter] 0x088A2848 instructions=3037322
+[interpreter] 0x08909E18 instructions=2467186
+[interpreter] 0x08894208 instructions=1580308
+[interpreter] 0x09AB3528 instructions=1439627
+[interpreter] 0x088BB420 instructions=1316202
+[interpreter] 0x08831968 instructions=1313053
+[interpreter] 0x09C15140 instructions=1213835
+[interpreter] 0x08894328 instructions=1175247
+[interpreter] 0x09C1521C instructions=994271
+[interpreter] 0x088316CC instructions=981690
+[interpreter] 0x088A2B34 instructions=975646
+[interpreter] 0x09C15170 instructions=826298
+[interpreter] 0x09C15158 instructions=797719
+[interpreter] 0x09C1519C instructions=794947
+[interpreter] 0x088848CC instructions=775059
+[interpreter] 0x08817220 instructions=760494
+[interpreter] 0x08813364 instructions=720382
+[interpreter] 0x088177BC instructions=682049
+[boot] stopped=1 dispatch_work=2754887 reason=Dispatch limit reached at 0x08866768
+threads (virtual time 57239 ms, vblanks 3431):
+  uid=258 user_main prio=0x00000030 running pc=0x08868F64
+  uid=262 priorityChanger prio=0x00000028 waiting wait=sleep object=0 pc=0x088900BC
+  uid=264 CheckExitGame prio=0x0000006F waiting wait=delay object=0 deadline=57247ms pc=0x0888FD60
+  uid=267 fakeRofsLoader prio=0x00000030 waiting wait=sleep object=0 pc=0x0884DDA8
+  uid=270 sha1Thread prio=0x00000031 waiting wait=eventflag object=269 bits=0x00000001 mode=0x00000000 pattern=0x00000010 pc=0x0884E528
+  uid=273 transferThread prio=0x00000013 waiting wait=eventflag object=272 bits=0x00000001 mode=0x00000000 pattern=0x00000000 pc=0x0884E5EC
+  uid=285 CsePspSndDrvThread prio=0x00000012 waiting wait=sema object=282 want=1 count=0 name=CsePspSndDrvBgn pc=0x088A6EAC
+  uid=287 CsePspSasRendThread prio=0x00000011 waiting wait=delay object=0 deadline=57242ms pc=0x08898384
+  uid=292 CsePspAtrac3DecodeThrd prio=0x00000011 waiting wait=delay object=0 deadline=57260ms pc=0x08898384
+  uid=294 CsePspAtrac3DecodeThrd prio=0x00000011 waiting wait=delay object=0 deadline=57251ms pc=0x088A5880
+[hle-histogram] unique=135 calls=140613
+[hle-histogram] ThreadManForUser:0x3F53E640 count=16861 name=sceKernelSignalSema
+[hle-histogram] ThreadManForUser:0x4E3A1105 count=11764 name=sceKernelWaitSema
+[hle-histogram] sceAudio:0x13F592BC count=10386 name=sceAudioOutputPannedBlocking
+[hle-histogram] sceSasCore:0x68A46B95 count=9724 name=__sceSasGetEndFlag
+[hle-histogram] sceSasCore:0xA3589D81 count=9724 name=__sceSasCore
+[hle-histogram] ThreadManForUser:0x68DA9E36 count=9324 name=sceKernelDelayThreadCB
+[hle-histogram] ThreadManForUser:0x71BC9871 count=6861 name=sceKernelChangeThreadPriority
+[hle-histogram] ThreadManForUser:0xCEADEB47 count=6589 name=sceKernelDelayThread
+[hle-histogram] ThreadManForUser:0xD59EAD2F count=5220 name=sceKernelWakeupThread
+[hle-histogram] Kernel_Library:0x092968F4 count=5096 name=sceKernelCpuSuspendIntr
+[hle-histogram] Kernel_Library:0x5F10D406 count=5096 name=sceKernelCpuResumeIntr
+[hle-histogram] ThreadManForUser:0x27E22EC2 count=4780 name=sceKernelResumeDispatchThread
+[hle-histogram] ThreadManForUser:0x3AD58B8C count=4780 name=sceKernelSuspendDispatchThread
+[hle-histogram] sceSasCore:0x440CA7D8 count=3831 name=__sceSasSetVolume
+[hle-histogram] sceSasCore:0xAD84D37F count=3831 name=__sceSasSetPitch
+[hle-histogram] ThreadManForUser:0x9ACE131E count=3507 name=sceKernelSleepThread
+[hle-histogram] sceGe_user:0xAB49E76A count=3432 name=sceGeListEnQueue
+[hle-histogram] UtilsForUser:0x79D1C3FA count=1893 name=sceKernelDcacheWritebackAll
+[hle-histogram] sceGe_user:0x03444EB4 count=1717 name=sceGeListSync
+[hle-histogram] ThreadManForUser:0x53B00E9A count=1716 name=sceKernelSetVTimerHandlerWide
+[hle-histogram] ThreadManForUser:0xC68D9437 count=1716 name=sceKernelStartVTimer
+[hle-histogram] ThreadManForUser:0x82826F70 count=1715 name=sceKernelSleepThreadCB
+[hle-histogram] sceCtrl:0x1F803938 count=1715 name=sceCtrlReadBufferPositive
+[hle-histogram] sceDisplay:0x289D82FE count=1715 name=sceDisplaySetFrameBuf
+[hle-histogram] ThreadManForUser:0x58B1F937 count=1698 name=sceKernelPollSema
+[pcm-queue] posted=9724 done=9724 full=3113 error=0
+[capture-us] frame=1716 queue=4384 open=38052 pack=32037 write=310461 close=4895 total=389829
+[game-render] captured 960x544 pitch=960 to ux0:data/BridgeCheck/p2g/frame_last.ppm
+[game-render] GXM renderer detached after 1716 frames
