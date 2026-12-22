@@ -1,5 +1,7 @@
 # MHP2G PSV GE 图形链补充调查：旧 1.93 CPU Projection / 新 2.16R GPU WVP、Worker 与 GXM 批处理
 
+> **2026-12-22 追加（最新状态以 `FOLLOWUP-20261222.md` 为准）：** 本文的“无本地 SceShaccCg 链接 / 无 GXP”只指离线 psp2cgc/GXP；本地 VitaSDK 实际有 `shacccg.h`/`libSceShaccCg_stub.a`。但 **PSV 真机测试失败**：`shacc.log` = `start`、`module rc=-2141581312`（`0x805A1000`，`sceSysmoduleLoadModule(SCE_SYSMODULE_SHACCCG)` 失败），随后 `sceShaccCgGetVersionString` 卡死；`shaccgxm.log` 0 字节；**B/GPU-first 被 `libshacccg.suprx` 阻塞**（`ur0:data/` 或系统来源未解决）。另见 gather A/B/C（`GATHER-AB-REPORT.md`）与 B 方案（`GPU-FIRST-B-PLAN.md`）。本文其余结论仍有效，但“GXM 无自定义 shader 工具链”的判断需按此更新。
+
 日期：2026-12-21  
 范围：只读源码/日志/PC 诊断；**未修改代码、未部署 PSV、未进行新架构实现、未操作 PSV**。  
 依据：`outputs/GE图形链分析.md` 第四版（用户所称“第二版”是其中的耗时修正阶段；本补充以当前第四版和源码为准）、`outputs/开发总报告.md` §267/§298/§301/§312–§315/§317、`work/GE-analysis-codex-handoff.md`，以及旧 1.93、2.14R、2.15R、2.16R 的源码/日志。

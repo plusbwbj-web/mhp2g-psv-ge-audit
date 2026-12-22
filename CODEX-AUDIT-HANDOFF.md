@@ -1,6 +1,6 @@
 # Codex 独立复核任务：MHP2G PSV GE 图形链、Worker 与 GXM
 
-状态：Codex CLI 额度仍受限，恢复时间 2026-12-27 06:03；本任务尚未启动。用户 2026-12-21 21:24 要求“让 DeepSeek Harness 和 Codex 共同完成”，并“先不修改代码”；随后又要求补充调查（旧 1.93 CPU Projection vs 新 2.16R GPU WVP、Worker 339 ms 分项、GXM 批处理）。DeepSeek Harness 三条原始只读线程与 worker/GXM 最终线程均已返回；第四版报告 `outputs/GE图形链分析.md` 加第五次口径校正；补充报告 `outputs/GE图形链分析-补充报告.md` 已写。Codex 恢复后请独立复核，不得修改代码、不得部署/操作设备。
+状态：Codex CLI 额度仍受限，恢复时间 2026-12-27 06:03；本任务尚未启动。**2026-12-22 follow-up：** 先读 `FOLLOWUP-20261222.md`、`GATHER-AB-REPORT.md`、`GPU-FIRST-B-PLAN.md`。最新结论：gather A/B/C 输出一致（digest `8866260707618551390`，四输出 bin SHA-256 `1224509D…`，raw mismatch 0），stage-off/stage-on 有 PC 数据，PSV 需 stage 实测；**SceShaccCg 真机测试失败**：`shacc.log` = `start`、`module rc=-2141581312`（`0x805A1000`，`sceSysmoduleLoadModule(SCE_SYSMODULE_SHACCCG)` 失败）后 `sceShaccCgGetVersionString` 卡死，`shaccgxm.log` 0 字节；**B/GPU-first 被 `libshacccg.suprx` 阻塞**；本地 SDK 有 `shacccg.h`/stub ≠ 设备运行时可用。A（1.93 GE + GE 外）约 4.862 fps；**当前没有已验证的 30 fps 路径**；60 fps 无。本次 SceShaccCg 测试为 2026-12-22 用户授权主代理执行的设备测试，设备已还原 1.91（`02df9a0f…`）；1.89/本地 1.93/存档/ISO/卡/音量未动；9 星任务未进入。Codex 恢复后请独立复核，不得修改代码、不得部署/操作设备；Grok 已复核部分不重复。
 
 ## 用户 7 个问题
 

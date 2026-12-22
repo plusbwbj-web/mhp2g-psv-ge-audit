@@ -1,4 +1,4 @@
-#include "prior.hpp"
+﻿#include "prior.hpp"
 #include <chrono>
 #include <vector>
 #include <cstdint>
@@ -1227,8 +1227,10 @@ struct Renderer {
   };
   auto a=[&]{return run(one,oneNs);};auto b=[&]{return run(pipe,twoNs);};
   auto k=order++%4;
+  cugapsv::stage_pause.store(true,std::memory_order_relaxed);
   if(k==0||k==3){auto u=a();auto v=b();if(u!=v)std::abort();}
   else{auto u=b();auto v=a();if(u!=v)std::abort();}
+  cugapsv::stage_pause.store(false,std::memory_order_relaxed);
   captured.clear();
  }
 
@@ -1275,7 +1277,7 @@ struct Renderer {
       return;
     }
     for(auto k:stream.raw.elements){
-       auto& v=d.vertices.at(k);
+       auto& v=stream.raw.gather?stream.raw.vertices.at(k):d.vertices.at(k);
        auto& q=stream.buffer.at(stream.remap.at(k));
        auto z=game_projection::apply(d.projection,game_projection::apply(d.view,game_projection::apply(d.world,v.position)));
        auto a=game_projection::apply(stream.key.transform,{q.x,q.y,q.z,1});
@@ -1306,16 +1308,18 @@ struct Renderer {
    if(!raw.translate(d))return b.draw(d);
    mhp2g::gpu::DrawCall copy=d;
    copy.vertices.swap(raw.vertices);
+   if(raw.gather)copy.indices=raw.source;
    bool ok=b.draw(copy);
    copy.vertices.swap(raw.vertices);
    return ok;
  };
  if(baseline::frame%2){x=a.draw(d);y=candidateDraw();}else{y=candidateDraw();x=a.draw(d);}
- if(x!=y)abort();draws=b.draws;submitted=b.submitted;return y;}
+ if(x!=y){fprintf(stderr,"ab xy frame=%u a=%d b=%d\n",baseline::frame,(int)x,(int)y);abort();}draws=b.draws;submitted=b.submitted;return y;}
  void end(){a.end();b.end();
  if(!stream.flush([this](const auto&...args){return issue(args...);})||submittedIndices!=seen+cut_out){fprintf(stderr,"fatal line %u\n",__LINE__);std::abort();}
  join();if(serial!=parallel){fprintf(stderr,"fatal line %u\n",__LINE__);std::abort();}
  if(measure())fprintf(stderr,"pages %u %llu %llu 0 %llu\n",baseline::frame,(unsigned long long)oneNs,(unsigned long long)twoNs,(unsigned long long)order);
+ fprintf(stderr,"stage %u %llu %llu %llu %llu %llu %llu %llu %llu %llu %llu %llu %llu %llu %llu %llu %llu %llu\n",baseline::frame,(unsigned long long)cugapsv::stage.raw_init.load(),(unsigned long long)cugapsv::stage.raw_decode.load(),(unsigned long long)cugapsv::stage.raw_skin.load(),(unsigned long long)cugapsv::stage.raw_index.load(),(unsigned long long)cugapsv::stage.raw_mismatch.load(),(unsigned long long)cugapsv::stage.raw_validate.load(),(unsigned long long)cugapsv::stage.raw_total.load(),(unsigned long long)cugapsv::stage.prepare.load(),(unsigned long long)cugapsv::stage.safe.load(),(unsigned long long)cugapsv::stage.boundary.load(),(unsigned long long)cugapsv::stage.pack.load(),(unsigned long long)cugapsv::stage.flush.load(),(unsigned long long)cugapsv::stage.append_total.load(),(unsigned long long)cugapsv::stage.page.load(),(unsigned long long)cugapsv::stage.pages.load(),(unsigned long long)(cugapsv::stage.raw_total.load() - cugapsv::stage.raw_init.load() - cugapsv::stage.raw_decode.load() - cugapsv::stage.raw_skin.load() - cugapsv::stage.raw_index.load() - cugapsv::stage.raw_mismatch.load() - cugapsv::stage.raw_validate.load()),(unsigned long long)(cugapsv::stage.append_total.load() - cugapsv::stage.raw_total.load() - cugapsv::stage.prepare.load() - cugapsv::stage.safe.load() - cugapsv::stage.boundary.load() - cugapsv::stage.pack.load() - cugapsv::stage.flush.load()));
  oneNs=twoNs=0;
  fprintf(stderr,"digest %u %llu\n",baseline::frame,(unsigned long long)serial);
  if(clip){fprintf(stderr,"fatal line %u\n",__LINE__);std::abort();}

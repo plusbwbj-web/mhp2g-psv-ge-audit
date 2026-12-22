@@ -25,6 +25,10 @@ $email = "$name@users.noreply.github.com"
 $date = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
 
 Write-Host "base commit $head tree $baseTree"
+$treeResp = Invoke-Gh @('api', "repos/$Repo/git/trees/$baseTree`?recursive=1") | ConvertFrom-Json
+$baseMap = @{}
+foreach ($e in $treeResp.tree) { if ($e.type -eq 'blob') { $baseMap[$e.path] = $e.sha } }
+Write-Host "base blobs $($baseMap.Count)"
 $files = Get-ChildItem -LiteralPath $root -Recurse -File -Force | Where-Object {
     $_.FullName -notmatch '\\\.git(\\|$)'
 } | Sort-Object FullName
@@ -33,6 +37,8 @@ $i = 0
 foreach ($f in $files) {
     $i++
     $rel = $f.FullName.Substring($root.Length).TrimStart('\', '/') -replace '\\', '/'
+    $sha = (& git hash-object $f.FullName).Trim()
+    if ($baseMap.ContainsKey($rel) -and $baseMap[$rel] -eq $sha) { continue }
     $b64 = [Convert]::ToBase64String([System.IO.File]::ReadAllBytes($f.FullName))
     $json = @{ content = $b64; encoding = 'base64' } | ConvertTo-Json -Compress
     $tmp = [System.IO.Path]::GetTempFileName()

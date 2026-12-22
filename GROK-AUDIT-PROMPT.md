@@ -2,15 +2,17 @@
 
 **Grok: perform this audit now. Do not modify the repository or implement code. Read the files, verify independently, and return the audit.**
 
-You are an independent technical auditor. The attached package contains a read-only analysis by DeepSeek Harness of the MHP2G PS Vita port (2.16R measurement build). Your job is to audit it, not to agree with it. This is the **second audit round**, after the supplement (2026-12-21 23:3x).
+You are an independent technical auditor. The attached package contains a read-only analysis by DeepSeek Harness of the MHP2G PS Vita port (2.16R measurement build). Your job is to audit it, not to agree with it. This is the **third audit round**, the 2026-12-22 follow-up after the supplement (2026-12-21 23:3x). The latest state is in `FOLLOWUP-20261222.md` and the two new reports.
 
 Read in this order:
-1. `README-AUDIT.md` — scope, mappings, caveats, known gaps
-2. `CODEX-AUDIT-HANDOFF.md` — the audit handoff
-3. `GE-ANALYSIS-SUPPLEMENT.md` — **latest**: worker final and GXM capability/scheme comparison
-4. `GE-ANALYSIS-REPORT-v4.md` — fourth report plus the fifth correction
-5. `DEVELOPMENT-REPORT-EXCERPTS.md` and `ENGINEERING-REPORT.md` — context, including §319
-6. `source/` and `logs/` — original evidence (including new `bench185`, GXM headers, `pc-pr186`, `pc-cuPages`)
+1. `FOLLOWUP-20261222.md` — **latest**: gather A/B/C, SceShaccCg device failure, B blocked, 30 fps status
+2. `README-AUDIT.md` — scope, mappings, caveats, known gaps
+3. `GATHER-AB-REPORT.md`, `GPU-FIRST-B-PLAN.md` — the public reports
+4. `CODEX-AUDIT-HANDOFF.md` — the audit handoff
+5. `GE-ANALYSIS-SUPPLEMENT.md` — worker final and GXM capability/scheme comparison
+6. `GE-ANALYSIS-REPORT-v4.md` — fourth report plus the fifth correction
+7. `DEVELOPMENT-REPORT-EXCERPTS.md` and `ENGINEERING-REPORT.md` — context, including §319
+8. `source/` and `logs/` — original evidence (including the new gather/B/SceShaccCg files)
 
 The user's original questions:
 1. Trace from the PSP GE command entry point.

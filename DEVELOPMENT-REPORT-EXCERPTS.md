@@ -2,6 +2,8 @@
 
 Sections §267, §298–§301, §312, §314, §315, §317, §319 and the 23:2x correction from `outputs/开发总报告.md` (2026-12-21).
 
+**2026-12-22 update:** the latest §320–§323 (gather A/B/C, SceShaccCg device failure, B/GPU-first blocked) are not copied here in full (the internal report is excluded by `PUBLISHING.md`); see `FOLLOWUP-20261222.md`, `GATHER-AB-REPORT.md`, and `GPU-FIRST-B-PLAN.md`.
+
 
 ## 267. 1.93 手动多场景实测，村庄约为角色列表四倍帧时
 

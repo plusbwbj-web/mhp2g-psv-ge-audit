@@ -1,8 +1,15 @@
 # GE Graphics-Chain Audit Package — MHP2G PS Vita Port
 
-Prepared: 2026-12-21 23:32 Asia/Shanghai (supplement update)  
+Prepared: 2026-12-22 14:00 Asia/Shanghai (latest follow-up update)  
 Prepared by: DeepSeek Harness (main agent + original three read-only analysis threads + worker/GXM final threads)  
 Audit target: independent verification by Grok cloud (the original handoff was written for Codex; Codex quota is unavailable until 2026-12-27 06:03)
+
+## 0. Latest update — 2026-12-22 (read `FOLLOWUP-20261222.md`)
+
+- Gather A/B/C: output-consistent (digest `8866260707618551390`; four output bins SHA-256 `1224509D3BF59E6C852AC8BF691F0B3C6C0E00AEA2DBB4242B47B0FC1C853212`; `raw` mismatch 0); stage-off lane −25.6% / stress −16.6%; stage-on Page −50.6% / raw −61.5%; gather is a **CPU fallback**, not the 30 fps architecture. New: `GATHER-AB-REPORT.md`, `source/cuga-psv/psv/perf/*`, `logs/gather-AB-*`.
+- **SceShaccCg device test failed**: `shacc.log` = `start`, `module rc=-2141581312` (i.e. `sceSysmoduleLoadModule(SCE_SYSMODULE_SHACCCG)` failed, hex `0x805A1000`); then `sceShaccCgGetVersionString` hung; `compile` not reached; `shaccgxm.log` 0 bytes. **B/GPU-first custom-shader path is blocked by `libshacccg.suprx`**; local SDK headers/stubs ≠ device runtime. §2's “no local SceShaccCg link” is superseded (the local header/stub exists; the device module load fails). New: `GPU-FIRST-B-PLAN.md`, `source/cuga-psv/psv/shacc/`, `shaccgxm/`, `logs/shacc-device.log`, `logs/shaccgxm-device.log`, `dist/SHACC*.vpk`.
+- A (1.93 GE + GE-outside) ≈ 4.862 fps; **no validated 30 fps path**; 60 fps no. The 9-star task was not entered. The device BridgeCheck app was restored to 1.91 (`02df9a0f…`); 1.89/local 1.93/saves/ISO/card/volume untouched.
+- The full internal `outputs/开发总报告.md` §320–§323 and `work/agent-context.md` are not included, per `PUBLISHING.md`; the public reports/evidence are here.
 
 ## 1. What the user asked
 
@@ -62,11 +69,25 @@ The follow-up round (2026-12-21 23:xx) is the **supplement**: old 1.93 CPU proje
 | `logs/bench200-stats.log`, `count190-mix.log` | Old path stats; 1.90 mix classification |
 | `MANIFEST.md` | File list, sizes, SHA-256 |
 | `PUBLISHING.md`, `publish-audit.ps1` | How new audit files are added |
-| `dist/GE-CODE-AUDIT-PACKAGE-20261221b.zip` | This package (latest); older ZIP retained |
+| `dist/GE-CODE-AUDIT-PACKAGE-20261221b.zip` | Previous package; older ZIP retained |
+| `FOLLOWUP-20261222.md` | **Latest** follow-up: gather A/B/C, SceShaccCg device failure, B/GPU-first blocked, 30 fps status |
+| `GATHER-AB-REPORT.md` | `outputs/Gather顶点解码-AB阶段B-C报告.md` (gather A/B/C full report) |
+| `GPU-FIRST-B-PLAN.md` | `outputs/PSV-GPU-first-B方案.md` (B/GPU-first design/feasibility) |
+| `source/cuga-psv/psv/perf/*` | gather A/B/C, stage timers, dump exporter (`raw.hpp`, `gxm.hpp`, `ab.hpp`, `lanes.py`, `stress.py`, `lanes.hpp`, `stress.hpp`, `dump.py`, `dump_media.*`, …) |
+| `source/cuga-psv/psv/shacc/`, `shaccgxm/`, `ar7/` | SceShaccCg test sources/build/trial/restore, BridgeCheck probe flow |
+| `logs/gather-AB-*` | gather A/B/C PC logs (final/stage/stress A/B) |
+| `logs/pc-pr182dump*`, `logs/pc-pr182load1/…`, `logs/pc-pr182lanes1/…` | B microbenchmark dump logs + 1.82/2.16R PC baseline logs |
+| `logs/shacc-device.log`, `logs/shaccgxm-device.log` | SceShaccCg device test logs (module rc / 0 bytes) |
+| `dist/SHACC-SceShaccCg-test.vpk`, `dist/SHACC-GXM-test.vpk` | Exact SceShaccCg test packages |
+| `dist/B-microbenchmark-frame.bin` | 315-packet/8,519-draw B microbenchmark frame (BMD1) |
+| `source/vitasdk/arm-vita-eabi/lib/libSceShaccCg*.a`, `liblibScePiglet*.a` | VitaSDK SceShaccCg/Piglet stubs |
+
+Large logs are LZMA-compressed (`*.log.xz`); `gather-AB-stressstageA/B` are split into `.part00`/`.part01` (<1 MB each) to fit the GitHub API. Concatenate the parts then `xz -d` (or `7z x`). The uncompressed originals remain in the local project. Affected: `gather-AB-*`, `pc-pr182dump*`, `pc-pr182load1`, `pc-pr182lanes1`.
 
 ## 4. Deliberately not included
 
-- `work/pcgame/pr182lanes1/candidate.bin` — 493,837,800 bytes; too large. Old 147-batch table is derived from it; `logs/pc-cuLanes.log` has the baseline row.
+- `work/pcgame/pr182lanes1/candidate.bin` — 493,837,800 bytes; too large. Old 147-batch table is derived from it; `logs/pc-cuLanes.log` has the baseline row. The gather A/B/C four output bins (470.96 MB each), the `pr182dump*`/`pr182final*`/`pr182stress*` `baseline.bin`/`candidate.bin` are likewise excluded; the corresponding logs, digest, report and `b_frame.bin` are included.
+- The full internal `outputs/开发总报告.md` §320–§323 and `work/agent-context.md` are excluded per `PUBLISHING.md`; `FOLLOWUP-20261222.md`, `GATHER-AB-REPORT.md`, `GPU-FIRST-B-PLAN.md` and the sources/logs above are the public record.
 - PPM screenshot sets — visual evidence, not needed for timing/source audit; available separately.
 - The full `outputs/开发总报告.md` (now ~459 KB) and `work/agent-context.md` — only relevant sections are included; internal working logs are not part of the public audit package. If the user explicitly asks to publish them, that is a separate decision.
 - No API keys, credentials, PSV/save data, or real-save/ISO card content.

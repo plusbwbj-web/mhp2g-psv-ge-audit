@@ -1,0 +1,95 @@
+﻿"""AR7 isolated load probe only. Never writes a game, save or product payload."""
+from pre import *
+import sys,io,subprocess
+here=Path(__file__).parent
+work=here/'check1797829662'
+trial=here/'probe.self'
+digest=lambda b:hashlib.sha256(b).hexdigest()
+assert __debug__
+base=(work/'191').read_bytes()
+assert digest(base)=='02df9a0f43a6601c59dfeb838060f7e1ac1a56c2281262695410d5eb83ea92f0'
+assert (work/'189').read_bytes()==Path('work/b189/eboot.bin').read_bytes()
+assert digest(trial.read_bytes())=='24ed503ee48e53abcf5172ab7c158a6b623878ff12d2fcbd1984bde40b251dfa'
+folder=app.rsplit('/',1)[0]+'/'
+stage=app+'.ar7stage'
+bak=app+'.verified191'
+ret=app+'.retiredAR7'
+log=data+'ar7-load.log'
+def names(f):return {folder+x for x in ls(f,folder)}
+def match(f,n,b):
+    assert get(f,n)==b,n
+    print('verified',n,time.time(),flush=True)
+def mv(f,a,b):
+    assert (a,b) in ((app,bak),(stage,app),(app,ret),(bak,app))
+    s=names(f)
+    assert a in s and b not in s
+    f.rename('ux0:'+a,'ux0:'+b)
+    print(a,'->',b,flush=True)
+def require_idle(f):
+    snap(f)
+    path=folder+'ar7-idle-'+str(time.time_ns())
+    assert path not in names(f)
+    f.storbinary('STOR ux0:'+path,io.BytesIO(b'1'))
+    f.delete('ux0:'+path)
+    snap(f)
+def state(f):
+    return tuple(n in nameset for nameset in [names(f)] for n in (app,stage,bak,ret))
+def ended(f):
+    b=get(f,log,256)
+    import re
+    m=re.fullmatch(rb'ar7 rc=0 user=(\d+) cdram=(\d+) phycont=(\d+) bad=0 end\s*',b)
+    print(b,flush=True)
+    (work/'device.log').write_bytes(b)
+    assert m
+    return int(m[1])
+def restore(f):
+    s=state(f)
+    if s==(True,False,True,False):
+        ended(f)
+        match(f,bak,base)
+        match(f,app,trial.read_bytes())
+        require_idle(f)
+        mv(f,app,ret)
+    if state(f) in ((False,False,True,True),(False,True,True,False)):
+        require_idle(f)
+        match(f,bak,base)
+        mv(f,bak,app)
+    assert state(f) in ((True,False,False,True),(True,True,False,False))
+    match(f,app,base)
+    snap(f)
+    print('restored',flush=True)
+def run(f,mode):
+    assert (work/'pass').exists()
+    if mode=='restore':return restore(f)
+    assert 0<time.time()-float((work/'pass').read_text())<3600
+    snap(f)
+    assert 'ar7-load.log' not in ls(f,data)
+    if mode=='stage':
+        assert state(f)==(True,False,False,False)
+        require_idle(f)
+        with trial.open('rb') as src:f.storbinary('STOR ux0:'+stage,src,65536)
+        match(f,stage,trial.read_bytes())
+        snap(f)
+        (work/'staged').touch()
+    if mode=='probe':
+        assert state(f)==(True,True,False,False) and (work/'staged').exists()
+        match(f,app,base)
+        match(f,stage,trial.read_bytes())
+        require_idle(f)
+        mv(f,app,bak)
+        try:mv(f,stage,app)
+        except Exception:
+            with ftp() as fresh:
+                if state(fresh)==(False,True,True,False):restore(fresh)
+            raise
+        match(f,app,trial.read_bytes())
+        require_idle(f)
+        assert 'ar7-load.log' not in ls(f,data)
+        msg=subprocess.check_output(['node','outputs/BridgeCheck/remote.cjs','send','192.168.1.177','launch BRCG00001'],timeout=20)
+        print(msg,flush=True)
+        assert b'Launched.' in msg
+        time.sleep(10)
+        restore(f)
+if __name__=='__main__':
+    with ftp() as f:run(f,sys.argv[1])
+

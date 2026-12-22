@@ -39,6 +39,7 @@ struct Page {
  bool ok=true;
  void translate(){
   used=0;ok=false;
+  StagePage page_guard;
   IndexBatch batch;
   auto emit=[&](auto& key,auto& v,auto& i){
    if(used==out.size())return false;
